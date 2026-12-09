@@ -89,7 +89,9 @@ class Client:
             if e.code in (429, 999):
                 self.blocked += 1
                 self.blocks_in_a_row += 1
-                wait = random.uniform(30, 45)  # cool off before whatever comes next
+                # Refusals come back instantly and are interleaved with successes, so a short
+                # cool-off is enough; 3 in a row still ends the run (see MAX_BLOCKS_IN_A_ROW).
+                wait = random.uniform(10, 20)
                 log("refused; skipping this one, cooling off %.0fs" % wait)
                 time.sleep(wait)
                 raise Blocked("HTTP %d" % e.code)
