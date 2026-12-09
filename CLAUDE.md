@@ -1,6 +1,6 @@
 # Job-Watch Agent
 
-This repo is an agent that checks LinkedIn jobs at a list of companies every 2 hours and emails me new openings that fit my profile.
+This repo is an agent that checks LinkedIn jobs at a list of companies every 2 hours and records new openings that fit my profile in `matches.md` in this repo (I read it on the GitHub mobile app and get a push notification for each commit).
 This file is the agent's instructions. **It is meant to keep improving**: whenever I give feedback on matches, record it in the *Learnings log* at the bottom and, if it is a lasting rule, fold it into the sections above.
 
 ---
@@ -24,14 +24,14 @@ This file is the agent's instructions. **It is meant to keep improving**: whenev
 - +2 if the domain is distributed systems, storage, backup/DR, infrastructure/platform, or security/identity.
 - +2 if location is in India (preferred cities) or remote; +1 if US.
 - +1 if posted in the last 24 hours.
-- Only email jobs with **score ≥ 5**. Log lower-scoring passes in `matches.md` under "Below threshold" so I can tune.
+- Only jobs with **score ≥ 5** go in a run's "New matches" list. Log lower-scoring passes in `matches.md` under "Below threshold" so I can tune.
 
 ## Files
 
 | File | Purpose |
 |---|---|
 | `companies.md` | Companies to watch (one per row). Skip rows marked `paused`. |
-| `seen_jobs.json` | Map of job ID → `{"first_seen": "YYYY-MM-DD", "company", "title"}`. A job ID in here is never emailed again. |
+| `seen_jobs.json` | Map of job ID → `{"first_seen": "YYYY-MM-DD", "company", "title"}`. A job ID in here is never reported again. |
 | `matches.md` | Running log of matches, newest run first. |
 
 ## Run procedure (what each scheduled run does)
@@ -47,26 +47,33 @@ This file is the agent's instructions. **It is meant to keep improving**: whenev
    2. If LinkedIn returns an error, a login wall, a 429, or nothing at all, use the company's careers page from `companies.md` instead (search it for the same keywords).
    3. Pause ~2–3 seconds between requests. Never make more than ~40 requests in one run.
 3. Apply the matching rules; drop job IDs already in `seen_jobs.json`.
-4. If there are new jobs with score ≥ 5, send **one** email via the Gmail connector (see Email). If none, send nothing.
-5. Add every newly seen job ID that passed the must-pass filter to `seen_jobs.json`; prepend a section for this run to `matches.md` (date/time UTC, which sources worked or failed, jobs sent, jobs below threshold).
-6. Commit with message `run: <UTC timestamp> – N new matches` and push to `main`.
+4. Add every newly seen job ID that passed the must-pass filter to `seen_jobs.json`.
+5. Prepend a section for this run to `matches.md` (see Report format), directly under the file's header.
+6. Commit with message `run: <YYYY-MM-DD HH:MM IST> – N new matches` (N = jobs with score ≥ 5) and push to `main`. Commit even when N is 0, so I can see the run happened.
 7. If a company's lookup failed both ways, note it in `matches.md` under "Problems" for that run.
 
-## Email
+## Report format (each run's section in `matches.md`)
 
-- **To:** my own Gmail address only: `ALERT_EMAIL` = **pranav.pawar.job@gmail.com**. Never send to anyone else.
-- **Subject:** `<N> new job matches – <YYYY-MM-DD HH:MM IST>`
-- **Body:** one block per job, highest score first:
-  ```
-  <Title> — <Company> (<Location>)  · score <x>/10
+```
+## <YYYY-MM-DD HH:MM IST> — <N> new matches
+
+### New matches
+- **<Title>** — <Company> (<Location>) · score <x>/10
   <LinkedIn link>
   Why it fits: <one line: skills/domain that matched>
-  ```
-- Keep it plain text and short.
+
+### Below threshold
+- <Title> — <Company> (<Location>) · score <x>/10 · <link>
+
+### Problems
+- <company>: <what failed, e.g. LinkedIn 429 and careers page had no search>
+```
+
+Highest score first. Leave out a subsection when it's empty. If nothing at all is new, write just the heading line with "0 new matches" and any Problems.
 
 ## Hard rules
 
-- Only send email to `ALERT_EMAIL`. Never apply to jobs, message recruiters, follow companies, or sign in to LinkedIn.
+- Don't send email or messages anywhere; the only output is this repo. Never apply to jobs, message recruiters, follow companies, or sign in to LinkedIn.
 - Never put passwords, tokens, or cookies in this repo.
 - Be polite to LinkedIn: few requests, delays between them, stop the LinkedIn part of the run early on a 429.
 - Don't edit `companies.md` or the rules above during a scheduled run; only `seen_jobs.json` and `matches.md` change on a run.
@@ -76,3 +83,5 @@ This file is the agent's instructions. **It is meant to keep improving**: whenev
 Add dated entries here from my feedback (e.g. "2026-12-10: skip roles that are mostly Java", "Nutanix titles use MTS"). Newer entries override older rules above when they conflict.
 
 - 2026-12-09: Agent created. Profile and rules from initial interview.
+
+- 2026-12-09: Gmail connector not allowed on this account; alerts now go to matches.md in the repo only (no email).
