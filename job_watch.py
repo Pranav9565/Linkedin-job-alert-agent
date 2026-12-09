@@ -58,7 +58,7 @@ class Client:
         self.delay_range = delay_range
         self.count = 0
 
-    def get(self, url, retries=2):
+    def get(self, url, retries=1):
         if self.count >= self.max_requests:
             raise BudgetExceeded()
         if self.count:
@@ -78,8 +78,10 @@ class Client:
         except urllib.error.HTTPError as e:
             log("#%d %s -> HTTP %d (%.1fs)" % (self.count, what, e.code, time.time() - started))
             if e.code in (429, 999):
-                if retries:  # LinkedIn's 429s are often brief; back off and retry
-                    time.sleep(random.uniform(15, 30))
+                if retries:  # LinkedIn's limit is per time window: cool off, then try once more
+                    wait = random.uniform(60, 90)
+                    log("rate-limited; cooling off %.0fs" % wait)
+                    time.sleep(wait)
                     return self.get(url, retries - 1)
                 raise Blocked("HTTP %d" % e.code)
             if e.code in (400, 404):
@@ -269,8 +271,8 @@ def main():
     ap.add_argument("--dir", default=here, help="folder holding the data files")
     ap.add_argument("--companies", help="companies file (default: <dir>/companies.md)")
     ap.add_argument("--dry-run", action="store_true", help="print the report, write nothing")
-    ap.add_argument("--max-requests", type=int, default=60)
-    ap.add_argument("--delay", type=float, nargs=2, default=(2.0, 4.0), metavar=("MIN", "MAX"))
+    ap.add_argument("--max-requests", type=int, default=45)
+    ap.add_argument("--delay", type=float, nargs=2, default=(5.0, 9.0), metavar=("MIN", "MAX"))
     args = ap.parse_args()
 
     d = args.dir
