@@ -69,6 +69,7 @@ Descriptions are read in priority order: pending → watched companies → prefe
 | `jobs.json` | Every listed job (link, details, description excerpt, LinkedIn criteria) from the last `site_keep_days` (30). Feeds the website. |
 | `build_site.py` | Builds `site/index.html` (self-contained page, data embedded). `site/` is a build output, not committed. |
 | `wrangler.jsonc` | Cloudflare Worker config for the site (name, `site/` as static assets, workers.dev on). |
+| `.github/workflows/deploy-site.yml` | "Deploy website only": rebuilds the site from `jobs.json` and deploys it, no LinkedIn search (manual). |
 | `.github/workflows/job-watch.yml` | The 5-hour schedule. Manual run: GitHub → Actions → "LinkedIn job watch" → Run workflow. |
 
 ## Hard rules
