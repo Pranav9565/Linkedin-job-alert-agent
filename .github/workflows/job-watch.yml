@@ -1,0 +1,40 @@
+name: LinkedIn job watch
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"   # every 2 hours at :15 UTC (:45 IST)
+  workflow_dispatch: {}      # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check LinkedIn for new jobs
+        id: run
+        run: python3 job_watch.py
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_jobs.json matches.md state.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "run: ${{ steps.run.outputs.run_time }} – ${{ steps.run.outputs.new_matches }} new matches"
+            git push
+          fi

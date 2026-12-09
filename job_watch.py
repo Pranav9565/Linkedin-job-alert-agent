@@ -1,0 +1,375 @@
+#!/usr/bin/env python3
+"""LinkedIn job watcher.
+
+Reads companies.md and profile.json, searches LinkedIn's public (logged-out)
+job listings for each company, scores new jobs against the profile, and
+records them in seen_jobs.json and matches.md. Standard library only.
+
+Usage:
+  python3 job_watch.py              # normal run (writes files)
+  python3 job_watch.py --dry-run    # print the report, write nothing
+"""
+import argparse
+import html
+import json
+import os
+import random
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+IST = timezone(timedelta(hours=5, minutes=30))
+SEARCH_URL = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+POSTING_URL = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{}"
+VIEW_URL = "https://www.linkedin.com/jobs/view/{}"
+USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+)
+DAY_SECONDS = 86400
+WEEK_SECONDS = 7 * DAY_SECONDS
+
+# Searched every run; the others once per day (IST).
+EVERY_RUN_REGION = ("India", {"location": "India"})
+DAILY_REGIONS = [
+    ("United States", {"location": "United States"}),
+    ("Remote", {"location": "Worldwide", "f_WT": "2"}),
+]
+
+
+class Blocked(Exception):
+    """LinkedIn rate-limited or blocked us; stop making requests this run."""
+
+
+class BudgetExceeded(Exception):
+    """Hit the per-run request cap."""
+
+
+class Client:
+    def __init__(self, max_requests, delay_range):
+        self.max_requests = max_requests
+        self.delay_range = delay_range
+        self.count = 0
+
+    def get(self, url, retries=2):
+        if self.count >= self.max_requests:
+            raise BudgetExceeded()
+        if self.count:
+            time.sleep(random.uniform(*self.delay_range))
+        self.count += 1
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                return resp.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 999):
+                if retries:  # LinkedIn's 429s are often brief; back off and retry
+                    time.sleep(random.uniform(15, 30))
+                    return self.get(url, retries - 1)
+                raise Blocked("HTTP %d" % e.code)
+            if e.code in (400, 404):
+                return ""  # guest API answers 400 for an empty result page
+            raise
+
+
+# ---------- input files ----------
+
+def read_companies(path):
+    """Parse the markdown table in companies.md."""
+    companies = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line.startswith("|") or set(line) <= set("|-: "):
+                continue
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if cells[0].lower() == "company":
+                continue
+            cells += [""] * (5 - len(cells))
+            name, cid, careers, status, extra = cells[:5]
+            if not name or status.lower() == "paused":
+                continue
+            companies.append({
+                "name": name,
+                "id": re.sub(r"\D", "", cid),
+                "careers": careers,
+                "keywords": [k.strip() for k in extra.split(",") if k.strip()],
+            })
+    return companies
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, sort_keys=True, ensure_ascii=False)
+        f.write("\n")
+
+
+# ---------- LinkedIn parsing ----------
+
+def strip_tags(s):
+    s = re.sub(r"<(script|style)\b.*?</\1>", " ", s, flags=re.S | re.I)
+    s = re.sub(r"<br\s*/?>|</p>|</li>", "\n", s, flags=re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"[ \t\r\f\v]+", " ", html.unescape(s)).strip()
+
+
+def parse_cards(page):
+    jobs = []
+    for chunk in re.split(r"<li\b", page)[1:]:
+        m = re.search(r"urn:li:jobPosting:(\d+)", chunk) or re.search(r"/jobs/view/[^\"?]*?(\d{6,})", chunk)
+        if not m:
+            continue
+
+        def grab(pattern):
+            g = re.search(pattern, chunk, re.S)
+            return strip_tags(g.group(1)) if g else ""
+
+        jobs.append({
+            "id": m.group(1),
+            "title": grab(r'base-search-card__title[^>]*>(.*?)</h3>'),
+            "company": grab(r'base-search-card__subtitle[^>]*>(.*?)</h4>'),
+            "location": grab(r'job-search-card__location[^>]*>(.*?)</span>'),
+            "posted": (re.search(r'<time[^>]*datetime="([\d-]+)"', chunk) or [None, ""])[1],
+        })
+    return jobs
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+# ---------- matching ----------
+
+class Matcher:
+    def __init__(self, profile):
+        flags = re.I
+        self.p = profile
+        self.include = [re.compile(x, flags) for x in profile["title_include"]]
+        self.exclude = [re.compile(x, flags) for x in profile["title_exclude"]]
+        self.skills = {k: re.compile(v, flags) for k, v in profile["skills"].items()}
+        self.domain = re.compile(profile["domain_pattern"], flags)
+        self.years = re.compile(
+            r"(\d{1,2})\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*(?:years?|yrs?)\b[^.\n]{0,60}?experience",
+            flags,
+        )
+
+    def title_ok(self, title):
+        if not any(r.search(title) for r in self.include):
+            return False, "title not in target family"
+        for r in self.exclude:
+            if r.search(title):
+                return False, "title excluded (%s)" % r.pattern
+        return True, ""
+
+    def too_senior(self, text):
+        mins = [int(m.group(1)) for m in self.years.finditer(text) if int(m.group(1)) <= 30]
+        if mins and max(mins) > self.p["max_min_years"]:
+            return "asks for %d+ years" % max(mins)
+        return ""
+
+    def score(self, job, text, region, today):
+        p = self.p
+        hay = job["title"] + "\n" + text
+        skills = [k for k, r in self.skills.items() if r.search(hay)]
+        score = min(len(skills), p["skill_points_cap"])
+        reasons = list(skills)
+        dom = self.domain.search(hay)
+        if dom:
+            score += p["domain_points"]
+            reasons.append("domain: " + dom.group(0).lower())
+        loc = job["location"].lower()
+        if region == "Remote" or any(c in loc for c in p["preferred_locations"]):
+            score += p["preferred_location_points"]
+        elif region == "United States" or "united states" in loc or re.search(r",\s*[A-Z]{2}\b", job["location"]):
+            score += p["us_location_points"]
+        try:
+            if (today - date.fromisoformat(job["posted"])).days <= 1:
+                score += p["recent_points"]
+        except ValueError:
+            pass
+        return score, reasons
+
+
+# ---------- report ----------
+
+def render(now, new, low, problems, requests_used):
+    lines = ["## %s — %d new matches" % (now.strftime("%Y-%m-%d %H:%M IST"), len(new)), ""]
+    if new:
+        lines += ["### New matches"]
+        for j in new:
+            lines += [
+                "- **%s** — %s (%s) · score %d/10" % (j["title"], j["company"], j["location"], j["score"]),
+                "  %s" % VIEW_URL.format(j["id"]),
+                "  Why it fits: %s" % (", ".join(j["reasons"]) or "title match"),
+            ]
+        lines.append("")
+    if low:
+        lines += ["### Below threshold"]
+        for j in low:
+            lines.append("- %s — %s (%s) · score %d/10 · %s" % (
+                j["title"], j["company"], j["location"], j["score"], VIEW_URL.format(j["id"])))
+        lines.append("")
+    if problems:
+        lines += ["### Problems"] + ["- " + p for p in problems] + [""]
+    lines += ["<sub>%d LinkedIn requests</sub>" % requests_used, ""]
+    return "\n".join(lines) + "\n"
+
+
+def prepend_report(path, section):
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except FileNotFoundError:
+        text = "# Job matches\n\nNewest run first.\n"
+    idx = text.find("\n## ")
+    if idx == -1:
+        text = text.rstrip("\n") + "\n\n" + section
+    else:
+        text = text[: idx + 1] + section + "\n" + text[idx + 1:]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+# ---------- main ----------
+
+def main():
+    ap = argparse.ArgumentParser()
+    here = os.path.dirname(os.path.abspath(__file__))
+    ap.add_argument("--dir", default=here, help="folder holding the data files")
+    ap.add_argument("--companies", help="companies file (default: <dir>/companies.md)")
+    ap.add_argument("--dry-run", action="store_true", help="print the report, write nothing")
+    ap.add_argument("--max-requests", type=int, default=120)
+    ap.add_argument("--delay", type=float, nargs=2, default=(1.5, 3.0), metavar=("MIN", "MAX"))
+    args = ap.parse_args()
+
+    d = args.dir
+    profile = load_json(os.path.join(d, "profile.json"), None)
+    if profile is None:
+        sys.exit("profile.json missing or invalid")
+    companies = read_companies(args.companies or os.path.join(d, "companies.md"))
+    seen = load_json(os.path.join(d, "seen_jobs.json"), {})
+    state = load_json(os.path.join(d, "state.json"), {})
+
+    now = datetime.now(IST)
+    today = now.date()
+    wide = state.get("last_wide_search") != today.isoformat()
+    regions = [EVERY_RUN_REGION] + (DAILY_REGIONS if wide else [])
+    window = WEEK_SECONDS if not seen else DAY_SECONDS
+
+    matcher = Matcher(profile)
+    client = Client(args.max_requests, tuple(args.delay))
+    problems, candidates = [], {}
+    stop = None
+
+    if not companies:
+        problems.append("No active companies in companies.md — add some rows.")
+
+    # 1) search
+    for co in companies:
+        if stop:
+            break
+        keywords = profile["search_keywords"] + co["keywords"]
+        for region, params in regions:
+            if stop:
+                break
+            for kw in keywords:
+                q = {"keywords": kw if co["id"] else "%s %s" % (kw, co["name"]),
+                     "f_TPR": "r%d" % window, "start": "0"}
+                q.update(params)
+                if co["id"]:
+                    q["f_C"] = co["id"]
+                url = SEARCH_URL + "?" + urllib.parse.urlencode(q)
+                try:
+                    cards = parse_cards(client.get(url))
+                except Blocked as e:
+                    stop = "LinkedIn blocked further requests (%s) while searching %s; remaining companies skipped." % (e, co["name"])
+                    break
+                except BudgetExceeded:
+                    stop = "Hit the %d-request cap while searching %s; remaining companies skipped." % (args.max_requests, co["name"])
+                    break
+                except Exception as e:  # network errors etc.
+                    problems.append("%s (%s, '%s'): %s" % (co["name"], region, kw, e))
+                    continue
+                for c in cards:
+                    if not co["id"] and norm(co["name"]) not in norm(c["company"]):
+                        continue
+                    c["company"] = c["company"] or co["name"]
+                    c["region"] = region
+                    candidates.setdefault(c["id"], c)
+
+    # 2) filter, fetch descriptions, score
+    new, low = [], []
+    postponed = 0
+    for job in candidates.values():
+        if job["id"] in seen:
+            continue
+        ok, _ = matcher.title_ok(job["title"])
+        if not ok:
+            continue
+        if stop:
+            postponed += 1  # not marked seen, so a later run scores it properly
+            continue
+        try:
+            text = strip_tags(client.get(POSTING_URL.format(job["id"])))
+        except Blocked as e:
+            stop = "LinkedIn blocked further requests (%s) while reading job descriptions." % e
+            postponed += 1
+            continue
+        except BudgetExceeded:
+            stop = "Hit the %d-request cap while reading job descriptions." % args.max_requests
+            postponed += 1
+            continue
+        except Exception as e:
+            problems.append("job %s description: %s (will retry next run)" % (job["id"], e))
+            continue
+        record = {"first_seen": today.isoformat(), "company": job["company"], "title": job["title"]}
+        senior = matcher.too_senior(text)
+        if senior:
+            record["dropped"] = senior
+        else:
+            job["score"], job["reasons"] = matcher.score(job, text, job["region"], today)
+            record["score"] = job["score"]
+            (new if job["score"] >= profile["min_score"] else low).append(job)
+        seen[job["id"]] = record
+
+    if stop:
+        problems.append(stop)
+    if postponed:
+        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet)." % postponed)
+    new.sort(key=lambda j: -j["score"])
+    low.sort(key=lambda j: -j["score"])
+    report = render(now, new, low, problems, client.count)
+
+    if args.dry_run:
+        print(report)
+    else:
+        save_json(os.path.join(d, "seen_jobs.json"), seen)
+        if wide and not stop:
+            state["last_wide_search"] = today.isoformat()
+        save_json(os.path.join(d, "state.json"), state)
+        prepend_report(os.path.join(d, "matches.md"), report)
+        print(report)
+
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write("new_matches=%d\nrun_time=%s\n" % (len(new), now.strftime("%Y-%m-%d %H:%M IST")))
+
+
+if __name__ == "__main__":
+    main()

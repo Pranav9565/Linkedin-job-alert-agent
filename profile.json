@@ -1,0 +1,64 @@
+{
+  "_note": "Matching rules used by job_watch.py. Patterns are case-insensitive regular expressions. Edit here to tune matching; record why in CLAUDE.md's Learnings log.",
+
+  "search_keywords": ["software engineer", "systems engineer"],
+
+  "title_include": [
+    "software engineer",
+    "software dev(elopment)? engineer",
+    "software engr",
+    "engineer (ii|iii|2|3)\\b.*software",
+    "\\bsde\\b",
+    "\\bswe\\b",
+    "back[- ]?end",
+    "platform engineer",
+    "systems? engineer",
+    "member of technical staff",
+    "\\bmts\\b",
+    "infrastructure engineer",
+    "\\bdeveloper\\b"
+  ],
+
+  "title_exclude": [
+    "\\bintern", "graduate", "\\bjunior\\b", "\\bjr\\.?\\b", "associate", "trainee", "fresher",
+    "principal", "distinguished", "architect", "director", "\\bvp\\b", "vice president", "\\bhead\\b",
+    "manager", "\\blead\\b",
+    "^staff\\b", "staff (software|engineer|systems)", "senior staff",
+    "\\b(sde|software engineer|engineer)\\s*(i|1)\\b",
+    "\\b(mts|sde|engineer)\\s*:?\\s*([5-9]|v|vi)\\b",
+    "\\bqa\\b", "quality", "\\btest(ing)? engineer", "\\bsdet\\b", "automation test",
+    "front[- ]?end", "\\bui\\b", "\\bios\\b", "android", "mobile",
+    "sales", "pre-?sales", "solutions? (engineer|architect)", "support engineer", "customer", "field",
+    "data analyst", "recruit", "hardware", "mechanical", "electrical", "verification", "\\basic\\b", "\\bfpga\\b"
+  ],
+
+  "max_min_years": 8,
+
+  "skills": {
+    "C++": "c\\+\\+|\\bcpp\\b",
+    "Go": "golang|(?-i:\\bGo\\b)(?![- ]to)",
+    "Python": "python",
+    "Linux": "linux",
+    "REST APIs": "\\brest(ful)?\\b",
+    "Distributed systems": "distributed systems?",
+    "High availability": "high[- ]availability|(?-i:\\bHA\\b)",
+    "Disaster recovery": "disaster recovery|(?-i:\\bDR\\b)(?!\\.)",
+    "Networking": "networking|tcp/ip|\\bdns\\b",
+    "Network security": "network security|firewall|\\btls\\b|\\bssl\\b",
+    "Certificate management": "certificate|\\bpki\\b|x\\.509",
+    "Active Directory / LDAP": "active directory|\\bldap\\b|kerberos",
+    "Generative AI": "generative ai|\\bgenai\\b|\\bllms?\\b",
+    "Robot Framework": "robot framework"
+  },
+  "skill_points_cap": 5,
+
+  "domain_pattern": "distributed|storage|backup|disaster recovery|infrastructure|platform|security|identity|data protection|file ?system|kubernetes|cloud",
+  "domain_points": 2,
+
+  "preferred_locations": ["pune", "bengaluru", "bangalore", "hyderabad", "mumbai", "noida", "gurgaon", "gurugram", "remote"],
+  "preferred_location_points": 2,
+  "us_location_points": 1,
+  "recent_points": 1,
+
+  "min_score": 5
+}
