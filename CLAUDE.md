@@ -54,7 +54,7 @@ This file is the agent's instructions. **It is meant to keep improving**: whenev
 
 ## Email
 
-- **To:** my own Gmail address only: `ALERT_EMAIL` = **<set during setup>**. Never send to anyone else.
+- **To:** my own Gmail address only: `ALERT_EMAIL` = **pranav.pawar.job@gmail.com**. Never send to anyone else.
 - **Subject:** `<N> new job matches – <YYYY-MM-DD HH:MM IST>`
 - **Body:** one block per job, highest score first:
   ```
