@@ -1,8 +1,8 @@
 # Job-Watch Agent
 
-This repo checks LinkedIn jobs at a list of companies every 2 hours and records new openings that fit my profile in `matches.md` (I read it in the GitHub mobile app and get a notification for each commit).
+This repo checks LinkedIn every 5 hours for jobs **posted in the last 24 hours** that fit my profile, and records them in `matches.md` (I read it in the GitHub mobile app and get a notification for each commit). Five hours apart gives me time to check and apply between runs without seeing repeats.
 
-**How it runs:** a GitHub Actions workflow (`.github/workflows/job-watch.yml`) runs `job_watch.py` on GitHub's servers every 2 hours, then commits `matches.md`, `seen_jobs.json` and `state.json`. No Claude account link, email, or token is involved. My Mac doesn't need to be on.
+**How it runs:** a GitHub Actions workflow (`.github/workflows/job-watch.yml`) runs `job_watch.py` on GitHub's servers every 5 hours (05:45, 10:45, 15:45, 20:45, 01:45 IST), then commits `matches.md`, `seen_jobs.json` and `state.json`. No Claude account link, email, or token is involved. My Mac doesn't need to be on.
 
 **This file is meant to keep improving.** When I give feedback on matches (in a Claude session here), Claude should:
 1. Turn the feedback into a rule change in `profile.json` (titles, exclusions, skills, scoring, threshold) or a code change in `job_watch.py`.
@@ -36,11 +36,17 @@ This repo checks LinkedIn jobs at a list of companies every 2 hours and records 
 
 ## Searches
 
-Two kinds, watched companies first so they get the request budget first:
-1. **Watched companies** (`companies.md`): keywords from `profile.json` → `search_keywords` (`software engineer`, `systems engineer`) plus that company's extra keywords column. Region **India** every run; **United States** and **Remote (worldwide)** once per day (tracked in `state.json`).
-2. **Skill searches** (`profile.json` → `skill_searches`, e.g. "software engineer C++ Linux", "backend engineer golang"): LinkedIn-wide, no company filter. **India** every run, **Remote** once per day, no US.
+Only jobs **posted in the last 24 hours** (`f_TPR=r86400`, newest first). Two kinds of search:
+1. **Watched companies** (`companies.md`, 22 companies): `search_keywords` (`software engineer`) plus the company's extra keywords, in **India**, **United States** and **Remote (worldwide)**.
+2. **Skill searches** (`profile.json` → `skill_searches`, e.g. "software engineer C++ Linux", "systems engineer network security"): LinkedIn-wide, no company filter, **India** and **Remote**.
 
-Descriptions are read in priority order: watched companies → preferred cities/remote → rest of India → elsewhere, newest first within each group.
+**Rotation:** each (company or skill search, keyword, region) is one slot, about 82 in total. LinkedIn blocks after a few dozen requests, so each run does the next ¼ of the slots (`rotation_runs` = 4) and saves its place in `state.json` → `cursor`. Every slot comes round every 4 runs × 5 h = 20 h, inside the 24 h window, so nothing is missed. The footer of each report says which companies that run covered.
+
+**Pending jobs:** if LinkedIn cuts a run off before a job's description is read, the job is saved in `state.json` → `pending` and read first next run (dropped once it's 24 h old).
+
+Descriptions are read in priority order: pending → watched companies → preferred cities/remote → rest of India → elsewhere, newest first within each group.
+
+**Known gap:** each search reads only LinkedIn's first page (10 results). Very large companies (Amazon, Microsoft, Google) can post more than 10 matching jobs in a day per region; if they seem under-covered, add a LinkedIn ID or a narrower extra keyword for them.
 - Uses LinkedIn's public guest endpoints (`/jobs-guest/jobs/api/seeMoreJobPostings/search` with `f_C=<company ID>`, past 24h; past week on the very first run) and `/jobs-guest/jobs/api/jobPosting/<id>` for descriptions.
 - With no LinkedIn ID, it searches `<keyword> <company name>` and keeps only cards whose company name matches.
 - Polite: 2–4 s random delay, max 60 requests per run (keeps runs at ~3–4 min, inside GitHub's free 2,000 min/month), stops on HTTP 429/999 and records it under Problems.
@@ -54,9 +60,9 @@ Descriptions are read in priority order: watched companies → preferred cities/
 | `profile.json` | Machine-readable matching rules. Tune here. |
 | `job_watch.py` | The checker (Python 3.9+, standard library only). `--dry-run` prints the report without writing. |
 | `seen_jobs.json` | Job ID → first seen date, title, company, score or drop reason. Seen jobs are never reported again. |
-| `state.json` | Date of the last daily US/Remote search. |
+| `state.json` | Rotation cursor and pending jobs (see Searches). |
 | `matches.md` | Report per run, newest first. |
-| `.github/workflows/job-watch.yml` | The 2-hour schedule. Manual run: GitHub → Actions → "LinkedIn job watch" → Run workflow. |
+| `.github/workflows/job-watch.yml` | The 5-hour schedule. Manual run: GitHub → Actions → "LinkedIn job watch" → Run workflow. |
 
 ## Hard rules
 
@@ -74,3 +80,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-09: Connecting a personal GitHub to the work Claude account isn't allowed either, so Claude cloud schedules are out. Switched to a GitHub Actions + Python script.
 - 2026-12-09: First test (Nutanix, Rubrik by name): parsing works. LinkedIn 429s show up after ~20 requests, so jobs whose description couldn't be fetched are postponed (not marked seen) rather than scored on title only. Level 5+ titles (MTS 5, Engineer V) excluded; level 4 kept as borderline.
 - 2026-12-09: Watching Fortinet and SonicWall. Added LinkedIn-wide skill searches with a 40% skill-match rule (my idea: don't rely only on a company list). First test: strong Fortinet/SonicWall security roles scored 8–9/10 but matched only 4–5 of 14 skills (29–36%), so 40% may be too strict for skill-search jobs; revisit after a few days of results.
+- 2026-12-09: Watching 22 companies (Nutanix, Rubrik, NetApp, Commvault, Pure Storage, NVIDIA, Maersk, JPMorgan, Autodesk, EPAM Systems, SentinelOne, Salesforce, Amazon, Microsoft, Adobe, Fortinet, SonicWall, Dell, DDN, Marvell, FlexTrade, Google). I only want jobs posted in the last 24 h, checked every 5 h (not 2 h) so I can apply between runs without repeats. Added the search rotation and pending queue to stay under LinkedIn's limits; per-company keyword cut to "software engineer" only. Wrote "Marvel" → assumed Marvell Technology.

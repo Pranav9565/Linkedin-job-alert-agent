@@ -31,11 +31,9 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 DAY_SECONDS = 86400
-WEEK_SECONDS = 7 * DAY_SECONDS
 
-# Searched every run; the others once per day (IST).
-EVERY_RUN_REGION = ("India", {"location": "India"})
-DAILY_REGIONS = [
+REGIONS = [
+    ("India", {"location": "India"}),
     ("United States", {"location": "United States"}),
     ("Remote", {"location": "Worldwide", "f_WT": "2"}),
 ]
@@ -145,6 +143,7 @@ def parse_cards(page):
             "company": grab(r'base-search-card__subtitle[^>]*>(.*?)</h4>'),
             "location": grab(r'job-search-card__location[^>]*>(.*?)</span>'),
             "posted": (re.search(r'<time[^>]*datetime="([\d-]+)"', chunk) or [None, ""])[1],
+            "posted_text": grab(r'job-search-card__listdate[^>]*>(.*?)</time>'),
         })
     return jobs
 
@@ -209,7 +208,7 @@ class Matcher:
 
 # ---------- report ----------
 
-def render(now, new, low, problems, requests_used):
+def render(now, new, low, problems, footer):
     lines = ["## %s — %d new matches" % (now.strftime("%Y-%m-%d %H:%M IST"), len(new)), ""]
     if new:
         lines += ["### New matches"]
@@ -217,7 +216,8 @@ def render(now, new, low, problems, requests_used):
             lines += [
                 "- **%s** — %s (%s) · score %d/10 · %s · via %s" % (
                     j["title"], j["company"], j["location"], j["score"], j["skills_label"], j["source"]),
-                "  %s" % VIEW_URL.format(j["id"]),
+                "  %s%s" % (VIEW_URL.format(j["id"]),
+                            " · posted %s" % j["posted_text"] if j.get("posted_text") else ""),
                 "  Why it fits: %s" % (", ".join(j["reasons"]) or "title match"),
             ]
         lines.append("")
@@ -229,7 +229,7 @@ def render(now, new, low, problems, requests_used):
         lines.append("")
     if problems:
         lines += ["### Problems"] + ["- " + p for p in problems] + [""]
-    lines += ["<sub>%d LinkedIn requests</sub>" % requests_used, ""]
+    lines += ["<sub>%s</sub>" % footer, ""]
     return "\n".join(lines) + "\n"
 
 
@@ -270,35 +270,51 @@ def main():
 
     now = datetime.now(IST)
     today = now.date()
-    wide = state.get("last_wide_search") != today.isoformat()
-    regions = [EVERY_RUN_REGION] + (DAILY_REGIONS if wide else [])
-    window = WEEK_SECONDS if not seen else DAY_SECONDS
 
     matcher = Matcher(profile)
     client = Client(args.max_requests, tuple(args.delay))
     problems, candidates = [], {}
     stop = None
 
+    # Jobs found earlier whose description we couldn't read yet; keep them for up to a day.
+    pending = {}
+    for jid, card in state.get("pending", {}).items():
+        try:
+            age = (now - datetime.fromisoformat(card["found_at"])).total_seconds()
+        except (KeyError, ValueError):
+            continue
+        if age < DAY_SECONDS and jid not in seen:
+            pending[jid] = card
+    candidates.update(pending)
+
     skill_searches = profile.get("skill_searches", [])
     if not companies and not skill_searches:
         problems.append("No active companies in companies.md and no skill_searches in profile.json.")
 
-    # 1) search: watched companies first (so they get the request budget first), then skill searches
+    # 1) search. Every (company or skill search, region) pair is one task. Each run takes the next
+    # slice of the task list, so every task comes round once per `rotation_runs` runs
+    # (4 runs x 5 h = every 20 h, inside the 24 h posting window).
     tasks = []
     for co in companies:
-        for region, params in regions:
+        for region, params in REGIONS:
             for kw in profile["search_keywords"] + co["keywords"]:
                 tasks.append((co, kw, region, params))
-    for region, params in regions:
+    for region, params in REGIONS:
         if region == "United States":
             continue  # skill searches: India + Remote only, to keep request volume down
         for kw in skill_searches:
             tasks.append((None, kw, region, params))
 
-    for co, kw, region, params in tasks:
+    n = len(tasks)
+    cursor = state.get("cursor", 0) % n if n else 0
+    batch = -(-n // max(1, profile.get("rotation_runs", 4))) if n else 0  # ceil
+    todo = [tasks[(cursor + i) % n] for i in range(batch)]
+    done = 0
+
+    for co, kw, region, params in todo:
         label = co["name"] if co else "skill search '%s'" % kw
         q = {"keywords": kw if (co is None or co["id"]) else "%s %s" % (kw, co["name"]),
-             "f_TPR": "r%d" % window, "start": "0"}
+             "f_TPR": "r%d" % DAY_SECONDS, "sortBy": "DD", "start": "0"}  # posted in last 24 h, newest first
         q.update(params)
         if co and co["id"]:
             q["f_C"] = co["id"]
@@ -313,24 +329,30 @@ def main():
             break
         except Exception as e:  # network errors etc.
             problems.append("%s (%s, '%s'): %s" % (label, region, kw, e))
+            done += 1
             continue
+        done += 1
         for c in cards:
             if co and not co["id"] and norm(co["name"]) not in norm(c["company"]):
                 continue
             c["company"] = c["company"] or (co["name"] if co else "")
             c["region"] = region
             c["source"] = "watched company" if co else "skill search"
+            c["found_at"] = now.isoformat()
             candidates.setdefault(c["id"], c)
+    searched = sorted({(t[0]["name"] if t[0] else "skill search") for t in todo[:done]})
 
     # 2) filter, fetch descriptions, score
     new, low = [], []
-    postponed = 0
+    postponed = {}
     preferred = profile["preferred_locations"]
 
     def tier(job):
         # Read descriptions in this order, since LinkedIn may cut us off part-way:
         # watched companies, then preferred cities/remote, then India, then the rest.
         loc = job["location"].lower()
+        if job["id"] in pending:
+            return -1  # left over from last run; read before it ages out
         if job["source"] == "watched company":
             return 0
         if job["region"] == "Remote" or any(c in loc for c in preferred):
@@ -347,17 +369,17 @@ def main():
         if not ok:
             continue
         if stop:
-            postponed += 1  # not marked seen, so a later run scores it properly
+            postponed[job["id"]] = job  # kept in state.json; read first next run
             continue
         try:
             text = strip_tags(client.get(POSTING_URL.format(job["id"])))
         except Blocked as e:
             stop = "LinkedIn blocked further requests (%s) while reading job descriptions." % e
-            postponed += 1
+            postponed[job["id"]] = job
             continue
         except BudgetExceeded:
             stop = "Hit the %d-request cap while reading job descriptions." % args.max_requests
-            postponed += 1
+            postponed[job["id"]] = job
             continue
         except Exception as e:
             problems.append("job %s description: %s (will retry next run)" % (job["id"], e))
@@ -382,17 +404,20 @@ def main():
     if stop:
         problems.append(stop)
     if postponed:
-        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet)." % postponed)
+        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet)." % len(postponed))
     new.sort(key=lambda j: -j["score"])
     low.sort(key=lambda j: -j["score"])
-    report = render(now, new, low, problems, client.count)
+    footer = "Searched %d of %d rotation slots this run: %s · %d LinkedIn requests" % (
+        done, n, ", ".join(searched) or "none", client.count)
+    report = render(now, new, low, problems, footer)
 
     if args.dry_run:
         print(report)
     else:
         save_json(os.path.join(d, "seen_jobs.json"), seen)
-        if wide and not stop:
-            state["last_wide_search"] = today.isoformat()
+        state.pop("last_wide_search", None)
+        state["cursor"] = (cursor + done) % n if n else 0
+        state["pending"] = postponed
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
         print(report)

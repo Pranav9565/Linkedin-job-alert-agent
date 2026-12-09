@@ -1,7 +1,7 @@
 {
   "_note": "Matching rules used by job_watch.py. Patterns are case-insensitive regular expressions. Edit here to tune matching; record why in CLAUDE.md's Learnings log.",
 
-  "search_keywords": ["software engineer", "systems engineer"],
+  "search_keywords": ["software engineer"],
 
   "skill_searches": [
     "software engineer C++ Linux",
@@ -11,6 +11,8 @@
     "software engineer python REST API"
   ],
   "skill_match_ratio": 0.4,
+
+  "rotation_runs": 4,
 
   "title_include": [
     "software engineer",

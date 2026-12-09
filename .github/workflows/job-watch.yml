@@ -2,7 +2,7 @@ name: LinkedIn job watch
 
 on:
   schedule:
-    - cron: "15 */2 * * *"   # every 2 hours at :15 UTC (:45 IST)
+    - cron: "15 */5 * * *"   # every 5 hours at :15 UTC: 05:45, 10:45, 15:45, 20:45, 01:45 IST
   workflow_dispatch: {}      # "Run workflow" button for manual runs
 
 permissions:
