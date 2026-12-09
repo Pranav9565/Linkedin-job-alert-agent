@@ -34,7 +34,7 @@ This repo checks LinkedIn every 5 hours for jobs **posted in the last 24 hours**
 - +2 if the domain is distributed systems, storage, backup/DR, infrastructure/platform, security/identity, cloud.
 - +2 if the location is a preferred city or remote; +1 if US.
 - +1 if posted in the last day.
-- **Watched-company jobs:** score ≥ `min_score` (5) goes under **New matches**; lower scores go under **Below threshold** so I can tune.
+- **Watched-company jobs:** score ≥ `min_score` (5) **and** at least `min_skills_strong` (3) of my skills goes under **New matches**; otherwise **Below threshold** so I can tune.
 - **Skill-search jobs (any company):** strong match if the description mentions at least `skill_match_ratio` (40%) of my 14 skills, i.e. 6+; "below threshold" at `skill_below_ratio` (25%–40%); anything lower is recorded in `seen_jobs.json` silently.
 - Every listed job shows `skills x/14 (y%)` and whether it came "via watched company" or "via skill search".
 
@@ -91,3 +91,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-09: Added the private job website (Cloudflare Pages + Access, only my Gmail). Cards show summary + expandable excerpt; both strong and below-threshold jobs; kept 30 days. Skill-search jobs at 25–40% skill match now go to "below threshold" instead of being hidden.
 - 2026-12-09: Website redesigned (premium look, dates as "3 December", grouped by posting date, newest first). Searches now run in random order and a refused search is skipped instead of ending the run; stop only after 3 refusals in a row. Added "C++ developer", "golang developer" and storage/DR skill searches. Excluded "Engr I"/"Developer 1" entry-level titles. Open question: the 23:13 run was refused on its very first request from GitHub, so if reports keep showing "0 ok", switch the data source (company careers APIs) or where it runs.
 - 2026-12-09: First run with skip-on-block from GitHub: ~28 of 38 LinkedIn requests worked; 429s come back instantly and interleave with successes. Cut the cool-off from 30–45 s to 10–20 s (the run took ~11 min, mostly cool-offs).
+- 2026-12-09: First real results (11 matches, mostly Microsoft). Tuning: watched-company strong matches now also need ≥ `min_skills_strong` (3) of my skills (a Dell "IT" role scored 6 with 1 skill); excluded US security-clearance roles (CTJ, Poly/polygraph, clearance, TS/SCI, Secret) — assumed I can't hold a US clearance; revert if wrong.

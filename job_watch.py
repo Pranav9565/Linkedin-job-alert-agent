@@ -486,7 +486,9 @@ def main():
                 elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
                     low.append(job)
             else:
-                (new if job["score"] >= profile["min_score"] else low).append(job)
+                n_skills = round(job["skill_ratio"] * len(matcher.skills))
+                strong = job["score"] >= profile["min_score"] and n_skills >= profile.get("min_skills_strong", 0)
+                (new if strong else low).append(job)
         seen[job["id"]] = record
 
     if stop:

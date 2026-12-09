@@ -45,7 +45,8 @@
     "\\bqa\\b", "quality", "\\btest(ing)? engineer", "\\bsdet\\b", "automation test",
     "front[- ]?end", "\\bui\\b", "\\bios\\b", "android", "mobile",
     "sales", "pre-?sales", "solutions? (engineer|architect)", "support engineer", "customer", "field",
-    "data analyst", "recruit", "hardware", "mechanical", "electrical", "verification", "\\basic\\b", "\\bfpga\\b"
+    "data analyst", "recruit",
+    "\\bctj\\b", "\\bpoly(graph)?\\b", "clearance", "\\bts/sci\\b", "\\bsecret\\b", "hardware", "mechanical", "electrical", "verification", "\\basic\\b", "\\bfpga\\b"
   ],
 
   "max_min_years": 8,
@@ -76,5 +77,6 @@
   "us_location_points": 1,
   "recent_points": 1,
 
-  "min_score": 5
+  "min_score": 5,
+  "min_skills_strong": 3
 }
