@@ -25,6 +25,8 @@ jobs:
 
       - name: Check LinkedIn for new jobs
         id: run
+        env:
+          PYTHONUNBUFFERED: "1"
         run: python3 job_watch.py
 
       - name: Commit results

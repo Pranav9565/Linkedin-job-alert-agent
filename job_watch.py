@@ -39,6 +39,11 @@ REGIONS = [
 ]
 
 
+def log(msg):
+    """Progress line, shown live in the GitHub Actions log."""
+    print(msg, file=sys.stderr, flush=True)
+
+
 class Blocked(Exception):
     """LinkedIn rate-limited or blocked us; stop making requests this run."""
 
@@ -63,10 +68,15 @@ class Client:
             url,
             headers={"User-Agent": USER_AGENT, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"},
         )
+        started = time.time()
+        what = urllib.parse.urlparse(url).path.rsplit("/", 1)[-1][:40]
         try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                return resp.read().decode("utf-8", "replace")
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                body = resp.read().decode("utf-8", "replace")
+            log("#%d %s -> 200 (%.1fs)" % (self.count, what, time.time() - started))
+            return body
         except urllib.error.HTTPError as e:
+            log("#%d %s -> HTTP %d (%.1fs)" % (self.count, what, e.code, time.time() - started))
             if e.code in (429, 999):
                 if retries:  # LinkedIn's 429s are often brief; back off and retry
                     time.sleep(random.uniform(15, 30))
@@ -74,6 +84,9 @@ class Client:
                 raise Blocked("HTTP %d" % e.code)
             if e.code in (400, 404):
                 return ""  # guest API answers 400 for an empty result page
+            raise
+        except Exception as e:
+            log("#%d %s -> %s (%.1fs)" % (self.count, what, e, time.time() - started))
             raise
 
 
@@ -313,6 +326,7 @@ def main():
 
     for co, kw, region, params in todo:
         label = co["name"] if co else "skill search '%s'" % kw
+        log("search: %s · '%s' · %s" % (label, kw, region))
         q = {"keywords": kw if (co is None or co["id"]) else "%s %s" % (kw, co["name"]),
              "f_TPR": "r%d" % DAY_SECONDS, "sortBy": "DD", "start": "0"}  # posted in last 24 h, newest first
         q.update(params)
