@@ -186,6 +186,8 @@ class Matcher:
         p = self.p
         hay = job["title"] + "\n" + text
         skills = [k for k, r in self.skills.items() if r.search(hay)]
+        job["skill_ratio"] = len(skills) / float(len(self.skills))
+        job["skills_label"] = "skills %d/%d (%d%%)" % (len(skills), len(self.skills), round(100 * job["skill_ratio"]))
         score = min(len(skills), p["skill_points_cap"])
         reasons = list(skills)
         dom = self.domain.search(hay)
@@ -213,7 +215,8 @@ def render(now, new, low, problems, requests_used):
         lines += ["### New matches"]
         for j in new:
             lines += [
-                "- **%s** — %s (%s) · score %d/10" % (j["title"], j["company"], j["location"], j["score"]),
+                "- **%s** — %s (%s) · score %d/10 · %s · via %s" % (
+                    j["title"], j["company"], j["location"], j["score"], j["skills_label"], j["source"]),
                 "  %s" % VIEW_URL.format(j["id"]),
                 "  Why it fits: %s" % (", ".join(j["reasons"]) or "title match"),
             ]
@@ -221,8 +224,8 @@ def render(now, new, low, problems, requests_used):
     if low:
         lines += ["### Below threshold"]
         for j in low:
-            lines.append("- %s — %s (%s) · score %d/10 · %s" % (
-                j["title"], j["company"], j["location"], j["score"], VIEW_URL.format(j["id"])))
+            lines.append("- %s — %s (%s) · score %d/10 · %s · %s" % (
+                j["title"], j["company"], j["location"], j["score"], j["skills_label"], VIEW_URL.format(j["id"])))
         lines.append("")
     if problems:
         lines += ["### Problems"] + ["- " + p for p in problems] + [""]
@@ -253,8 +256,8 @@ def main():
     ap.add_argument("--dir", default=here, help="folder holding the data files")
     ap.add_argument("--companies", help="companies file (default: <dir>/companies.md)")
     ap.add_argument("--dry-run", action="store_true", help="print the report, write nothing")
-    ap.add_argument("--max-requests", type=int, default=120)
-    ap.add_argument("--delay", type=float, nargs=2, default=(1.5, 3.0), metavar=("MIN", "MAX"))
+    ap.add_argument("--max-requests", type=int, default=60)
+    ap.add_argument("--delay", type=float, nargs=2, default=(2.0, 4.0), metavar=("MIN", "MAX"))
     args = ap.parse_args()
 
     d = args.dir
@@ -276,46 +279,68 @@ def main():
     problems, candidates = [], {}
     stop = None
 
-    if not companies:
-        problems.append("No active companies in companies.md — add some rows.")
+    skill_searches = profile.get("skill_searches", [])
+    if not companies and not skill_searches:
+        problems.append("No active companies in companies.md and no skill_searches in profile.json.")
 
-    # 1) search
+    # 1) search: watched companies first (so they get the request budget first), then skill searches
+    tasks = []
     for co in companies:
-        if stop:
-            break
-        keywords = profile["search_keywords"] + co["keywords"]
         for region, params in regions:
-            if stop:
-                break
-            for kw in keywords:
-                q = {"keywords": kw if co["id"] else "%s %s" % (kw, co["name"]),
-                     "f_TPR": "r%d" % window, "start": "0"}
-                q.update(params)
-                if co["id"]:
-                    q["f_C"] = co["id"]
-                url = SEARCH_URL + "?" + urllib.parse.urlencode(q)
-                try:
-                    cards = parse_cards(client.get(url))
-                except Blocked as e:
-                    stop = "LinkedIn blocked further requests (%s) while searching %s; remaining companies skipped." % (e, co["name"])
-                    break
-                except BudgetExceeded:
-                    stop = "Hit the %d-request cap while searching %s; remaining companies skipped." % (args.max_requests, co["name"])
-                    break
-                except Exception as e:  # network errors etc.
-                    problems.append("%s (%s, '%s'): %s" % (co["name"], region, kw, e))
-                    continue
-                for c in cards:
-                    if not co["id"] and norm(co["name"]) not in norm(c["company"]):
-                        continue
-                    c["company"] = c["company"] or co["name"]
-                    c["region"] = region
-                    candidates.setdefault(c["id"], c)
+            for kw in profile["search_keywords"] + co["keywords"]:
+                tasks.append((co, kw, region, params))
+    for region, params in regions:
+        if region == "United States":
+            continue  # skill searches: India + Remote only, to keep request volume down
+        for kw in skill_searches:
+            tasks.append((None, kw, region, params))
+
+    for co, kw, region, params in tasks:
+        label = co["name"] if co else "skill search '%s'" % kw
+        q = {"keywords": kw if (co is None or co["id"]) else "%s %s" % (kw, co["name"]),
+             "f_TPR": "r%d" % window, "start": "0"}
+        q.update(params)
+        if co and co["id"]:
+            q["f_C"] = co["id"]
+        url = SEARCH_URL + "?" + urllib.parse.urlencode(q)
+        try:
+            cards = parse_cards(client.get(url))
+        except Blocked as e:
+            stop = "LinkedIn blocked further requests (%s) at %s (%s); remaining searches skipped." % (e, label, region)
+            break
+        except BudgetExceeded:
+            stop = "Hit the %d-request cap at %s (%s); remaining searches skipped." % (args.max_requests, label, region)
+            break
+        except Exception as e:  # network errors etc.
+            problems.append("%s (%s, '%s'): %s" % (label, region, kw, e))
+            continue
+        for c in cards:
+            if co and not co["id"] and norm(co["name"]) not in norm(c["company"]):
+                continue
+            c["company"] = c["company"] or (co["name"] if co else "")
+            c["region"] = region
+            c["source"] = "watched company" if co else "skill search"
+            candidates.setdefault(c["id"], c)
 
     # 2) filter, fetch descriptions, score
     new, low = [], []
     postponed = 0
-    for job in candidates.values():
+    preferred = profile["preferred_locations"]
+
+    def tier(job):
+        # Read descriptions in this order, since LinkedIn may cut us off part-way:
+        # watched companies, then preferred cities/remote, then India, then the rest.
+        loc = job["location"].lower()
+        if job["source"] == "watched company":
+            return 0
+        if job["region"] == "Remote" or any(c in loc for c in preferred):
+            return 1
+        return 2 if "india" in loc else 3
+
+    ordered = sorted(candidates.values(), key=lambda j: j["posted"], reverse=True)  # newest first...
+    ordered.sort(key=tier)  # ...within each tier (sort is stable)
+
+    for job in ordered:
         if job["id"] in seen:
             continue
         ok, _ = matcher.title_ok(job["title"])
@@ -344,7 +369,14 @@ def main():
         else:
             job["score"], job["reasons"] = matcher.score(job, text, job["region"], today)
             record["score"] = job["score"]
-            (new if job["score"] >= profile["min_score"] else low).append(job)
+            record["skill_ratio"] = round(job["skill_ratio"], 2)
+            record["source"] = job["source"]
+            if job["source"] == "skill search":
+                # Any company: list it only if enough of my skills appear in the description.
+                if job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4):
+                    new.append(job)
+            else:
+                (new if job["score"] >= profile["min_score"] else low).append(job)
         seen[job["id"]] = record
 
     if stop:

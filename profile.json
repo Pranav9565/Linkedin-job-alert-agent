@@ -3,6 +3,15 @@
 
   "search_keywords": ["software engineer", "systems engineer"],
 
+  "skill_searches": [
+    "software engineer C++ Linux",
+    "backend engineer golang",
+    "software engineer distributed systems",
+    "systems engineer network security",
+    "software engineer python REST API"
+  ],
+  "skill_match_ratio": 0.4,
+
   "title_include": [
     "software engineer",
     "software dev(elopment)? engineer",

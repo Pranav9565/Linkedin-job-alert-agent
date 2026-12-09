@@ -4,4 +4,5 @@ One company per row. `LinkedIn ID` is the number after `f_C=` in the URL when yo
 
 | Company | LinkedIn ID | Careers page | Status | Extra keywords |
 |---|---|---|---|---|
-| Example Co (replace me) |  | https://example.com/careers | paused |  |
+| Fortinet |  | https://www.fortinet.com/corporate/careers | active |  |
+| SonicWall |  | https://www.sonicwall.com/careers/ | active |  |
