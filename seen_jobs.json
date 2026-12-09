@@ -1,1 +1,96 @@
-{}
+{
+  "4462823377": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer"
+  },
+  "4482465941": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer II"
+  },
+  "4484086355": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer - CoreAI"
+  },
+  "4491199360": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-09",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer (Python/Node.JS , AWS)"
+  },
+  "4499313947": {
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-09",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer - IT"
+  },
+  "4499318672": {
+    "company": "Dell Technologies",
+    "dropped": "asks for 15+ years",
+    "first_seen": "2026-12-09",
+    "title": "Technical Staff, Software Engineer - IT"
+  },
+  "4500053819": {
+    "company": "SalesForce-ad",
+    "first_seen": "2026-12-09",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineering SMTS (Mulesoft)"
+  },
+  "4500299715": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer II - CTJ - Poly"
+  },
+  "4500402667": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer II - CTJ- POLY"
+  },
+  "4500405579": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer II - CTJ - Poly"
+  },
+  "4500415273": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer"
+  },
+  "4500416191": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer- CTJ - POLY"
+  }
+}

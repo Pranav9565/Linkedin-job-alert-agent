@@ -1,0 +1,293 @@
+{
+  "4462823377": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Overview\nAt Microsoft, our mission is to empower every person and every organization on the planet to achieve more. As AI becomes an increasingly important part of how people work, organizations need trusted ways to discover, manage, and govern AI-powered experiences at scale.\nThe Agent Registry & Governance team builds and owns the foundational platform and administration experiences that enable organizations to discover, manage, and govern agents across Agent 365. The platform serves as the governed source of truth for agents and their associated artifacts, including tools, skills, and MCP servers, enabling lifecycle management, auditability, governance, analytics, and platform extensibility at scale. We are looking for a Senior Software Engineer to join our team!\nOur platform capabilities include APIs for agent registration, inventory, lifecycle management, and governance, as well as…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4462823377",
+    "location": "Redmond, WA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4462823377"
+  },
+  "4482465941": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Overview\nOverview\nCore AI is at the forefront of Microsoft’s mission to redefine how software is built and experienced. We are responsible for building the foundational platforms, services, programming models, and developer experiences that power the next generation of applications using Generative AI. Our work enables developers and enterprises to harness the full potential of AI to create intelligent, adaptive, and transformative software.\nThe Microsoft Foundry Agentic Core Services Team is responsible for building the cloud-native, distributed platform that powers the development, execution, and management of agentic applications at scale. Our mission is to provide the foundational infrastructure and runtime systems that enable developers to build intelligent, autonomous, and enterprise-grade AI agents with confidence and agility.\nIn this role, you will help define the future of…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4482465941",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4482465941"
+  },
+  "4484086355": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nAzure DevOps (https://azure.microsoft.com/en-us/services/devops) is a suite of modern development services that enables software development teams to plan smarter, collaborate more effectively, and deliver faster with high-quality results. It offers cloud-hosted private Git repos, proven agile work tracking system, comprehensive CI/CD capabilities, and robust testing tools to empower millions of developers to build innovative software seamlessly.\nWe are looking for a Senior Software Engineer - CoreAI to join our Core Services team based in the United States. This team is responsible for ensuring Azure DevOps can scale to meet the growing demands of our customers while also going after “big rock” opportunities that span the service. A major part of this role will be focused on scaling out Azure DevOps + GitHub scenarios. This is a unique opportunity where you will contribute…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4484086355",
+    "location": "Redmond, WA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems",
+      "High availability",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer - CoreAI",
+    "url": "https://www.linkedin.com/jobs/view/4484086355"
+  },
+  "4491199360": {
+    "company": "Autodesk",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Job Requisition ID #\n26WD102170\nPosition Overview\nAutodesk is building an artificial intelligence (AI)-first application platform that delivers connected experiences across its products and enables customers and internal teams to work more effectively through agent-driven workflows.\nAs a Senior Software Engineer on our Pune engineering team, you will help shape the backend and platform capabilities that power agent-driven applications, workspace experiences, and integrations.\nYou will lead technical design, develop scalable and reliable services, and contribute to large-scale applications used across Autodesk products and teams. Working closely with product managers, architects, and fellow engineers, you will deliver robust solutions that evolve with the platform's growing needs.\nResponsibilities\nDesign, develop, and operate scalable backend and platform services that support…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4491199360",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-09",
+    "region": "India",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer (Python/Node.JS , AWS)",
+    "url": "https://www.linkedin.com/jobs/view/4491199360"
+  },
+  "4499313947": {
+    "company": "Dell Technologies",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computers and Electronics Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Senior Software Engineer - IT\nThe Software Engineering team delivers next-generation software application enhancements and new products for a changing world. Working at the cutting edge, we design and develop software for platforms, peripherals, applications and diagnostics - all with the most advanced technologies, tools, software engineering methodologies and the collaboration of internal and external partners.\nWhat you'll achieve\nAs a Senior Software Engineer, you will deliver products and improvements to our eCommerce products and build next-gen experiences for our Consumer and Commercial customers. Working at the cutting edge, you will craft and develop software for platforms and applications - all with the most sophisticated technologies, tools, software engineering methodologies and partnerships.\nResponsibilities\nYou will:\nContribute to the design of high-quality, complex systems…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4499313947",
+    "location": "Round Rock, TX",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer - IT",
+    "url": "https://www.linkedin.com/jobs/view/4499313947"
+  },
+  "4500053819": {
+    "company": "SalesForce-ad",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nWhat You’ll Be Doing & Why It Matters\nYou’ll be joining the DET Salesforce on Salesforce Technology team, a strategic pillar within Salesforce’s Digital Enterprise Technology organization. As part of Salesforce’s “Customer Zero” initiative, our team develops and deploys enterprise-scale solutions that power the company’s global Employee success processes and operations while serving as the primary validation ground for emerging Salesforce technologies. This role offers the unique opportunity to build cutting-edge solutions using Agentforce, AI agents, and next-generation platform capabilities while directly impacting thousands of internal users and influencing product development across Salesforce. You’ll be at the forefront of Salesforce’s internal digital transformation, working on high-visibility initiatives that demonstrate the full potential of the Salesforce platform…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500053819",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-08",
+    "region": "India",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineering SMTS (Mulesoft)",
+    "url": "https://www.linkedin.com/jobs/view/4500053819"
+  },
+  "4500299715": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nAre you ready to solve some of the most challenging and impactful problems in cloud computing? Microsoft Specialized Clouds brings Azure to the world's most security-sensitive and highly regulated customers, including government and national security missions, in cloud environments that run in full isolation from the internet. In these airgapped clouds, traditional approaches don't work, and every system we build must meet rigorous security, compliance, and assurance requirements.\nAs a Software Engineer II, you will design, build, and operate the services, platforms, and automation that make Azure work in these environments. Depending on your team, you may help customers understand and control their cloud spend through Azure Cost Management; keep core services such as Azure Automation, Update Manager, Backup, Site Recovery, and Migrate resilient; run the bare-metal…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500299715",
+    "location": "Reston, VA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer II - CTJ - Poly",
+    "url": "https://www.linkedin.com/jobs/view/4500299715"
+  },
+  "4500402667": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nMicrosoft's Cloud + AI organization builds, deploys and operates secure, hyperscale cloud infrastructure. It supports both the public Azure cloud and some of the world's most highly regulated and mission-critical environments, including US government clouds. We are looking for Software Engineers II to join one of several teams in this space, including the Cloud + AI Silver Team and Microsoft Specialized Clouds.\nIn this role, you will build hyperscale solutions that add and manage capacity in a fully automated way across multiple clouds. These solutions support new types of capacity, from AI to supercomputing. You will do full-stack engineering with an emphasis on backend development, building software that can run on millions of machines and provide the heartbeat of the cloud. You will also work with engineers across Azure to build, operate and improve critical cloud services,…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500402667",
+    "location": "Reston, VA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Disaster recovery",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer II - CTJ- POLY",
+    "url": "https://www.linkedin.com/jobs/view/4500402667"
+  },
+  "4500405579": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nThe Cloud & AI organization accelerates Microsoft’s mission and bold ambitions to ensure that our company and industry is securing digital technology platforms, devices, and clouds in our customers’ heterogeneous environments, as well as ensuring the security of our own internal estate. Our culture is centered on embracing a growth mindset, a theme of inspiring excellence, and encouraging teams and leaders to bring their best each day. In doing so, we create life-changing innovations that impact billions of lives around the world. Microsoft is one of the largest enterprise service companies in the world.\nThe SCS Security Health team is looking for a Software Engineer II to help secure Microsoft’s clouds through innovative, cloud-native security solutions. We operate internal security services that power scanning, monitoring, alerting, and detection at scale, with a focus on…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500405579",
+    "location": "Reston, VA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer II - CTJ - Poly",
+    "url": "https://www.linkedin.com/jobs/view/4500405579"
+  },
+  "4500415273": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Overview\nMicrosoft is a company where passionate innovators come to collaborate, envision what can be, and take their careers to places they cannot achieve anywhere else. This is a world of more possibilities, more innovation, more openness, and more impact.\nCommercial Engineering & AI (CEAI) partners closely with stakeholders to accelerate the transformation of Microsoft’s commercial business into a frontier organization. We bring together AI‑native engineering, modern platforms, and deep commercial insight to reimagine how work gets done - at scale and with impact. Our mission is to unlock new ways of operating through intelligent systems while creating the conditions for our teams to do the most meaningful work of their careers.\nCustomer Success Engineering (CSE) within the Commercial Engineering and AI (CEAI) organization builds and manages critical products and services that…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500415273",
+    "location": "Redmond, WA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4500415273"
+  },
+  "4500416191": {
+    "company": "Microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nAre you interested in building and securing cloud‑scale software that protects some of the world's most sensitive and mission‑critical environments? As a Software Engineer in Microsoft's Specialized Cloud Security team, you'll help design, deliver, and secure highly reliable services that underpin both internal security platforms and customer‑facing cloud offerings. Your work will directly contribute to protecting mission‑critical environments that demand the highest levels of trust, compliance, and operational excellence.\nIn this role, you'll solve complex systems and security challenges in a fast-paced, agile Cloud Environment. You'll collaborate with experienced engineers to solve complex problems in software engineering, distributed systems, security engineering, and reliability, leveraging modern tools (including AI-assisted development) and engineering practices. This is…",
+    "found_at": "2026-12-09T23:46:35.728661+05:30",
+    "id": "4500416191",
+    "location": "Redmond, WA",
+    "posted": "2026-12-09",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer- CTJ - POLY",
+    "url": "https://www.linkedin.com/jobs/view/4500416191"
+  }
+}

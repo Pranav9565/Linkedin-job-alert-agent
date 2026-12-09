@@ -1,4 +1,209 @@
 {
-  "cursor": 0,
-  "pending": {}
+  "last_searched": {
+    "*skills*|C++ developer|India": "2026-12-09T23:46:35.728661+05:30",
+    "*skills*|software engineer python REST API|India": "2026-12-09T23:46:35.728661+05:30",
+    "*skills*|software engineer storage backup disaster recovery|Remote": "2026-12-09T23:46:35.728661+05:30",
+    "*skills*|systems engineer network security|India": "2026-12-09T23:46:35.728661+05:30",
+    "Autodesk|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
+    "Commvault|software engineer|United States": "2026-12-09T23:46:35.728661+05:30",
+    "Dell|software engineer|Remote": "2026-12-09T23:46:35.728661+05:30",
+    "EPAM Systems|software engineer|United States": "2026-12-09T23:46:35.728661+05:30",
+    "FlexTrade|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
+    "Microsoft|software engineer|Remote": "2026-12-09T23:46:35.728661+05:30",
+    "Nutanix|member of technical staff|India": "2026-12-09T23:46:35.728661+05:30",
+    "Nutanix|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
+    "Pure Storage|software engineer|United States": "2026-12-09T23:46:35.728661+05:30",
+    "Salesforce|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
+    "SentinelOne|software engineer|United States": "2026-12-09T23:46:35.728661+05:30",
+    "SonicWall|software engineer|Remote": "2026-12-09T23:46:35.728661+05:30"
+  },
+  "pending": {
+    "4390629869": {
+      "company": "ICE",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4390629869",
+      "location": "Hyderabad, Telangana, India",
+      "posted": "2026-12-09",
+      "posted_text": "15 minutes ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Developer, C++"
+    },
+    "4478691044": {
+      "company": "MULTIVAC Technology Solutions India Private Limited",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4478691044",
+      "location": "Hyderabad, Telangana, India",
+      "posted": "2026-12-09",
+      "posted_text": "5 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Developer - Python"
+    },
+    "4484452544": {
+      "company": "Impact Analytics",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4484452544",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "53 minutes ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Engineer - Backend - Python"
+    },
+    "4491156397": {
+      "company": "Hitachi Vantara",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4491156397",
+      "location": "Pune Division, Maharashtra, India",
+      "posted": "2026-12-09",
+      "posted_text": "9 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Development Engineer - C++"
+    },
+    "4497923656": {
+      "company": "Persistent Systems",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4497923656",
+      "location": "Gurugram, Haryana, India",
+      "posted": "2026-12-09",
+      "posted_text": "10 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Engineer"
+    },
+    "4497948678": {
+      "company": "Swedbank",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4497948678",
+      "location": "Sundbyberg, Stockholm County, Sweden",
+      "posted": "2026-12-09",
+      "posted_text": "7 hours ago",
+      "region": "Remote",
+      "source": "skill search",
+      "title": "Infrastructure Engineer Mainframe zOS Platform/Storage"
+    },
+    "4497953823": {
+      "company": "Oracle",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4497953823",
+      "location": "Seattle, WA",
+      "posted": "2026-12-09",
+      "posted_text": "6 hours ago",
+      "region": "Remote",
+      "source": "skill search",
+      "title": "Senior Core Infrastructure Engineer"
+    },
+    "4497955128": {
+      "company": "Siemens",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4497955128",
+      "location": "Bangalore Rural, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "8 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Software Developer - C++"
+    },
+    "4497978279": {
+      "company": "AeroAegis",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4497978279",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "4 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Python Developer"
+    },
+    "4498305292": {
+      "company": "Applied Materials India",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4498305292",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted": "2026-12-09",
+      "posted_text": "26 minutes ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Engineer"
+    },
+    "4498492856": {
+      "company": "Rohde & Schwarz",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4498492856",
+      "location": "New Delhi, Delhi, India",
+      "posted": "2026-12-09",
+      "posted_text": "49 minutes ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Development Engineer C++"
+    },
+    "4499087696": {
+      "company": "Talentgigs",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4499087696",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "posted": "2026-12-09",
+      "posted_text": "14 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Python Developer"
+    },
+    "4499309919": {
+      "company": "Dexian",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4499309919",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "11 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "IOT Infrastructure Engineer"
+    },
+    "4499326718": {
+      "company": "ZEISS India",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4499326718",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "8 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "Senior Software Engineer"
+    },
+    "4500211988": {
+      "company": "Innova ESI",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4500211988",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-09",
+      "posted_text": "13 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "C++ Developer || 7+ Yrs || Pan India"
+    },
+    "4500229168": {
+      "company": "Cortex Consultants LLC",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4500229168",
+      "location": "Hyderabad, Telangana, India",
+      "posted": "2026-12-09",
+      "posted_text": "13 hours ago",
+      "region": "India",
+      "source": "skill search",
+      "title": "C++ Developer"
+    },
+    "4500404585": {
+      "company": "Microsoft",
+      "found_at": "2026-12-09T23:46:35.728661+05:30",
+      "id": "4500404585",
+      "location": "Reston, VA",
+      "posted": "2026-12-09",
+      "posted_text": "2 hours ago",
+      "region": "Remote",
+      "source": "watched company",
+      "title": "Software Engineer II - CTJ - Poly"
+    }
+  }
 }
