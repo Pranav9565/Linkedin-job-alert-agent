@@ -4,11 +4,14 @@
   "search_keywords": ["software engineer"],
 
   "skill_searches": [
+    "C++ developer",
     "software engineer C++ Linux",
+    "golang developer",
     "backend engineer golang",
     "software engineer distributed systems",
     "systems engineer network security",
-    "software engineer python REST API"
+    "software engineer python REST API",
+    "software engineer storage backup disaster recovery"
   ],
   "skill_match_ratio": 0.4,
   "skill_below_ratio": 0.25,
@@ -37,7 +40,7 @@
     "principal", "distinguished", "architect", "director", "\\bvp\\b", "vice president", "\\bhead\\b",
     "manager", "\\blead\\b",
     "^staff\\b", "staff (software|engineer|systems)", "senior staff",
-    "\\b(sde|software engineer|engineer)\\s*(i|1)\\b",
+    "\\b(sde|software engineer|engineer|engr|developer)\\s*[-–]?\\s*(i|1)\\b",
     "\\b(mts|sde|engineer)\\s*:?\\s*([5-9]|v|vi)\\b",
     "\\bqa\\b", "quality", "\\btest(ing)? engineer", "\\bsdet\\b", "automation test",
     "front[- ]?end", "\\bui\\b", "\\bios\\b", "android", "mobile",

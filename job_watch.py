@@ -45,22 +45,29 @@ def log(msg):
 
 
 class Blocked(Exception):
-    """LinkedIn rate-limited or blocked us; stop making requests this run."""
+    """LinkedIn refused this one request (429/999); skip it and move on."""
 
 
-class BudgetExceeded(Exception):
-    """Hit the per-run request cap."""
+class GiveUp(Exception):
+    """Several requests in a row were refused, or we hit the request cap: stop for this run."""
 
 
 class Client:
+    MAX_BLOCKS_IN_A_ROW = 3
+
     def __init__(self, max_requests, delay_range):
         self.max_requests = max_requests
         self.delay_range = delay_range
         self.count = 0
+        self.ok = 0
+        self.blocked = 0
+        self.blocks_in_a_row = 0
 
-    def get(self, url, retries=1):
+    def get(self, url):
         if self.count >= self.max_requests:
-            raise BudgetExceeded()
+            raise GiveUp("hit the %d-request cap" % self.max_requests)
+        if self.blocks_in_a_row >= self.MAX_BLOCKS_IN_A_ROW:
+            raise GiveUp("LinkedIn refused %d requests in a row" % self.blocks_in_a_row)
         if self.count:
             time.sleep(random.uniform(*self.delay_range))
         self.count += 1
@@ -74,15 +81,17 @@ class Client:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 body = resp.read().decode("utf-8", "replace")
             log("#%d %s -> 200 (%.1fs)" % (self.count, what, time.time() - started))
+            self.ok += 1
+            self.blocks_in_a_row = 0
             return body
         except urllib.error.HTTPError as e:
             log("#%d %s -> HTTP %d (%.1fs)" % (self.count, what, e.code, time.time() - started))
             if e.code in (429, 999):
-                if retries:  # LinkedIn's limit is per time window: cool off, then try once more
-                    wait = random.uniform(60, 90)
-                    log("rate-limited; cooling off %.0fs" % wait)
-                    time.sleep(wait)
-                    return self.get(url, retries - 1)
+                self.blocked += 1
+                self.blocks_in_a_row += 1
+                wait = random.uniform(30, 45)  # cool off before whatever comes next
+                log("refused; skipping this one, cooling off %.0fs" % wait)
+                time.sleep(wait)
                 raise Blocked("HTTP %d" % e.code)
             if e.code in (400, 404):
                 return ""  # guest API answers 400 for an empty result page
@@ -350,9 +359,11 @@ def main():
     if not companies and not skill_searches:
         problems.append("No active companies in companies.md and no skill_searches in profile.json.")
 
-    # 1) search. Every (company or skill search, region) pair is one task. Each run takes the next
-    # slice of the task list, so every task comes round once per `rotation_runs` runs
-    # (4 runs x 5 h = every 20 h, inside the 24 h posting window).
+    # 1) search. Every (company or skill search, keyword, region) is one task. Each run takes the
+    # ~1/4 of tasks that have waited longest since their last successful search (ties broken at
+    # random), then runs them in random order. So every task comes round about every 4 runs
+    # (4 x 5 h = 20 h, inside the 24 h posting window), and a task LinkedIn refused is first in
+    # line next run, but not in the same position, so one company can't keep a run stuck.
     tasks = []
     for co in companies:
         for region, params in REGIONS:
@@ -364,13 +375,20 @@ def main():
         for kw in skill_searches:
             tasks.append((None, kw, region, params))
 
-    n = len(tasks)
-    cursor = state.get("cursor", 0) % n if n else 0
-    batch = -(-n // max(1, profile.get("rotation_runs", 4))) if n else 0  # ceil
-    todo = [tasks[(cursor + i) % n] for i in range(batch)]
-    done = 0
+    def task_key(t):
+        return "%s|%s|%s" % (t[0]["name"] if t[0] else "*skills*", t[1], t[2])
 
-    for co, kw, region, params in todo:
+    last = state.get("last_searched", {})
+    n = len(tasks)
+    batch = -(-n // max(1, profile.get("rotation_runs", 4))) if n else 0  # ceil
+    random.shuffle(tasks)                                    # random tie-break...
+    tasks.sort(key=lambda t: last.get(task_key(t), ""))      # ...most overdue first (stable sort)
+    todo = tasks[:batch]
+    random.shuffle(todo)                                     # and a random order within the run
+    done, skipped = [], []
+
+    for t in todo:
+        co, kw, region, params = t
         label = co["name"] if co else "skill search '%s'" % kw
         log("search: %s · '%s' · %s" % (label, kw, region))
         q = {"keywords": kw if (co is None or co["id"]) else "%s %s" % (kw, co["name"]),
@@ -381,26 +399,30 @@ def main():
         url = SEARCH_URL + "?" + urllib.parse.urlencode(q)
         try:
             cards = parse_cards(client.get(url))
-        except Blocked as e:
-            stop = "LinkedIn blocked further requests (%s) at %s (%s); remaining searches skipped." % (e, label, region)
-            break
-        except BudgetExceeded:
-            stop = "Hit the %d-request cap at %s (%s); remaining searches skipped." % (args.max_requests, label, region)
+        except Blocked:
+            skipped.append("%s (%s)" % (label, region))  # stays overdue; tried again next run
+            continue
+        except GiveUp as e:
+            stop = "Stopped searching: %s." % e
             break
         except Exception as e:  # network errors etc.
             problems.append("%s (%s, '%s'): %s" % (label, region, kw, e))
-            done += 1
             continue
-        done += 1
+        done.append(t)
+        last[task_key(t)] = now.isoformat()
         for c in cards:
             if co and not co["id"] and norm(co["name"]) not in norm(c["company"]):
                 continue
             c["company"] = c["company"] or (co["name"] if co else "")
             c["region"] = region
-            c["source"] = "watched company" if co else "skill search"
+            watched = co or any(norm(w["name"]) in norm(c["company"]) for w in companies)
+            c["source"] = "watched company" if watched else "skill search"
             c["found_at"] = now.isoformat()
             candidates.setdefault(c["id"], c)
-    searched = sorted({(t[0]["name"] if t[0] else "skill search") for t in todo[:done]})
+    searched = sorted({(t[0]["name"] if t[0] else "skill search") for t in done})
+    if skipped:
+        problems.append("LinkedIn refused %d searches (skipped, retried first next run): %s." % (
+            len(skipped), ", ".join(skipped)))
 
     # 2) filter, fetch descriptions, score
     new, low = [], []
@@ -434,12 +456,11 @@ def main():
         try:
             raw = client.get(POSTING_URL.format(job["id"]))
             text = strip_tags(raw)
-        except Blocked as e:
-            stop = "LinkedIn blocked further requests (%s) while reading job descriptions." % e
-            postponed[job["id"]] = job
+        except Blocked:
+            postponed[job["id"]] = job  # skip this one, carry on with the next job
             continue
-        except BudgetExceeded:
-            stop = "Hit the %d-request cap while reading job descriptions." % args.max_requests
+        except GiveUp as e:
+            stop = "Stopped reading job descriptions: %s." % e
             postponed[job["id"]] = job
             continue
         except Exception as e:
@@ -472,8 +493,8 @@ def main():
         problems.append("%d matching-title jobs postponed to the next run (description not fetched yet)." % len(postponed))
     new.sort(key=lambda j: -j["score"])
     low.sort(key=lambda j: -j["score"])
-    footer = "Searched %d of %d rotation slots this run: %s · %d LinkedIn requests" % (
-        done, n, ", ".join(searched) or "none", client.count)
+    footer = "Searched %d of %d slots (%d picked this run): %s · LinkedIn requests: %d ok, %d refused" % (
+        len(done), n, len(todo), ", ".join(searched) or "none", client.ok, client.blocked)
     report = render(now, new, low, problems, footer)
 
     if args.dry_run:
@@ -481,7 +502,9 @@ def main():
     else:
         save_json(os.path.join(d, "seen_jobs.json"), seen)
         state.pop("last_wide_search", None)
-        state["cursor"] = (cursor + done) % n if n else 0
+        state.pop("cursor", None)
+        live = {task_key(t) for t in tasks}
+        state["last_searched"] = {k: v for k, v in last.items() if k in live}
         state["pending"] = postponed
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
