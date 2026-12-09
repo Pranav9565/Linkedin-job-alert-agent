@@ -163,6 +163,50 @@ def parse_cards(page):
     return jobs
 
 
+def extract_description(raw, limit=900):
+    """Return (excerpt, criteria) from a jobPosting page: the description's first ~900 chars,
+    and LinkedIn's criteria list (Seniority level, Employment type, ...)."""
+    m = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', raw, re.S)
+    body = strip_tags(m.group(1)) if m else ""
+    body = "\n".join(line.strip() for line in body.splitlines() if line.strip())
+    if len(body) > limit:
+        cut = body.rfind(" ", 0, limit)
+        body = body[: cut if cut > 0 else limit].rstrip() + "…"
+    criteria = {}
+    for k, v in re.findall(
+            r'description__job-criteria-subheader[^>]*>(.*?)</h3>\s*<span[^>]*>(.*?)</span>', raw, re.S):
+        criteria[strip_tags(k)] = strip_tags(v)
+    return body, criteria
+
+
+def update_jobs_db(path, new, low, now, keep_days):
+    """jobs.json feeds the website: every listed job, newest first, kept for `keep_days`."""
+    db = load_json(path, {})
+    for status, jobs in (("match", new), ("below", low)):
+        for j in jobs:
+            db[j["id"]] = {
+                "id": j["id"],
+                "url": VIEW_URL.format(j["id"]),
+                "title": j["title"],
+                "company": j["company"],
+                "location": j["location"],
+                "region": j["region"],
+                "posted": j.get("posted", ""),
+                "found_at": now.isoformat(),
+                "status": status,
+                "score": j["score"],
+                "skills": [r for r in j["reasons"] if not r.startswith("domain:")],
+                "domain": next((r[8:] for r in j["reasons"] if r.startswith("domain:")), ""),
+                "skill_ratio": round(j["skill_ratio"], 2),
+                "source": j["source"],
+                "excerpt": j.get("excerpt", ""),
+                "criteria": j.get("criteria", {}),
+            }
+    cutoff = now - timedelta(days=keep_days)
+    db = {k: v for k, v in db.items() if datetime.fromisoformat(v["found_at"]) >= cutoff}
+    save_json(path, db)
+
+
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
@@ -388,7 +432,8 @@ def main():
             postponed[job["id"]] = job  # kept in state.json; read first next run
             continue
         try:
-            text = strip_tags(client.get(POSTING_URL.format(job["id"])))
+            raw = client.get(POSTING_URL.format(job["id"]))
+            text = strip_tags(raw)
         except Blocked as e:
             stop = "LinkedIn blocked further requests (%s) while reading job descriptions." % e
             postponed[job["id"]] = job
@@ -409,10 +454,14 @@ def main():
             record["score"] = job["score"]
             record["skill_ratio"] = round(job["skill_ratio"], 2)
             record["source"] = job["source"]
+            job["excerpt"], job["criteria"] = extract_description(raw)
             if job["source"] == "skill search":
-                # Any company: list it only if enough of my skills appear in the description.
+                # Any company: a strong match only if enough of my skills appear in the description;
+                # a near miss goes to "below threshold" so the site can show it.
                 if job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4):
                     new.append(job)
+                elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
+                    low.append(job)
             else:
                 (new if job["score"] >= profile["min_score"] else low).append(job)
         seen[job["id"]] = record
@@ -436,6 +485,7 @@ def main():
         state["pending"] = postponed
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
+        update_jobs_db(os.path.join(d, "jobs.json"), new, low, now, profile.get("site_keep_days", 30))
         print(report)
 
     out = os.environ.get("GITHUB_OUTPUT")

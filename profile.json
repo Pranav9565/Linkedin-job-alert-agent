@@ -11,6 +11,8 @@
     "software engineer python REST API"
   ],
   "skill_match_ratio": 0.4,
+  "skill_below_ratio": 0.25,
+  "site_keep_days": 30,
 
   "rotation_runs": 4,
 

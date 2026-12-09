@@ -4,6 +4,10 @@ This repo checks LinkedIn every 5 hours for jobs **posted in the last 24 hours**
 
 **How it runs:** a GitHub Actions workflow (`.github/workflows/job-watch.yml`) runs `job_watch.py` on GitHub's servers every 5 hours (05:45, 10:45, 15:45, 20:45, 01:45 IST), then commits `matches.md`, `seen_jobs.json` and `state.json`. No Claude account link, email, or token is involved. My Mac doesn't need to be on.
 
+**Why:** finding jobs that fit my profile by hand takes too much time. **Done means:** relevant new jobs show up on my private website, I click a title, land on LinkedIn, and apply.
+
+**Website ("Job Radar"):** after each run the workflow builds `site/index.html` from `jobs.json` (`build_site.py`) and deploys it to Cloudflare Pages at `https://job-radar-9565.pages.dev` (project name in the workflow's `PAGES_PROJECT`). Cloudflare Access restricts it to my Gmail. The page lists strong matches and below-threshold jobs from the last 30 days, newest first. Each title links to LinkedIn, the description excerpt expands, there are filters (search, company, location, found within), and "Applied" / "Not interested" buttons (saved in that browser only). Deploy is skipped until the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets exist.
+
 **This file is meant to keep improving.** When I give feedback on matches (in a Claude session here), Claude should:
 1. Turn the feedback into a rule change in `profile.json` (titles, exclusions, skills, scoring, threshold) or a code change in `job_watch.py`.
 2. Update the human-readable rules below to match.
@@ -31,7 +35,7 @@ This repo checks LinkedIn every 5 hours for jobs **posted in the last 24 hours**
 - +2 if the location is a preferred city or remote; +1 if US.
 - +1 if posted in the last day.
 - **Watched-company jobs:** score ≥ `min_score` (5) goes under **New matches**; lower scores go under **Below threshold** so I can tune.
-- **Skill-search jobs (any company):** listed only if the description mentions at least `skill_match_ratio` (40%) of my 14 skills, i.e. 6+. Others are recorded in `seen_jobs.json` silently.
+- **Skill-search jobs (any company):** strong match if the description mentions at least `skill_match_ratio` (40%) of my 14 skills, i.e. 6+; "below threshold" at `skill_below_ratio` (25%–40%); anything lower is recorded in `seen_jobs.json` silently.
 - Every listed job shows `skills x/14 (y%)` and whether it came "via watched company" or "via skill search".
 
 ## Searches
@@ -62,6 +66,8 @@ Descriptions are read in priority order: pending → watched companies → prefe
 | `seen_jobs.json` | Job ID → first seen date, title, company, score or drop reason. Seen jobs are never reported again. |
 | `state.json` | Rotation cursor and pending jobs (see Searches). |
 | `matches.md` | Report per run, newest first. |
+| `jobs.json` | Every listed job (link, details, description excerpt, LinkedIn criteria) from the last `site_keep_days` (30). Feeds the website. |
+| `build_site.py` | Builds `site/index.html` (self-contained page, data embedded). `site/` is a build output, not committed. |
 | `.github/workflows/job-watch.yml` | The 5-hour schedule. Manual run: GitHub → Actions → "LinkedIn job watch" → Run workflow. |
 
 ## Hard rules
@@ -82,3 +88,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-09: Watching Fortinet and SonicWall. Added LinkedIn-wide skill searches with a 40% skill-match rule (my idea: don't rely only on a company list). First test: strong Fortinet/SonicWall security roles scored 8–9/10 but matched only 4–5 of 14 skills (29–36%), so 40% may be too strict for skill-search jobs; revisit after a few days of results.
 - 2026-12-09: Watching 22 companies (Nutanix, Rubrik, NetApp, Commvault, Pure Storage, NVIDIA, Maersk, JPMorgan, Autodesk, EPAM Systems, SentinelOne, Salesforce, Amazon, Microsoft, Adobe, Fortinet, SonicWall, Dell, DDN, Marvell, FlexTrade, Google). I only want jobs posted in the last 24 h, checked every 5 h (not 2 h) so I can apply between runs without repeats. Added the search rotation and pending queue to stay under LinkedIn's limits; per-company keyword cut to "software engineer" only. Wrote "Marvel" → assumed Marvell Technology.
 - 2026-12-09: First GitHub Actions runs hit LinkedIn's rate limit (GitHub runners share datacenter IPs, which LinkedIn throttles harder than home connections). Slowed to 5–9 s between requests, cap 45 requests/run, 60–90 s cool-off + one retry on 429, workflow timeout 25 min. If it still happens often, next steps: fewer regions per company (drop US), or fewer skill searches.
+- 2026-12-09: Added the private job website (Cloudflare Pages + Access, only my Gmail). Cards show summary + expandable excerpt; both strong and below-threshold jobs; kept 30 days. Skill-search jobs at 25–40% skill match now go to "below threshold" instead of being hidden.
