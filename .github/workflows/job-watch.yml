@@ -13,8 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Cloudflare Pages project (becomes https://<name>.pages.dev). Change it here if the name is taken.
-  PAGES_PROJECT: job-radar-9565
+  # The site is a Cloudflare Worker serving static files; its name and settings are in wrangler.jsonc.
   # Secrets you add in GitHub → Settings → Secrets and variables → Actions.
   # Until both exist, the site steps are skipped and the job check still runs.
   HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
@@ -58,22 +57,14 @@ jobs:
       - name: Build website
         run: python3 build_site.py
 
-      - name: Create Cloudflare Pages project (first run only)
-        if: env.HAS_CLOUDFLARE == 'true'
-        continue-on-error: true   # fails harmlessly once the project exists
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages project create ${{ env.PAGES_PROJECT }} --production-branch=main
-
-      - name: Deploy website to Cloudflare Pages
+      - name: Deploy website to Cloudflare
         if: env.HAS_CLOUDFLARE == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=${{ env.PAGES_PROJECT }} --branch=main --commit-dirty=true
+          wranglerVersion: "4.20.0"
+          command: deploy   # reads wrangler.jsonc; creates the Worker on first run
 
       - name: Website skipped
         if: env.HAS_CLOUDFLARE != 'true'

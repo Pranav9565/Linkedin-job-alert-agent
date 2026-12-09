@@ -1,0 +1,12 @@
+// Cloudflare Worker that serves the Job Radar page (static files only, no code).
+// Deployed by the GitHub workflow with `wrangler deploy`; site/ is built by build_site.py.
+// URL: https://job-radar-9565.<account subdomain>.workers.dev
+{
+  "name": "job-radar-9565",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./site"
+  }
+}
