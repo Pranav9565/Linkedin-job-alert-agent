@@ -38,5 +38,12 @@ jobs:
             echo "Nothing changed."
           else
             git commit -m "run: ${{ steps.run.outputs.run_time }} – ${{ steps.run.outputs.new_matches }} new matches"
-            git push
+            # Someone may have pushed while this run was searching: replay our commit on top
+            # (our data files win any conflict), then push. Retry a few times.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              echo "Push attempt $attempt failed; retrying..."
+              sleep 5
+            done
+            exit 1
           fi
