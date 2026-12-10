@@ -2,8 +2,12 @@ name: LinkedIn job watch
 
 on:
   schedule:
-    - cron: "15 */5 * * *"   # every 5 hours at :15 UTC: 05:45, 10:45, 15:45, 20:45, 01:45 IST
-  workflow_dispatch: {}      # "Run workflow" button for manual runs
+    # Main slots, every 5 hours: 05:45, 10:45, 15:45, 20:45, 01:45 IST.
+    - cron: "15 0,5,10,15,20 * * *"
+    # Backup slots 90 min later. GitHub sometimes drops or badly delays scheduled runs; a backup
+    # slot does a real run only if no run happened in the last 3 hours, otherwise it exits in seconds.
+    - cron: "45 1,6,11,16,21 * * *"
+  workflow_dispatch: {}      # "Run workflow" button for manual runs (always does a real run)
 
 permissions:
   contents: write
@@ -33,9 +37,11 @@ jobs:
         id: run
         env:
           PYTHONUNBUFFERED: "1"
-        run: python3 job_watch.py
+        # Scheduled runs skip if a run happened < 3 h ago (main slot already ran); manual runs always search.
+        run: python3 job_watch.py ${{ github.event_name == 'schedule' && '--min-gap-hours 3' || '' }}
 
       - name: Commit results
+        if: steps.run.outputs.skipped != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,10 +61,11 @@ jobs:
           fi
 
       - name: Build website
+        if: steps.run.outputs.skipped != 'true'
         run: python3 build_site.py
 
       - name: Deploy website to Cloudflare
-        if: env.HAS_CLOUDFLARE == 'true'
+        if: steps.run.outputs.skipped != 'true' && env.HAS_CLOUDFLARE == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -67,5 +74,5 @@ jobs:
           command: deploy   # reads wrangler.jsonc; creates the Worker on first run
 
       - name: Website skipped
-        if: env.HAS_CLOUDFLARE != 'true'
+        if: steps.run.outputs.skipped != 'true' && env.HAS_CLOUDFLARE != 'true'
         run: echo "CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets not set yet; website not deployed."

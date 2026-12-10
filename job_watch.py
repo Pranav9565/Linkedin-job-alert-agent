@@ -49,25 +49,25 @@ class Blocked(Exception):
 
 
 class GiveUp(Exception):
-    """Several requests in a row were refused, or we hit the request cap: stop for this run."""
+    """The run's time budget or request cap is used up: stop making requests for this run.
+    (LinkedIn refusals never end a run on their own; they're skipped and retried later.)"""
 
 
 class Client:
-    MAX_BLOCKS_IN_A_ROW = 5
-
-    def __init__(self, max_requests, delay_range):
+    def __init__(self, max_requests, delay_range, time_budget_s):
         self.max_requests = max_requests
         self.delay_range = delay_range
+        self.deadline = time.time() + time_budget_s
+        self.time_budget_s = time_budget_s
         self.count = 0
         self.ok = 0
         self.blocked = 0
-        self.blocks_in_a_row = 0
 
     def get(self, url):
         if self.count >= self.max_requests:
             raise GiveUp("hit the %d-request cap" % self.max_requests)
-        if self.blocks_in_a_row >= self.MAX_BLOCKS_IN_A_ROW:
-            raise GiveUp("LinkedIn refused %d requests in a row" % self.blocks_in_a_row)
+        if time.time() >= self.deadline:
+            raise GiveUp("used this run's %d-minute search time" % (self.time_budget_s // 60))
         if self.count:
             time.sleep(random.uniform(*self.delay_range))
         self.count += 1
@@ -82,16 +82,14 @@ class Client:
                 body = resp.read().decode("utf-8", "replace")
             log("#%d %s -> 200 (%.1fs)" % (self.count, what, time.time() - started))
             self.ok += 1
-            self.blocks_in_a_row = 0
             return body
         except urllib.error.HTTPError as e:
             log("#%d %s -> HTTP %d (%.1fs)" % (self.count, what, e.code, time.time() - started))
             if e.code in (429, 999):
                 self.blocked += 1
-                self.blocks_in_a_row += 1
-                # Refusals come back instantly and are interleaved with successes, so a short
-                # cool-off is enough; 3 in a row still ends the run (see MAX_BLOCKS_IN_A_ROW).
-                wait = random.uniform(10, 20)
+                # Refusals come back instantly and are interleaved with successes: skip this one,
+                # pause briefly, keep going. The run only ends on its time budget / request cap.
+                wait = random.uniform(8, 15)
                 log("refused; skipping this one, cooling off %.0fs" % wait)
                 time.sleep(wait)
                 raise Blocked("HTTP %d" % e.code)
@@ -337,8 +335,13 @@ def main():
     ap.add_argument("--dir", default=here, help="folder holding the data files")
     ap.add_argument("--companies", help="companies file (default: <dir>/companies.md)")
     ap.add_argument("--dry-run", action="store_true", help="print the report, write nothing")
-    ap.add_argument("--max-requests", type=int, default=45)
-    ap.add_argument("--delay", type=float, nargs=2, default=(5.0, 9.0), metavar=("MIN", "MAX"))
+    ap.add_argument("--max-requests", type=int, default=90)
+    ap.add_argument("--delay", type=float, nargs=2, default=(4.0, 7.0), metavar=("MIN", "MAX"))
+    ap.add_argument("--time-budget-min", type=float, default=8,
+                    help="stop making LinkedIn requests after this many minutes")
+    ap.add_argument("--min-gap-hours", type=float, default=0,
+                    help="exit without searching if the last real run was less than this long ago "
+                         "(lets a backup schedule slot skip when the main slot already ran)")
     args = ap.parse_args()
 
     d = args.dir
@@ -351,20 +354,31 @@ def main():
 
     now = datetime.now(IST)
     today = now.date()
+    out = os.environ.get("GITHUB_OUTPUT")
+
+    # Backup schedule slot: if the main slot already ran recently, do nothing.
+    if args.min_gap_hours and state.get("last_run_at"):
+        gap_h = (now - datetime.fromisoformat(state["last_run_at"])).total_seconds() / 3600
+        if gap_h < args.min_gap_hours:
+            print("Last run was %.1f h ago (< %.1f h); nothing to do in this slot." % (gap_h, args.min_gap_hours))
+            if out:
+                with open(out, "a") as f:
+                    f.write("skipped=true\n")
+            return
 
     matcher = Matcher(profile)
-    client = Client(args.max_requests, tuple(args.delay))
+    client = Client(args.max_requests, tuple(args.delay), int(args.time_budget_min * 60))
     problems, candidates = [], {}
     stop = None
 
-    # Jobs found earlier whose description we couldn't read yet; keep them for up to a day.
+    # Jobs found earlier whose description we couldn't read yet; keep them for up to 3 days.
     pending = {}
     for jid, card in state.get("pending", {}).items():
         try:
             age = (now - datetime.fromisoformat(card["found_at"])).total_seconds()
         except (KeyError, ValueError):
             continue
-        if age < DAY_SECONDS and jid not in seen:
+        if age < 3 * DAY_SECONDS and jid not in seen:
             pending[jid] = card
     candidates.update(pending)
 
@@ -403,9 +417,14 @@ def main():
     for t in todo:
         co, kw, region, params = t
         label = co["name"] if co else "skill search '%s'" % kw
-        log("search: %s · '%s' · %s" % (label, kw, region))
+        # Look back to this slot's last successful search (+1 h overlap), never less than 24 h and
+        # never more than 7 days: missed or refused runs are caught up instead of losing jobs.
+        prev = last.get(task_key(t))
+        since = (now - datetime.fromisoformat(prev)).total_seconds() + 3600 if prev else 0
+        window = int(min(7 * DAY_SECONDS, max(DAY_SECONDS, since)))
+        log("search: %s · '%s' · %s · last %.0f h" % (label, kw, region, window / 3600))
         q = {"keywords": kw if (co is None or co["id"]) else "%s %s" % (kw, co["name"]),
-             "f_TPR": "r%d" % DAY_SECONDS, "sortBy": "DD", "start": "0"}  # posted in last 24 h, newest first
+             "f_TPR": "r%d" % window, "sortBy": "DD", "start": "0"}  # newest first
         q.update(params)
         if co and co["id"]:
             q["f_C"] = co["id"]
@@ -539,13 +558,13 @@ def main():
         live = {task_key(t) for t in tasks}
         state["last_searched"] = {k: v for k, v in last.items() if k in live}
         state["pending"] = postponed
+        state["last_run_at"] = now.isoformat()
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
         update_jobs_db(os.path.join(d, "jobs.json"), new, low, unscored, dropped, now,
                        profile.get("site_keep_days", 30))
         print(report)
 
-    out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as f:
             f.write("new_matches=%d\nrun_time=%s\n" % (len(new), now.strftime("%Y-%m-%d %H:%M IST")))

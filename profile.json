@@ -4,6 +4,11 @@
   "search_keywords": ["software engineer"],
 
   "skill_searches": [
+    "C++ engineer",
+    "senior C++ engineer",
+    "senior software engineer",
+    "hiring C++ engineer",
+    "hiring senior software engineer",
     "C++ developer",
     "software engineer C++ Linux",
     "golang developer",
@@ -32,6 +37,8 @@
     "member of technical staff",
     "\\bmts\\b",
     "infrastructure engineer",
+    "(c\\+\\+|golang|\\bgo\\b|python|linux|backend|distributed systems)\\s*(software\\s*)?(engineer|developer|programmer)",
+    "\\b(engineer|developer)\\b.*(c\\+\\+|golang|linux)",
     "\\bdeveloper\\b"
   ],
 
