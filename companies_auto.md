@@ -16,3 +16,4 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Tardis Group |  |  | active |  |  | 2026-12-10 |
 | ICE |  |  | active |  |  | 2026-12-10 |
 | Ciena |  |  | active |  |  | 2026-12-10 |
+| Cisco |  |  | active |  |  | 2026-12-11 |

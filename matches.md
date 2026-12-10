@@ -2,6 +2,46 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-11 02:18 IST — 4 new matches
+
+### New matches
+- **Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)** — Salesforce (India - Hyderabad; India - Bangalore) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1
+  Why it fits: Go, Python, Linux, REST APIs, domain: kubernetes
+- **Senior Software Engineer - C/C++ with Firmware & Networking(Layer2/Layer 3) |8-12 years** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4500645724 · posted 5 hours ago
+  Why it fits: C++, Python, Linux, Networking, Certificate management, Generative AI, domain: cloud
+- **Software Development Engineer, Robotics Manipulation and Automation - 2027** — Amazon (US, MA, North Reading) · score 9/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027
+  Why it fits: C++, Go, Python, Generative AI, domain: cloud
+- **Software Development Engineer, L7 DDoS (Shield Advanced)** — Amazon (US, WA, Seattle) · score 7/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced
+  Why it fits: Distributed systems, Networking, Network security, domain: infrastructure
+
+### Below threshold
+- Software Dev Engineer - II, SDE - Offers Platform — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10625659/software-dev-engineer-ii-sde-offers-platform
+- Software Development Engineer, Guidance Navigation and Control Software and Propulsion — Amazon (US, WA, Redmond) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626058/software-development-engineer-guidance-navigation-and-control-software-and-propulsion
+- Software Dev Engineer, Universal Brand Catalog — Amazon (US, WA, Seattle) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621557/software-dev-engineer-universal-brand-catalog
+- Software Dev Engineer - II Prime Video, Prime Video Ads  — Amazon (US, VA, Arlington) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623048/software-dev-engineer-ii-prime-video-prime-video-ads
+- Senior Software Engineer - Management Plane Engineering — Salesforce (California - San Francisco; Washington - Bellevue) · score 6/10 · skills 2/14 (14%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964
+- Sr. Software Development Engineer, Amazon Leo Government, ALG Software — Amazon (US, CA, Sunnyvale) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626059/sr-software-development-engineer-amazon-leo-government-alg-software
+- Software Dev Engineer II - AMZ10418069 — Amazon (US, VA, Arlington) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624411/software-dev-engineer-ii-amz10418069
+- Software Dev Engineer II, Minerva — Amazon (IN, KA, Bengaluru) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10593557/software-dev-engineer-ii-minerva
+- Software Development Engineer, Audio Advertising — Amazon (US, TX, Austin) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10625294/software-development-engineer-audio-advertising
+- Software Dev Engineer II, Amazon Freight — Amazon (IN, TS, Hyderabad) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10625763/software-dev-engineer-ii-amazon-freight
+- Software Development Engineer, Inbound & Inventory Management Tech — Amazon (Bengaluru, Karnataka, India) · score 3/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4455775841
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 4 searches (skipped, retried first next run): Nutanix (Remote), Google (United States), ICE (India), JPMorgan (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 174 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 20 of 95 slots (24 picked this run): Adobe, Ciena, DDN, FlexTrade, Marvell, NVIDIA, NetApp, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 22 ok, 7 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 16, Amazon 61, Datadog 0, Cloudflare 0 · Watch list: added Cisco (LinkedIn, India + Remote)</sub>
+
+
 ## 2026-12-10 16:27 IST — 1 new matches
 
 ### New matches

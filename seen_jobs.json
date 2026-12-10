@@ -48,6 +48,15 @@
     "source": "skill search",
     "title": "Senior Backend Software Engineer - Consumer Growth"
   },
+  "4455775841": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevelopmentengineerinboundinventorymanagementtech|bengaluru",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Development Engineer, Inbound & Inventory Management Tech"
+  },
   "4455777985": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-10",
@@ -299,6 +308,24 @@
     "source": "skill search",
     "title": "C++ Software Engineer"
   },
+  "4500645724": {
+    "company": "Cisco",
+    "first_seen": "2026-12-11",
+    "key": "cisco|seniorsoftwareengineerccwithfirmwarenetworkinglayer2layer3812years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Senior Software Engineer - C/C++ with Firmware & Networking(Layer2/Layer 3) |8-12 years"
+  },
+  "amzn-10593557": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeriiminerva|in",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II, Minerva"
+  },
   "amzn-10609445": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -343,6 +370,15 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Software Dev Engineer II, Ads AI Core Infra"
+  },
+  "amzn-10621557": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeruniversalbrandcatalog|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer, Universal Brand Catalog"
   },
   "amzn-10621648": {
     "company": "Amazon",
@@ -415,6 +451,15 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Software Development Engineer, AWS Vulnerability Management (AVM)"
+  },
+  "amzn-10622545": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevelopmentengineerl7ddosshieldadvanced|us",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, L7 DDoS (Shield Advanced)"
   },
   "amzn-10622558": {
     "company": "Amazon",
@@ -514,6 +559,15 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Software Development Engineer, Vendor Experience"
+  },
+  "amzn-10623048": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeriiprimevideoprimevideoads|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer - II Prime Video, Prime Video Ads "
   },
   "amzn-10623197": {
     "company": "Amazon",
@@ -641,6 +695,15 @@
     "source": "careers site",
     "title": "Software Engineer II - AWS Elastic Block Store (EBS) Performance,  AWS Elastic Block Store (EBS) Performance"
   },
+  "amzn-10624411": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeriiamz10418069|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10418069"
+  },
   "amzn-10624601": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -713,6 +776,60 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency"
   },
+  "amzn-10625294": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevelopmentengineeraudioadvertising|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Audio Advertising"
+  },
+  "amzn-10625659": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeriisdeoffersplatform|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Dev Engineer - II, SDE - Offers Platform"
+  },
+  "amzn-10625763": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevengineeriiamazonfreight|in",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Dev Engineer II, Amazon Freight"
+  },
+  "amzn-10625889": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevelopmentengineerroboticsmanipulationandautomation2027|us",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027"
+  },
+  "amzn-10626058": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|softwaredevelopmentengineerguidancenavigationandcontrolsoftwareandpropulsion|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Guidance Navigation and Control Software and Propulsion"
+  },
+  "amzn-10626059": {
+    "company": "Amazon",
+    "first_seen": "2026-12-11",
+    "key": "amazon|srsoftwaredevelopmentengineeramazonleogovernmentalgsoftware|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software"
+  },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",
     "first_seen": "2026-12-10",
@@ -721,6 +838,15 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Member of Technical Staff - Portworx"
+  },
+  "wd-salesforce-JR338172": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|softwareengineeringsmtsmtsbackendkubernetesdockerhelm|indiahyderabad",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)"
   },
   "wd-salesforce-JR359080": {
     "company": "Salesforce",
@@ -791,6 +917,22 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Software Engineering SMTS (Mulesoft)"
+  },
+  "wd-salesforce-JR369641": {
+    "company": "Salesforce",
+    "dropped": "asks for 10+ years",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|seniormemberoftechnicalstaffautonomousaisecurity|washingtonbellevue",
+    "title": "Senior Member of Technical Staff: Autonomous AI Security"
+  },
+  "wd-salesforce-JR369964": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|seniorsoftwareengineermanagementplaneengineering|californiasanfrancisco",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Senior Software Engineer - Management Plane Engineering"
   },
   "wd-salesforce-JR370329": {
     "company": "Salesforce",
