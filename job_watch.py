@@ -22,6 +22,8 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
+import careers  # companies' own careers-site feeds (careers.py, next to this file)
+
 IST = timezone(timedelta(hours=5, minutes=30))
 SEARCH_URL = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
 POSTING_URL = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{}"
@@ -114,15 +116,16 @@ def read_companies(path):
             cells = [c.strip() for c in line.strip("|").split("|")]
             if cells[0].lower() == "company":
                 continue
-            cells += [""] * (5 - len(cells))
-            name, cid, careers, status, extra = cells[:5]
+            cells += [""] * (6 - len(cells))
+            name, cid, careers_page, status, extra, feed = cells[:6]
             if not name or status.lower() == "paused":
                 continue
             companies.append({
                 "name": name,
                 "id": re.sub(r"\D", "", cid),
-                "careers": careers,
+                "careers": careers_page,
                 "keywords": [k.strip() for k in extra.split(",") if k.strip()],
+                "feed": feed.strip("` "),  # e.g. "workday nvidia 5 NVIDIAExternalCareerSite"; see careers.py
             })
     return companies
 
@@ -209,7 +212,7 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
                 continue  # never downgrade a scored job
             db[j["id"]] = {
                 "id": j["id"],
-                "url": VIEW_URL.format(j["id"]),
+                "url": job_url(j),
                 "title": j["title"],
                 "company": j["company"],
                 "location": j["location"],
@@ -234,6 +237,27 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
 
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def job_key(job):
+    """Company + title + first city: spots the same opening found on LinkedIn and a careers site."""
+    city = re.split(r"[,;/]", job.get("location", ""))[0]
+    for junk in ("division", "area", "metropolitan"):
+        city = city.lower().replace(junk, "")
+    return "%s|%s|%s" % (norm(job.get("company", ""))[:12], norm(job.get("title", "")), norm(city))
+
+
+def job_url(job):
+    """The job's own link (careers site), or its LinkedIn page."""
+    return job.get("url") or VIEW_URL.format(job["id"])
+
+
+def excerpt_of(text, limit=900):
+    body = "\n".join(line.strip() for line in (text or "").splitlines() if line.strip())
+    if len(body) > limit:
+        cut = body.rfind(" ", 0, limit)
+        body = body[: cut if cut > 0 else limit].rstrip() + "…"
+    return body
 
 
 # ---------- matching ----------
@@ -304,7 +328,7 @@ def render(now, new, low, problems, footer):
             lines += [
                 "- **%s** — %s (%s) · score %d/10 · %s · via %s" % (
                     j["title"], j["company"], j["location"], j["score"], j["skills_label"], j["source"]),
-                "  %s%s" % (VIEW_URL.format(j["id"]),
+                "  %s%s" % (job_url(j),
                             " · posted %s" % j["posted_text"] if j.get("posted_text") else ""),
                 "  Why it fits: %s" % (", ".join(j["reasons"]) or "title match"),
             ]
@@ -313,7 +337,7 @@ def render(now, new, low, problems, footer):
         lines += ["### Below threshold"]
         for j in low:
             lines.append("- %s — %s (%s) · score %d/10 · %s · %s" % (
-                j["title"], j["company"], j["location"], j["score"], j["skills_label"], VIEW_URL.format(j["id"])))
+                j["title"], j["company"], j["location"], j["score"], j["skills_label"], job_url(j)))
         lines.append("")
     if problems:
         lines += ["### Problems"] + ["- " + p for p in problems] + [""]
@@ -346,8 +370,10 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="print the report, write nothing")
     ap.add_argument("--max-requests", type=int, default=90)
     ap.add_argument("--delay", type=float, nargs=2, default=(4.0, 7.0), metavar=("MIN", "MAX"))
-    ap.add_argument("--time-budget-min", type=float, default=8,
+    ap.add_argument("--time-budget-min", type=float, default=7,
                     help="stop making LinkedIn requests after this many minutes")
+    ap.add_argument("--feeds-budget-min", type=float, default=4,
+                    help="time allowed for reading companies' careers-site feeds")
     ap.add_argument("--min-gap-hours", type=float, default=0,
                     help="exit without searching if the last real run was less than this long ago "
                          "(lets a backup schedule slot skip when the main slot already ran)")
@@ -391,6 +417,37 @@ def main():
             pending[jid] = card
     candidates.update(pending)
 
+    # 0) Companies' own careers sites (complete lists, exact dates, not rate-limited like LinkedIn).
+    # Each feed is read when it's >= 9 h since its last successful read (about 2-3 times a day), with a
+    # look-back of 3-7 days; seen_jobs.json stops repeats. A company whose feed works this run (or
+    # worked < 9 h ago) is left out of LinkedIn's company searches, freeing LinkedIn for skill searches.
+    careers_jobs, feeds_ok, feed_notes = [], set(), []
+    careers_last = state.get("careers_last", {})
+    feed_http = careers.Http(time.time() + args.feeds_budget_min * 60, log)
+    title_ok = lambda t: matcher.title_ok(t)[0]
+    with_feed = sorted((c for c in companies if c["feed"]), key=lambda c: careers_last.get(c["name"], ""))
+    for co in with_feed:
+        prev = careers_last.get(co["name"])
+        hours = (now - datetime.fromisoformat(prev)).total_seconds() / 3600 if prev else None
+        if hours is not None and hours < 9:
+            feeds_ok.add(co["name"])
+            continue
+        days = 3 if hours is None else int(min(7, max(3, hours / 24 + 1)))
+        log("careers feed: %s (%s, last %d days)" % (co["name"], co["feed"], days))
+        try:
+            jobs = careers.fetch(feed_http, co["name"], co["feed"], days, title_ok,
+                                 profile["search_keywords"] + co["keywords"])
+        except careers.FeedError as e:
+            problems.append("%s careers feed failed (%s); searched on LinkedIn instead." % (co["name"], e))
+            continue
+        for j in jobs:
+            j.update(source="careers site", found_at=now.isoformat())
+        careers_jobs.extend(jobs)
+        careers_last[co["name"]] = now.isoformat()
+        feeds_ok.add(co["name"])
+        feed_notes.append("%s %d" % (co["name"], len(jobs)))
+    state["careers_last"] = careers_last
+
     skill_searches = profile.get("skill_searches", [])
     if not companies and not skill_searches:
         problems.append("No active companies in companies.md and no skill_searches in profile.json.")
@@ -402,6 +459,8 @@ def main():
     # line next run, but not in the same position, so one company can't keep a run stuck.
     tasks = []
     for co in companies:
+        if co["name"] in feeds_ok:
+            continue  # covered by its own careers site
         for region, params in REGIONS:
             for kw in profile["search_keywords"] + co["keywords"]:
                 tasks.append((co, kw, region, params))
@@ -470,13 +529,57 @@ def main():
     postponed = {}
     dropped = []
     preferred = profile["preferred_locations"]
+    seen_keys = {r["key"] for r in seen.values() if r.get("key")}
 
+    def judge(job, text, excerpt, criteria):
+        """Score one job whose description we have, and file it as strong / below / dropped."""
+        record = {"first_seen": today.isoformat(), "company": job["company"], "title": job["title"],
+                  "key": job_key(job)}
+        senior = matcher.too_senior(text)
+        listed = False
+        if senior:
+            record["dropped"] = senior
+        else:
+            job["score"], job["reasons"] = matcher.score(job, text, job["region"], today)
+            record["score"] = job["score"]
+            record["skill_ratio"] = round(job["skill_ratio"], 2)
+            record["source"] = job["source"]
+            job["excerpt"], job["criteria"] = excerpt, criteria
+            n_skills = round(job["skill_ratio"] * len(matcher.skills))
+            if job["source"] == "skill search":
+                # Any company: strong if enough of my skills appear in the description, or if it
+                # scores high with a solid handful of them; a near miss goes to "below threshold".
+                strong = (job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4) or
+                          (job["score"] >= profile.get("strong_score", 7) and
+                           n_skills >= profile.get("strong_score_min_skills", 4)))
+                if strong:
+                    new.append(job)
+                    listed = True
+                elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
+                    low.append(job)
+                    listed = True
+            else:  # watched company, from LinkedIn or its own careers site
+                strong = job["score"] >= profile["min_score"] and n_skills >= profile.get("min_skills_strong", 0)
+                (new if strong else low).append(job)
+                listed = True
+        if not listed:
+            dropped.append(job["id"])
+        seen[job["id"]] = record
+        seen_keys.add(record["key"])
+
+    # 2a) careers-site jobs already come with their description: score them straight away.
+    for job in careers_jobs:
+        if job["id"] in seen or job_key(job) in seen_keys:
+            continue
+        judge(job, job["description"], excerpt_of(job["description"]), {})
+
+    # 2b) LinkedIn jobs: read each description (LinkedIn may refuse some; those wait for next run).
     def tier(job):
         # Read descriptions in this order, since LinkedIn may cut us off part-way:
-        # watched companies, then preferred cities/remote, then India, then the rest.
+        # pending from last run, watched companies, preferred cities/remote, India, the rest.
         loc = job["location"].lower()
         if job["id"] in pending:
-            return -1  # left over from last run; read before it ages out
+            return -1
         if job["source"] == "watched company":
             return 0
         if job["region"] == "Remote" or any(c in loc for c in preferred):
@@ -492,12 +595,13 @@ def main():
         ok, _ = matcher.title_ok(job["title"])
         if not ok:
             continue
+        if job_key(job) in seen_keys:
+            continue  # same job already found (e.g. on the company's careers site)
         if stop:
             postponed[job["id"]] = job  # kept in state.json; read first next run
             continue
         try:
             raw = client.get(POSTING_URL.format(job["id"]))
-            text = strip_tags(raw)
         except Blocked:
             postponed[job["id"]] = job  # skip this one, carry on with the next job
             continue
@@ -508,37 +612,8 @@ def main():
         except Exception as e:
             problems.append("job %s description: %s (will retry next run)" % (job["id"], e))
             continue
-        record = {"first_seen": today.isoformat(), "company": job["company"], "title": job["title"]}
-        senior = matcher.too_senior(text)
-        listed = False
-        if senior:
-            record["dropped"] = senior
-        else:
-            job["score"], job["reasons"] = matcher.score(job, text, job["region"], today)
-            record["score"] = job["score"]
-            record["skill_ratio"] = round(job["skill_ratio"], 2)
-            record["source"] = job["source"]
-            job["excerpt"], job["criteria"] = extract_description(raw)
-            n_skills = round(job["skill_ratio"] * len(matcher.skills))
-            if job["source"] == "skill search":
-                # Any company: strong if enough of my skills appear in the description, or if it
-                # scores high with a solid handful of them; a near miss goes to "below threshold".
-                strong = (job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4) or
-                          (job["score"] >= profile.get("strong_score", 7) and
-                           n_skills >= profile.get("strong_score_min_skills", 4)))
-                if strong:
-                    new.append(job)
-                    listed = True
-                elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
-                    low.append(job)
-                    listed = True
-            else:
-                strong = job["score"] >= profile["min_score"] and n_skills >= profile.get("min_skills_strong", 0)
-                (new if strong else low).append(job)
-                listed = True
-        if not listed:
-            dropped.append(job["id"])
-        seen[job["id"]] = record
+        excerpt, criteria = extract_description(raw)
+        judge(job, strip_tags(raw), excerpt, criteria)
 
     # Jobs whose description we couldn't read: show them on the site now, scored on title and
     # location only, so they're not invisible while LinkedIn is refusing requests.
@@ -556,6 +631,8 @@ def main():
     low.sort(key=lambda j: -j["score"])
     footer = "Searched %d of %d slots (%d picked this run): %s · LinkedIn requests: %d ok, %d refused" % (
         len(done), n, len(todo), ", ".join(searched) or "none", client.ok, client.blocked)
+    if feed_notes:
+        footer += " · Careers sites read (jobs in look-back): " + ", ".join(feed_notes)
     report = render(now, new, low, problems, footer)
 
     if args.dry_run:

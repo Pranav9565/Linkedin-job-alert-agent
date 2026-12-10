@@ -141,6 +141,7 @@ select { padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); 
 .badge.new { background: linear-gradient(135deg, #10b981, #06b6d4); color: #fff; }
 .badge.watch { background: var(--brand-soft); color: var(--brand); }
 .badge.pend { background: var(--low-soft); color: var(--low); }
+.badge.career { background: color-mix(in srgb, var(--good) 14%, var(--surface)); color: var(--good); }
 .badge.skill { background: color-mix(in srgb, var(--brand-3) 14%, var(--surface)); color: color-mix(in srgb, var(--brand-3) 80%, var(--text)); }
 .match { margin-top: 12px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
 .meter { flex: 0 1 180px; height: 6px; border-radius: 99px; background: var(--ring-track); overflow: hidden; }
@@ -449,8 +450,9 @@ footer b { color: var(--muted); font-weight: 600; }
     var facts = el("div", "facts");
     var isNew = (Date.now() - new Date(j.found_at).getTime()) < 6 * 3600 * 1000;
     if (isNew) facts.appendChild(el("span", "badge new", "New"));
-    facts.appendChild(el("span", "badge " + (j.source === "skill search" ? "skill" : "watch"),
-                         j.source === "skill search" ? "Skill match" : "Watched company"));
+    var SRC = { "skill search": ["skill", "Skill match"], "careers site": ["career", "Careers site"] };
+    var src = SRC[j.source] || ["watch", "Watched company"];
+    facts.appendChild(el("span", "badge " + src[0], src[1]));
     if (pend) facts.appendChild(el("span", "badge pend", "Not yet scored"));
     var mine = refs[j.id] || [];
     if (mine.length) {
@@ -496,7 +498,8 @@ footer b { color: var(--muted); font-weight: 600; }
 
     var act = el("div", "actions");
     var open = el("a", "btn primary"); open.href = j.url; open.target = "_blank"; open.rel = "noopener noreferrer";
-    open.appendChild(el("span", null, "Apply on LinkedIn")); open.appendChild(svg(ICON.ext));
+    var onLinkedIn = /linkedin\.com/i.test(j.url);
+    open.appendChild(el("span", null, onLinkedIn ? "Apply on LinkedIn" : "Apply on careers site")); open.appendChild(svg(ICON.ext));
     act.appendChild(open);
     var refBtn = el("button", "btn ref" + (openPanels[j.id] ? " open" : ""));
     refBtn.type = "button"; refBtn.appendChild(svg(ICON.people));
