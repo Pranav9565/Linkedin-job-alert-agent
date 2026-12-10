@@ -53,7 +53,7 @@ class GiveUp(Exception):
 
 
 class Client:
-    MAX_BLOCKS_IN_A_ROW = 3
+    MAX_BLOCKS_IN_A_ROW = 5
 
     def __init__(self, max_requests, delay_range):
         self.max_requests = max_requests
@@ -190,11 +190,22 @@ def extract_description(raw, limit=900):
     return body, criteria
 
 
-def update_jobs_db(path, new, low, now, keep_days):
-    """jobs.json feeds the website: every listed job, newest first, kept for `keep_days`."""
+def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
+    """jobs.json feeds the website, kept for `keep_days`.
+
+    status: "match" / "below" (description read and scored), or "pending" (title fits but the
+    description couldn't be read yet; scored on title + location only). A pending job is
+    upgraded once a later run reads it, or removed if it then turns out not to fit (`dropped`).
+    """
     db = load_json(path, {})
-    for status, jobs in (("match", new), ("below", low)):
+    for jid in dropped:
+        if db.get(jid, {}).get("status") == "pending":
+            del db[jid]
+    for status, jobs in (("match", new), ("below", low), ("pending", unscored)):
         for j in jobs:
+            old = db.get(j["id"])
+            if status == "pending" and old and old["status"] != "pending":
+                continue  # never downgrade a scored job
             db[j["id"]] = {
                 "id": j["id"],
                 "url": VIEW_URL.format(j["id"]),
@@ -203,7 +214,7 @@ def update_jobs_db(path, new, low, now, keep_days):
                 "location": j["location"],
                 "region": j["region"],
                 "posted": j.get("posted", ""),
-                "found_at": now.isoformat(),
+                "found_at": old["found_at"] if old else j.get("found_at", now.isoformat()),
                 "status": status,
                 "score": j["score"],
                 "skills": [r for r in j["reasons"] if not r.startswith("domain:")],
@@ -429,6 +440,7 @@ def main():
     # 2) filter, fetch descriptions, score
     new, low = [], []
     postponed = {}
+    dropped = []
     preferred = profile["preferred_locations"]
 
     def tier(job):
@@ -470,6 +482,7 @@ def main():
             continue
         record = {"first_seen": today.isoformat(), "company": job["company"], "title": job["title"]}
         senior = matcher.too_senior(text)
+        listed = False
         if senior:
             record["dropped"] = senior
         else:
@@ -478,23 +491,39 @@ def main():
             record["skill_ratio"] = round(job["skill_ratio"], 2)
             record["source"] = job["source"]
             job["excerpt"], job["criteria"] = extract_description(raw)
+            n_skills = round(job["skill_ratio"] * len(matcher.skills))
             if job["source"] == "skill search":
-                # Any company: a strong match only if enough of my skills appear in the description;
-                # a near miss goes to "below threshold" so the site can show it.
-                if job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4):
+                # Any company: strong if enough of my skills appear in the description, or if it
+                # scores high with a solid handful of them; a near miss goes to "below threshold".
+                strong = (job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4) or
+                          (job["score"] >= profile.get("strong_score", 7) and
+                           n_skills >= profile.get("strong_score_min_skills", 4)))
+                if strong:
                     new.append(job)
+                    listed = True
                 elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
                     low.append(job)
+                    listed = True
             else:
-                n_skills = round(job["skill_ratio"] * len(matcher.skills))
                 strong = job["score"] >= profile["min_score"] and n_skills >= profile.get("min_skills_strong", 0)
                 (new if strong else low).append(job)
+                listed = True
+        if not listed:
+            dropped.append(job["id"])
         seen[job["id"]] = record
+
+    # Jobs whose description we couldn't read: show them on the site now, scored on title and
+    # location only, so they're not invisible while LinkedIn is refusing requests.
+    unscored = []
+    for job in postponed.values():
+        job["score"], job["reasons"] = matcher.score(job, "", job["region"], today)
+        unscored.append(job)
 
     if stop:
         problems.append(stop)
     if postponed:
-        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet)." % len(postponed))
+        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet; "
+                        "shown on the website as 'Not yet scored')." % len(postponed))
     new.sort(key=lambda j: -j["score"])
     low.sort(key=lambda j: -j["score"])
     footer = "Searched %d of %d slots (%d picked this run): %s · LinkedIn requests: %d ok, %d refused" % (
@@ -512,7 +541,8 @@ def main():
         state["pending"] = postponed
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
-        update_jobs_db(os.path.join(d, "jobs.json"), new, low, now, profile.get("site_keep_days", 30))
+        update_jobs_db(os.path.join(d, "jobs.json"), new, low, unscored, dropped, now,
+                       profile.get("site_keep_days", 30))
         print(report)
 
     out = os.environ.get("GITHUB_OUTPUT")

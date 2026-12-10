@@ -78,5 +78,7 @@
   "recent_points": 1,
 
   "min_score": 5,
-  "min_skills_strong": 3
+  "min_skills_strong": 3,
+  "strong_score": 7,
+  "strong_score_min_skills": 4
 }

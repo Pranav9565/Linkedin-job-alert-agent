@@ -140,6 +140,7 @@ select { padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); 
 .badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
 .badge.new { background: linear-gradient(135deg, #10b981, #06b6d4); color: #fff; }
 .badge.watch { background: var(--brand-soft); color: var(--brand); }
+.badge.pend { background: var(--low-soft); color: var(--low); }
 .badge.skill { background: color-mix(in srgb, var(--brand-3) 14%, var(--surface)); color: color-mix(in srgb, var(--brand-3) 80%, var(--text)); }
 .match { margin-top: 12px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
 .meter { flex: 0 1 180px; height: 6px; border-radius: 99px; background: var(--ring-track); overflow: hidden; }
@@ -183,7 +184,7 @@ footer b { color: var(--muted); font-weight: 600; }
   .stat .value { font-size: 24px; }
   .stat .sub { display: none; }
   .controls { position: static; }
-  .tabs { width: 100%; } .tab { flex: 1; padding: 8px 6px; }
+  .tabs { width: 100%; overflow-x: auto; } .tab { flex: 1 0 auto; padding: 8px 10px; }
   select { flex: 1 1 45%; }
   .card { padding: 16px 14px 14px 18px; border-radius: 16px; }
   .avatar { width: 40px; height: 40px; font-size: 14px; border-radius: 11px; }
@@ -210,7 +211,7 @@ footer b { color: var(--muted); font-weight: 600; }
 
 <main class="container">
   <section class="stats" aria-label="Summary">
-    <div class="stat"><div class="label">Strong matches</div><div class="value grad" id="s-strong">0</div><div class="sub">score ≥ 5 or 40%+ skills</div></div>
+    <div class="stat"><div class="label">Strong matches</div><div class="value grad" id="s-strong">0</div><div class="sub">high score with enough of your skills</div></div>
     <div class="stat"><div class="label">Posted today</div><div class="value" id="s-today">0</div><div class="sub">across all jobs</div></div>
     <div class="stat"><div class="label">Companies</div><div class="value" id="s-cos">0</div><div class="sub">hiring for your profile</div></div>
     <div class="stat"><div class="label">Applied</div><div class="value" id="s-applied">0</div><div class="sub">tracked in this browser</div></div>
@@ -221,6 +222,7 @@ footer b { color: var(--muted); font-weight: 600; }
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" data-tab="match" aria-selected="true">Strong<span class="n" id="n-match"></span></button>
         <button class="tab" role="tab" data-tab="below" aria-selected="false">Below threshold<span class="n" id="n-below"></span></button>
+        <button class="tab" role="tab" data-tab="pending" aria-selected="false" title="Title fits, description not read yet">Not yet scored<span class="n" id="n-pending"></span></button>
         <button class="tab" role="tab" data-tab="all" aria-selected="false">All<span class="n" id="n-all"></span></button>
       </div>
       <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
@@ -339,7 +341,7 @@ footer b { color: var(--muted); font-weight: 600; }
   function fact(icon, text) { var f = el("span", "fact"); f.appendChild(svg(ICON[icon])); f.appendChild(el("span", null, text)); return f; }
 
   function card(j) {
-    var st = store[j.id] || "", lv = level(j.score);
+    var st = store[j.id] || "", pend = j.status === "pending", lv = pend ? "lo" : level(j.score);
     var c = el("article", "card " + lv + (st ? " done" : ""));
 
     var head = el("div", "head");
@@ -366,6 +368,7 @@ footer b { color: var(--muted); font-weight: 600; }
     if (isNew) facts.appendChild(el("span", "badge new", "New"));
     facts.appendChild(el("span", "badge " + (j.source === "skill search" ? "skill" : "watch"),
                          j.source === "skill search" ? "Skill match" : "Watched company"));
+    if (pend) facts.appendChild(el("span", "badge pend", "Not yet scored"));
     if (j.posted) facts.appendChild(fact("cal", "Posted " + niceDate(j.posted)));
     facts.appendChild(fact("pin", j.location));
     facts.appendChild(fact("clock", "Found " + ago(j.found_at)));
@@ -375,6 +378,10 @@ footer b { color: var(--muted); font-weight: 600; }
     var pct = Math.round(j.skill_ratio * 100);
     var meter = el("div", "meter"); var bar = el("i"); bar.style.width = Math.max(3, pct) + "%"; meter.appendChild(bar);
     m.appendChild(meter); m.appendChild(el("span", null, pct + "% of your skills (" + j.skills.length + " of 14)"));
+    if (pend) {
+      m.textContent = "";
+      m.appendChild(el("span", null, "Title and location fit. LinkedIn hasn't let us read the description yet, so the score is a rough estimate; it fills in on a later run."));
+    }
     c.appendChild(m);
 
     if (j.skills.length || j.domain) {
@@ -429,9 +436,9 @@ footer b { color: var(--muted); font-weight: 600; }
 
   function render() {
     var list = document.getElementById("list"); list.textContent = "";
-    var counts = { match: 0, below: 0, all: 0 };
-    jobs.forEach(function (j) { if (passes(j, true)) { counts[j.status]++; counts.all++; } });
-    ["match", "below", "all"].forEach(function (k) { document.getElementById("n-" + k).textContent = counts[k]; });
+    var counts = { match: 0, below: 0, pending: 0, all: 0 };
+    jobs.forEach(function (j) { if (passes(j, true)) { counts[j.status] = (counts[j.status] || 0) + 1; counts.all++; } });
+    ["match", "below", "pending", "all"].forEach(function (k) { document.getElementById("n-" + k).textContent = counts[k]; });
     var applied = 0; Object.keys(store).forEach(function (k) { if (store[k] === "applied") applied++; });
     document.getElementById("s-applied").textContent = applied;
 
