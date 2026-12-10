@@ -25,6 +25,15 @@
   "site_keep_days": 30,
   "max_posted_age_days": 15,
 
+  "_auto_watch_note": "Companies of strong matches are added to companies_auto.md automatically (not recruiters / consultancies, not already watched).",
+  "auto_watch": {
+    "enabled": true,
+    "max_new_per_run": 3,
+    "max_active": 40,
+    "pause_after_days": 30,
+    "exclude": "consult|staffing|recruit|talent|placement|manpower|hr services|hiring|search partners|resourcing|outsourc|dexian|innova esi|tenth revolution|zachary piper|exclaim it|randstad|adecco|teksystems|kforce|robert half|\\bhays\\b|michael page|insight global|apex systems|careerxperts|quess|teamlease|naukri|jobs\\b"
+  },
+
   "rotation_runs": 4,
 
   "title_include": [

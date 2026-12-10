@@ -105,10 +105,18 @@ class Client:
 
 # ---------- input files ----------
 
-def read_companies(path):
-    """Parse the markdown table in companies.md."""
+def read_companies(path, include_inactive=False, auto=False):
+    """Parse the markdown table in companies.md / companies_auto.md.
+
+    Status: "active" (searched), "paused" (skipped), "never" (skipped, and never auto-added again).
+    companies_auto.md has a 7th column, Added (YYYY-MM-DD).
+    """
     companies = []
-    with open(path, encoding="utf-8") as f:
+    try:
+        f = open(path, encoding="utf-8")
+    except FileNotFoundError:
+        return companies
+    with f:
         for line in f:
             line = line.strip()
             if not line.startswith("|") or set(line) <= set("|-: "):
@@ -116,18 +124,47 @@ def read_companies(path):
             cells = [c.strip() for c in line.strip("|").split("|")]
             if cells[0].lower() == "company":
                 continue
-            cells += [""] * (6 - len(cells))
-            name, cid, careers_page, status, extra, feed = cells[:6]
-            if not name or status.lower() == "paused":
+            cells += [""] * (7 - len(cells))
+            name, cid, careers_page, status, extra, feed, added = cells[:7]
+            status = (status or "active").lower().split()[0]
+            if not name or (status in ("paused", "never") and not include_inactive):
                 continue
             companies.append({
                 "name": name,
                 "id": re.sub(r"\D", "", cid),
                 "careers": careers_page,
+                "status": status,
                 "keywords": [k.strip() for k in extra.split(",") if k.strip()],
                 "feed": feed.strip("` "),  # e.g. "workday nvidia 5 NVIDIAExternalCareerSite"; see careers.py
+                "added": added,
+                "auto": auto,
             })
     return companies
+
+
+AUTO_HEADER = """# Companies added automatically
+
+The job agent adds the company of a **strong match** here when it isn't already watched (never recruiters /
+consultancies; at most `max_new_per_run` per run and `max_active` active, see `profile.json` → `auto_watch`).
+For each it tries to find a Greenhouse / Lever / Ashby careers feed; otherwise it's searched on LinkedIn
+(India + Remote). A company with no strong match for `pause_after_days` days is set to `paused`.
+
+You can edit this file: set Status to `never` to block a company for good, `paused` to stop it, or move the
+row into `companies.md` to keep it permanently. Columns are the same as companies.md, plus Added.
+
+| Company | LinkedIn ID | Careers page | Status | Extra keywords | Careers feed | Added |
+|---|---|---|---|---|---|---|
+"""
+
+
+def write_auto_companies(path, rows):
+    lines = [AUTO_HEADER.rstrip("\n")]
+    for c in rows:
+        lines.append("| %s | %s | %s | %s | %s | %s | %s |" % (
+            c["name"].replace("|", "/"), c.get("id", ""), c.get("careers", ""), c.get("status", "active"),
+            ", ".join(c.get("keywords", [])), c.get("feed", ""), c.get("added", "")))
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 def load_json(path, default):
@@ -394,7 +431,12 @@ def main():
     profile = load_json(os.path.join(d, "profile.json"), None)
     if profile is None:
         sys.exit("profile.json missing or invalid")
-    companies = read_companies(args.companies or os.path.join(d, "companies.md"))
+    manual_path = args.companies or os.path.join(d, "companies.md")
+    auto_path = os.path.join(d, "companies_auto.md")
+    auto_rows = read_companies(auto_path, include_inactive=True, auto=True)
+    manual_names = {norm(c["name"]) for c in read_companies(manual_path, include_inactive=True)}
+    auto_rows = [c for c in auto_rows if norm(c["name"]) not in manual_names]  # moved to companies.md
+    companies = read_companies(manual_path) + [c for c in auto_rows if c["status"] == "active"]
     seen = load_json(os.path.join(d, "seen_jobs.json"), {})
     state = load_json(os.path.join(d, "state.json"), {})
 
@@ -473,6 +515,8 @@ def main():
         if co["name"] in feeds_ok:
             continue  # covered by its own careers site
         for region, params in REGIONS:
+            if co.get("auto") and region == "United States":
+                continue  # auto-added companies: India + Remote only, to keep LinkedIn requests down
             for kw in profile["search_keywords"] + co["keywords"]:
                 tasks.append((co, kw, region, params))
     for region, params in REGIONS:
@@ -638,6 +682,75 @@ def main():
         job["score"], job["reasons"] = matcher.score(job, "", job["region"], today)
         unscored.append(job)
 
+    # 3) Grow the watch list: companies of strong matches that aren't watched yet.
+    aw = profile.get("auto_watch", {})
+    watch_notes = []
+    every_name = [norm(c["name"]) for c in read_companies(manual_path, include_inactive=True) + auto_rows]
+
+    def watched_name(company):
+        n = norm(company)
+        return next((w for w in every_name if w and (w in n or n in w)), None)
+
+    last_match = state.get("company_last_match", {})
+    for job in new:  # remember when each watched company last had a strong match
+        w = watched_name(job["company"])
+        if w:
+            last_match[w] = today.isoformat()
+    if aw.get("enabled"):
+        exclude = re.compile(aw.get("exclude", "$^"), re.I)
+        active_auto = sum(1 for c in auto_rows if c["status"] == "active")
+        added_now = set()
+        feed_http = careers.Http(time.time() + 120, log)  # own small budget for finding feeds
+        # Weekly re-check of auto-added companies that had no careers feed (max 3 per run).
+        detect_last = state.get("feed_detect_last", {})
+        rechecked = 0
+        for c in auto_rows:
+            if c["status"] != "active" or c["feed"] or rechecked >= 3:
+                continue
+            prev = detect_last.get(c["name"])
+            if prev and (today - date.fromisoformat(prev)).days < 7:
+                continue
+            rechecked += 1
+            detect_last[c["name"]] = today.isoformat()
+            try:
+                c["feed"] = careers.detect_feed(feed_http, c["name"])
+            except careers.FeedError:
+                pass
+            if c["feed"]:
+                watch_notes.append("found careers feed for %s (%s)" % (c["name"], c["feed"]))
+        state["feed_detect_last"] = detect_last
+        for job in sorted(new, key=lambda j: -j["score"]):
+            co_name = (job.get("company") or "").strip()
+            cn = norm(co_name)
+            if (not cn or len(cn) < 3 or watched_name(co_name) or cn in added_now or exclude.search(co_name)
+                    or len(added_now) >= aw.get("max_new_per_run", 3) or active_auto >= aw.get("max_active", 40)):
+                continue
+            try:
+                spec = careers.detect_feed(feed_http, co_name, job.get("company_slug", ""))
+            except careers.FeedError:
+                spec = ""  # out of feed time; LinkedIn for now
+            auto_rows.append({"name": co_name, "id": "", "careers": "", "status": "active", "keywords": [],
+                              "feed": spec, "added": today.isoformat(), "auto": True})
+            detect_last[co_name] = today.isoformat()
+            every_name.append(cn)
+            added_now.add(cn)
+            last_match[cn] = today.isoformat()
+            active_auto += 1
+            watch_notes.append("%s (%s)" % (co_name, spec or "LinkedIn, India + Remote"))
+        # Pause auto-added companies that haven't had a strong match for a while.
+        for c in auto_rows:
+            if c["status"] != "active":
+                continue
+            since = last_match.get(norm(c["name"])) or c.get("added") or today.isoformat()
+            try:
+                idle = (today - date.fromisoformat(since)).days
+            except ValueError:
+                idle = 0
+            if idle > aw.get("pause_after_days", 30):
+                c["status"] = "paused"
+                watch_notes.append("paused %s (no strong match in %d days)" % (c["name"], idle))
+    state["company_last_match"] = last_match
+
     if stop:
         problems.append(stop)
     if postponed:
@@ -649,6 +762,9 @@ def main():
         len(done), n, len(todo), ", ".join(searched) or "none", client.ok, client.blocked)
     if feed_notes:
         footer += " · Careers sites read (jobs in look-back): " + ", ".join(feed_notes)
+    if watch_notes:
+        footer += " · Watch list: " + "; ".join(
+            ("added " + w) if not w.startswith(("paused", "found")) else w for w in watch_notes)
     report = render(now, new, low, problems, footer)
 
     if args.dry_run:
@@ -662,6 +778,7 @@ def main():
         state["pending"] = postponed
         state["last_run_at"] = now.isoformat()
         save_json(os.path.join(d, "state.json"), state)
+        write_auto_companies(auto_path, auto_rows)  # always written, so the workflow's git add finds it
         prepend_report(os.path.join(d, "matches.md"), report)
         update_jobs_db(os.path.join(d, "jobs.json"), new, low, unscored, dropped, now,
                        profile.get("site_keep_days", 30), profile.get("max_posted_age_days", 15))

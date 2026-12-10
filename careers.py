@@ -223,6 +223,69 @@ def amazon(http, company, keywords, days, title_ok, max_pages=5):
     return jobs
 
 
+# ---------- Lever ----------
+
+def lever(http, company, token, days, title_ok):
+    res = http.json("https://api.lever.co/v0/postings/%s?mode=json" % urllib.parse.quote(token))
+    cutoff = time.time() - days * 86400
+    jobs = []
+    for j in res if isinstance(res, list) else []:
+        created = (j.get("createdAt") or 0) / 1000.0
+        if created < cutoff or not title_ok(j.get("text", "")):
+            continue
+        cats = j.get("categories") or {}
+        loc = cats.get("location") or ""
+        if (j.get("workplaceType") or "").lower() == "remote" and "remote" not in loc.lower():
+            loc = (loc + " (Remote)").strip()
+        region = region_of(loc + " " + (j.get("country") or ""))
+        if region is None:
+            continue
+        jobs.append({
+            "id": "lever-%s-%s" % (token, j["id"]),
+            "title": j.get("text", ""),
+            "company": company,
+            "location": loc,
+            "region": region,
+            "posted": datetime.fromtimestamp(created).date().isoformat(),
+            "url": j.get("hostedUrl", ""),
+            "description": "\n".join([j.get("descriptionPlain", ""), j.get("additionalPlain", "")]),
+        })
+    return jobs
+
+
+# ---------- Ashby ----------
+
+def ashby(http, company, token, days, title_ok):
+    res = http.json("https://api.ashbyhq.com/posting-api/job-board/%s" % urllib.parse.quote(token))
+    cutoff = datetime.now().astimezone() - timedelta(days=days)
+    jobs = []
+    for j in res.get("jobs", []):
+        try:
+            when = datetime.fromisoformat((j.get("publishedAt") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when < cutoff or not title_ok(j.get("title", "")) or j.get("isListed") is False:
+            continue
+        locs = [j.get("location") or ""] + [s.get("location", "") for s in j.get("secondaryLocations") or []]
+        loc = "; ".join(l for l in locs if l)
+        if j.get("isRemote") and "remote" not in loc.lower():
+            loc = (loc + " (Remote)").strip()
+        region = region_of(loc)
+        if region is None:
+            continue
+        jobs.append({
+            "id": "ashby-%s-%s" % (token, j["id"]),
+            "title": j.get("title", ""),
+            "company": company,
+            "location": loc,
+            "region": region,
+            "posted": when.date().isoformat(),
+            "url": j.get("jobUrl", ""),
+            "description": j.get("descriptionPlain", ""),
+        })
+    return jobs
+
+
 def fetch(http, company, spec, days, title_ok, keywords):
     """Run the reader named by a companies.md feed spec."""
     parts = spec.split()
@@ -231,6 +294,54 @@ def fetch(http, company, spec, days, title_ok, keywords):
         return workday(http, company, parts[1], parts[2], parts[3], keywords, days, title_ok)
     if kind == "greenhouse" and len(parts) == 2:
         return greenhouse(http, company, parts[1], days, title_ok)
+    if kind == "lever" and len(parts) == 2:
+        return lever(http, company, parts[1], days, title_ok)
+    if kind == "ashby" and len(parts) == 2:
+        return ashby(http, company, parts[1], days, title_ok)
     if kind == "amazon":
         return amazon(http, company, keywords, days, title_ok)
     raise FeedError("unknown careers feed spec %r" % spec)
+
+
+# ---------- finding a new company's feed ----------
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+
+
+def detect_feed(http, company, slug=""):
+    """Try Greenhouse, Lever and Ashby boards named after the company. Returns a feed spec or "".
+
+    Only accepts a board that clearly belongs to this company: Greenhouse reports its company name,
+    which must match; for Lever / Ashby (no name in the API) the board token must equal the company's
+    normalised name or LinkedIn page slug, be at least 4 characters, and list at least one job.
+    """
+    name = _norm(re.sub(r"\(.*?\)|\b(inc|llc|ltd|limited|pvt|private|corp|corporation|technologies|"
+                        r"technology|software|systems|labs|india|group)\b\.?", "", company, flags=re.I))
+    tokens = []
+    for t in (name, _norm(slug), (slug or "").lower()):
+        if t and len(t) >= 4 and t not in tokens:
+            tokens.append(t)
+    for t in tokens:
+        try:
+            board = http.json("https://boards-api.greenhouse.io/v1/boards/%s" % urllib.parse.quote(t))
+            if name and (name in _norm(board.get("name")) or _norm(board.get("name")) in _norm(company)):
+                return "greenhouse %s" % t
+        except FeedError:
+            pass
+    for t in tokens:
+        if t not in (name, _norm(slug)):
+            continue
+        try:
+            res = http.json("https://api.lever.co/v0/postings/%s?mode=json&limit=1" % urllib.parse.quote(t))
+            if isinstance(res, list) and res:
+                return "lever %s" % t
+        except FeedError:
+            pass
+        try:
+            res = http.json("https://api.ashbyhq.com/posting-api/job-board/%s" % urllib.parse.quote(t))
+            if res.get("jobs"):
+                return "ashby %s" % t
+        except FeedError:
+            pass
+    return ""

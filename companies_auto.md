@@ -1,0 +1,17 @@
+# Companies added automatically
+
+The job agent adds the company of a **strong match** here when it isn't already watched (never recruiters /
+consultancies; at most `max_new_per_run` per run and `max_active` active, see `profile.json` → `auto_watch`).
+For each it tries to find a Greenhouse / Lever / Ashby careers feed; otherwise it's searched on LinkedIn
+(India + Remote). A company with no strong match for `pause_after_days` days is set to `paused`.
+
+You can edit this file: set Status to `never` to block a company for good, `paused` to stop it, or move the
+row into `companies.md` to keep it permanently. Columns are the same as companies.md, plus Added.
+
+| Company | LinkedIn ID | Careers page | Status | Extra keywords | Careers feed | Added |
+|---|---|---|---|---|---|---|
+| Datadog |  |  | active |  | greenhouse datadog | 2026-12-10 |
+| Hitachi Vantara |  |  | active |  |  | 2026-12-10 |
+| Cloudflare |  |  | active |  | greenhouse cloudflare | 2026-12-10 |
+| Tardis Group |  |  | active |  |  | 2026-12-10 |
+| ICE |  |  | active |  |  | 2026-12-10 |

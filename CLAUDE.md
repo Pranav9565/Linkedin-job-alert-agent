@@ -60,6 +60,10 @@ Descriptions are read in priority order: pending → watched companies → prefe
 - Pacing: 4–7 s random delay between LinkedIn requests; 7 min LinkedIn time + up to 4 min careers feeds per run. GitHub minutes budget (private repo, 2,000 free/month): ~5 real runs/day × ~10 min avg (feeds only run on ~half the runs) ≈ 1,500 + ~5 backup checks/day × 1 min ≈ 150. Don't add more schedule slots or raise the time budget without redoing this sum.
 - **Not implemented yet:** fallback to company careers pages. Each careers site is different; if a company is often blocked or missing, we add a per-company scraper.
 
+## Growing the watch list (automatic)
+
+After scoring, each run adds the company of a **strong match** to `companies_auto.md` if it isn't already watched (name match either way, e.g. "Amazon Web Services (AWS)" counts as Amazon), isn't a recruiter / consultancy (`auto_watch.exclude` pattern, e.g. Talentgigs, Innova ESI, Dexian) and isn't marked `never`. Limits: `max_new_per_run` (3) new companies per run, `max_active` (40) active auto companies. For each new company it tries a careers feed — Greenhouse (board name must match the company), Lever or Ashby (board token must equal the company name / LinkedIn slug) — and re-checks companies without a feed weekly. With a feed it's read from its careers site; without one it's searched on LinkedIn in **India + Remote only**. A company with no strong match for `pause_after_days` (30) days is set to `paused`. The report footer lists additions / pauses ("Watch list: …").
+
 ## Files
 
 | File | Purpose |
@@ -81,7 +85,7 @@ Descriptions are read in priority order: pending → watched companies → prefe
 - No email or messages anywhere; output is this repo only. Never apply to jobs, message recruiters, follow companies, or sign in to LinkedIn.
 - Never put passwords, tokens, or cookies in this repo, in this file, or in Claude's memory, even if I paste one in chat.
 - Keep LinkedIn traffic low (delays, request cap, stop when blocked).
-- Scheduled runs only change `seen_jobs.json`, `state.json` and `matches.md`.
+- Scheduled runs only change `seen_jobs.json`, `state.json`, `matches.md`, `jobs.json` and `companies_auto.md` — never `companies.md`, `profile.json` or code.
 
 ## Learnings log
 
@@ -106,3 +110,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-10: Decided to keep strong matches from outside India/Remote (US, UK, Singapore…) under Strong, not demote them; location only affects the score.
 - 2026-12-10: Added careers-site feeds (`careers.py`): Workday (NVIDIA, Salesforce, Adobe, Marvell), Greenhouse (Rubrik, Pure Storage), amazon.jobs. First test: 71 jobs from feeds in a 3-day look-back (Amazon 46, NVIDIA 13, Salesforce 11, Pure Storage 1), e.g. Pure Storage MTS – Portworx (Bangalore) 10/10. Feed companies dropped from LinkedIn company searches. LinkedIn time budget 8 → 7 min to make room.
 - 2026-12-10: Freshness rule for every source: only jobs **posted within `max_posted_age_days` (15)** are scored, kept in `jobs.json` and shown on the site (also enforced in `build_site.py`, so "Deploy website only" never shows stale ones). Careers sites keep long-open listings for months; those never appear. Site filter gained "Posted in last 15 days".
+- 2026-12-10: Watch list now grows by itself (`companies_auto.md`) from strong matches, with careers-feed detection (Greenhouse / Lever / Ashby readers added to careers.py) and guardrails (no recruiters, 3/run, 40 active, auto-pause after 30 idle days). Seeded from existing strong matches: Datadog (Greenhouse), Cloudflare (Greenhouse), Hitachi Vantara, ICE, Tardis Group (LinkedIn) — Tardis Group may be a recruiter; set `never` if so.
