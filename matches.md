@@ -2,6 +2,42 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-10 08:47 IST — 6 new matches
+
+### New matches
+- **Senior Software Engineer - Distributed Systems** — Datadog (New York, NY) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4402629848 · posted 15 hours ago
+  Why it fits: C++, Go, Distributed systems, High availability, Networking, domain: distributed
+- **Senior Software Engineer - Distributed Systems** — Datadog (Boston, MA) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4402639026 · posted 16 hours ago
+  Why it fits: C++, Go, Distributed systems, High availability, Networking, domain: distributed
+- **Software Development Engineer, AWS OpenSearch Service** — Amazon Web Services (AWS) (Austin, TX) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4455794195 · posted 9 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, High availability, Generative AI, domain: platform
+- **C++ Software Engineer** — Tardis Group (Singapore, Singapore) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4500642076 · posted Just now
+  Why it fits: C++, Linux, Distributed systems, Networking, domain: platform
+- **Software Engineer, R2 Gateway** — Cloudflare (Greater London, England, United Kingdom) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4459979621 · posted 15 hours ago
+  Why it fits: Go, Distributed systems, Networking, Network security, domain: cloud
+- **Senior Developer** — ICE (New York, NY) · score 7/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4500499854 · posted 1 hour ago
+  Why it fits: C++, Python, Linux, Networking
+
+### Below threshold
+- Software Development Engineer 2 — Amazon (Hyderabad, Telangana, India) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4473234674
+- Software Development Engineer, AWS DynamoDB — Amazon Web Services (AWS) (Bengaluru, Karnataka, India) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4477826957
+- Senior Software Engineer, DriveAV - Autonomous Vehicles — NVIDIA (Bengaluru, Karnataka, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4401140246
+- Software Development Engineer, Amazon Time & Pay Innovation — Amazon (Hyderabad, Telangana, India) · score 3/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4471820271
+
+### Problems
+- LinkedIn refused 14 searches (skipped, retried first next run): DDN (India), SentinelOne (India), NetApp (India), skill search 'C++ engineer' (India), skill search 'software engineer storage backup disaster recovery' (India), EPAM Systems (Remote), Salesforce (United States), Autodesk (United States), DDN (Remote), Salesforce (Remote), Rubrik (United States), Marvell (Remote), skill search 'hiring C++ engineer' (Remote), Marvell (India).
+- Stopped reading job descriptions: used this run's 8-minute search time.
+- 71 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 11 of 98 slots (25 picked this run): Adobe, Amazon, DDN, Fortinet, Google, Maersk, Marvell, Microsoft, Nutanix, skill search · LinkedIn requests: 24 ok, 19 refused</sub>
+
+
 ## 2026-12-10 07:56 IST — 0 new matches
 
 ### Below threshold
