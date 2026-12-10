@@ -80,6 +80,34 @@
     "title": "Senior Software Engineer - CoreAI",
     "url": "https://www.linkedin.com/jobs/view/4484086355"
   },
+  "4491156397": {
+    "company": "Hitachi Vantara",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Data Infrastructure and Analytics",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Location: Pune, India\nFunction: (DEAI HV) Engineering\nRequisition ID: R0152143\nOur Company\nWe're Hitachi Vantara, the data foundation trusted by the world's innovators. Our resilient, high-performance data infrastructure means that customers - from banks to theme parks - can focus on achieving the incredible with data. If you've seen the Las Vegas Sphere, you've seen just one example of how we empower businesses to automate, optimize, innovate - and wow their customers. Right now, we're laying the foundation for our next wave of growth. We're looking for people who love being part of a diverse, global team - and who get excited about making a real-world impact with data.\nAbout The Role\nWe are looking for an experienced Senior Software Engineer to design, develop, and optimize large-scale, highly available distributed systems . The role involves working on performance-critical,…",
+    "found_at": "2026-12-10T07:56:34.841940+05:30",
+    "id": "4491156397",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-09",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Linux",
+      "Distributed systems",
+      "High availability",
+      "Disaster recovery"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Senior Software Development Engineer - C++",
+    "url": "https://www.linkedin.com/jobs/view/4491156397"
+  },
   "4491199360": {
     "company": "Autodesk",
     "criteria": {

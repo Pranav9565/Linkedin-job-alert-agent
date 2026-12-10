@@ -1,4 +1,12 @@
 {
+  "4390629869": {
+    "company": "ICE",
+    "first_seen": "2026-12-10",
+    "score": 6,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Developer, C++"
+  },
   "4462823377": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -6,6 +14,14 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Software Engineer"
+  },
+  "4478691044": {
+    "company": "MULTIVAC Technology Solutions India Private Limited",
+    "first_seen": "2026-12-10",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Developer - Python"
   },
   "4482465941": {
     "company": "Microsoft",
@@ -23,6 +39,14 @@
     "source": "watched company",
     "title": "Senior Software Engineer - CoreAI"
   },
+  "4491156397": {
+    "company": "Hitachi Vantara",
+    "first_seen": "2026-12-10",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Senior Software Development Engineer - C++"
+  },
   "4491199360": {
     "company": "Autodesk",
     "first_seen": "2026-12-09",
@@ -30,6 +54,14 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Software Engineer (Python/Node.JS , AWS)"
+  },
+  "4497923656": {
+    "company": "Persistent Systems",
+    "first_seen": "2026-12-10",
+    "score": 5,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer"
   },
   "4499313947": {
     "company": "Dell Technologies",

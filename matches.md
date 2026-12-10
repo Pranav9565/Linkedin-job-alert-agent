@@ -2,6 +2,19 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-10 07:56 IST — 0 new matches
+
+### Below threshold
+- Senior Software Development Engineer - C++ — Hitachi Vantara (Pune Division, Maharashtra, India) · score 10/10 · skills 5/14 (36%) · https://www.linkedin.com/jobs/view/4491156397
+
+### Problems
+- LinkedIn refused 11 searches (skipped, retried first next run): Google (India), Pure Storage (Remote), FlexTrade (Remote), SentinelOne (India), Salesforce (United States), DDN (India), Salesforce (Remote), Nutanix (Remote), Nutanix (Remote), Marvell (India), NVIDIA (Remote).
+- Stopped reading job descriptions: LinkedIn refused 3 requests in a row.
+- 54 matching-title jobs postponed to the next run (description not fetched yet).
+
+<sub>Searched 11 of 88 slots (22 picked this run): Amazon, Commvault, Fortinet, JPMorgan, Maersk, NVIDIA, Salesforce, skill search · LinkedIn requests: 15 ok, 15 refused</sub>
+
+
 ## 2026-12-09 23:46 IST — 11 new matches
 
 ### New matches
