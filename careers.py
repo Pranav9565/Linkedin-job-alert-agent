@@ -41,11 +41,13 @@ class Http:
         self.log = log
         self.count = 0
 
-    def json(self, url, body=None):
+    def json(self, url, body=None, retries=2):
         if time.time() > self.deadline:
             raise FeedError("careers-feed time budget used up")
+        host = urllib.parse.urlparse(url).netloc
         if self.count:
-            time.sleep(random.uniform(0.3, 0.8))
+            # Workday rate-limits bursts from cloud servers, so pace it more gently than the others.
+            time.sleep(random.uniform(1.2, 2.2) if "myworkdayjobs.com" in host else random.uniform(0.3, 0.8))
         self.count += 1
         headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
         data = None
@@ -57,7 +59,12 @@ class Http:
             with urllib.request.urlopen(req, timeout=20) as r:
                 return json.loads(r.read().decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
-            raise FeedError("HTTP %d from %s" % (e.code, urllib.parse.urlparse(url).netloc))
+            if e.code in (429, 503) and retries and time.time() + 30 < self.deadline:
+                wait = random.uniform(12, 22)  # back off, then try the same request again
+                self.log("careers feed %s: HTTP %d, retrying in %.0fs" % (host, e.code, wait))
+                time.sleep(wait)
+                return self.json(url, body, retries - 1)
+            raise FeedError("HTTP %d from %s" % (e.code, host))
         except (urllib.error.URLError, ValueError, TimeoutError) as e:
             raise FeedError("%s from %s" % (str(e)[:80], urllib.parse.urlparse(url).netloc))
 
