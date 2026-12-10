@@ -1,12 +1,21 @@
-// Cloudflare Worker that serves the Job Radar page (static files only, no code).
-// Deployed by the GitHub workflow with `wrangler deploy`; site/ is built by build_site.py.
+// Cloudflare Worker that serves the Job Radar page and starts the job search on a timer.
+// Deployed by the GitHub workflows with `wrangler deploy`; site/ is built by build_site.py.
 // URL: https://job-radar-9565.<account subdomain>.workers.dev
 {
   "name": "job-radar-9565",
+  "main": "worker.js",
   "compatibility_date": "2025-06-01",
   "workers_dev": true,
   "preview_urls": false,
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "binding": "ASSETS"
+  },
+  // Every 5 hours at :15 UTC = 05:45, 10:45, 15:45, 20:45, 01:45 IST (same as the GitHub schedule).
+  "triggers": {
+    "crons": ["15 0,5,10,15,20 * * *"]
+  },
+  "observability": {
+    "enabled": true
   }
 }

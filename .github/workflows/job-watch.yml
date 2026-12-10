@@ -7,7 +7,14 @@ on:
     # Backup slots 90 min later. GitHub sometimes drops or badly delays scheduled runs; a backup
     # slot does a real run only if no run happened in the last 3 hours, otherwise it exits in seconds.
     - cron: "45 1,6,11,16,21 * * *"
-  workflow_dispatch: {}      # "Run workflow" button for manual runs (always does a real run)
+  # "Run workflow" button (always does a real run), and the Cloudflare Worker timer in worker.js,
+  # which passes gate=true so it skips if a run happened in the last 3 hours.
+  workflow_dispatch:
+    inputs:
+      gate:
+        description: "Skip if a run happened in the last 3 hours (used by the Cloudflare timer)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -37,8 +44,9 @@ jobs:
         id: run
         env:
           PYTHONUNBUFFERED: "1"
-        # Scheduled runs skip if a run happened < 3 h ago (main slot already ran); manual runs always search.
-        run: python3 job_watch.py ${{ github.event_name == 'schedule' && '--min-gap-hours 3' || '' }}
+        # Timed runs (GitHub schedule or the Cloudflare timer) skip if a run happened < 3 h ago;
+        # a manual "Run workflow" click always searches.
+        run: python3 job_watch.py ${{ (github.event_name == 'schedule' || inputs.gate == 'true') && '--min-gap-hours 3' || '' }}
 
       - name: Commit results
         if: steps.run.outputs.skipped != 'true'
