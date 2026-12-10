@@ -23,6 +23,7 @@
   "skill_match_ratio": 0.4,
   "skill_below_ratio": 0.25,
   "site_keep_days": 30,
+  "max_posted_age_days": 15,
 
   "rotation_runs": 4,
 

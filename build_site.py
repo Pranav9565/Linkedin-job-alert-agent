@@ -276,6 +276,7 @@ footer b { color: var(--muted); font-weight: 600; }
       <select id="age" aria-label="Posted">
         <option value="0">Posted any time</option><option value="1">Posted today</option>
         <option value="2">Posted in last 2 days</option><option value="7">Posted in last 7 days</option>
+        <option value="15">Posted in last 15 days</option>
       </select>
       <label class="toggle"><input type="checkbox" id="showDone"> Show applied &amp; hidden</label>
     </div>
@@ -741,18 +742,30 @@ def main():
     args = ap.parse_args()
     try:
         with open(args.profile, encoding="utf-8") as f:
-            referral = json.load(f).get("referral", {})
+            profile = json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
-        referral = {}
+        profile = {}
+    referral = profile.get("referral", {})
+    max_age = profile.get("max_posted_age_days", 15)
 
     try:
         with open(args.jobs, encoding="utf-8") as f:
             db = json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         db = {}
-    # Newest posting first; within a day, most recently found, then highest score.
-    jobs = sorted(db.values(), key=lambda j: (j.get("posted", ""), j["found_at"], j["score"]), reverse=True)
     now_utc = datetime.now(timezone.utc)
+    today = now_utc.astimezone(IST).date()
+
+    def fresh(j):  # posted within max_posted_age_days (unknown date counts as fresh)
+        try:
+            return (today - datetime.strptime(j.get("posted", "")[:10], "%Y-%m-%d").date()).days <= max_age
+        except ValueError:
+            return True
+
+    # Newest posting first; within a day, most recently found, then highest score.
+    jobs = sorted((j for j in db.values() if fresh(j)),
+                  key=lambda j: (j.get("posted", ""), j["found_at"], j["score"]), reverse=True)
+    stale = len(db) - len(jobs)
     data = {
         "built_at": now_utc.isoformat(),
         "next_run": next_run(now_utc).isoformat(),
@@ -764,7 +777,8 @@ def main():
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "index.html"), "w", encoding="utf-8") as f:
         f.write(PAGE.replace("__DATA__", blob))
-    print("Wrote %s with %d jobs" % (os.path.join(args.out, "index.html"), len(jobs)))
+    print("Wrote %s with %d jobs (%d older than %d days left out)" % (
+        os.path.join(args.out, "index.html"), len(jobs), stale, max_age))
 
 
 if __name__ == "__main__":

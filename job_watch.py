@@ -194,7 +194,15 @@ def extract_description(raw, limit=900):
     return body, criteria
 
 
-def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
+def posted_age_days(job, today):
+    """Days since the job was posted; 0 if the posting date is unknown."""
+    try:
+        return (today - date.fromisoformat((job.get("posted") or "")[:10])).days
+    except ValueError:
+        return 0
+
+
+def update_jobs_db(path, new, low, unscored, dropped, now, keep_days, max_posted_age_days=15):
     """jobs.json feeds the website, kept for `keep_days`.
 
     status: "match" / "below" (description read and scored), or "pending" (title fits but the
@@ -230,8 +238,11 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
                 "company_slug": j.get("company_slug") or (old or {}).get("company_slug", ""),
                 "extras": j.get("extras", []),
             }
+    # Keep a job only while it's fresh: posted within `max_posted_age_days`, found within `keep_days`.
     cutoff = now - timedelta(days=keep_days)
-    db = {k: v for k, v in db.items() if datetime.fromisoformat(v["found_at"]) >= cutoff}
+    db = {k: v for k, v in db.items()
+          if datetime.fromisoformat(v["found_at"]) >= cutoff
+          and posted_age_days(v, now.date()) <= max_posted_age_days}
     save_json(path, db)
 
 
@@ -530,6 +541,11 @@ def main():
     dropped = []
     preferred = profile["preferred_locations"]
     seen_keys = {r["key"] for r in seen.values() if r.get("key")}
+    max_age = profile.get("max_posted_age_days", 15)
+
+    def stale(job):
+        """Posted more than `max_posted_age_days` ago (old or long-open listings): skip it."""
+        return posted_age_days(job, today) > max_age
 
     def judge(job, text, excerpt, criteria):
         """Score one job whose description we have, and file it as strong / below / dropped."""
@@ -569,7 +585,7 @@ def main():
 
     # 2a) careers-site jobs already come with their description: score them straight away.
     for job in careers_jobs:
-        if job["id"] in seen or job_key(job) in seen_keys:
+        if job["id"] in seen or job_key(job) in seen_keys or stale(job):
             continue
         judge(job, job["description"], excerpt_of(job["description"]), {})
 
@@ -590,7 +606,7 @@ def main():
     ordered.sort(key=tier)  # ...within each tier (sort is stable)
 
     for job in ordered:
-        if job["id"] in seen:
+        if job["id"] in seen or stale(job):
             continue
         ok, _ = matcher.title_ok(job["title"])
         if not ok:
@@ -648,7 +664,7 @@ def main():
         save_json(os.path.join(d, "state.json"), state)
         prepend_report(os.path.join(d, "matches.md"), report)
         update_jobs_db(os.path.join(d, "jobs.json"), new, low, unscored, dropped, now,
-                       profile.get("site_keep_days", 30))
+                       profile.get("site_keep_days", 30), profile.get("max_posted_age_days", 15))
         print(report)
 
     if out:

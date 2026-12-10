@@ -70,7 +70,7 @@ Descriptions are read in priority order: pending → watched companies → prefe
 | `seen_jobs.json` | Job ID → first seen date, title, company, score or drop reason. Seen jobs are never reported again. |
 | `state.json` | Rotation cursor and pending jobs (see Searches). |
 | `matches.md` | Report per run, newest first. |
-| `jobs.json` | Every listed job (link, details, description excerpt, LinkedIn criteria) from the last `site_keep_days` (30). Feeds the website. |
+| `jobs.json` | Every listed job (link, details, description excerpt, LinkedIn criteria), posted within `max_posted_age_days` (15) and found within `site_keep_days` (30). Feeds the website. |
 | `build_site.py` | Builds `site/index.html` (self-contained page, data embedded). `site/` is a build output, not committed. |
 | `wrangler.jsonc` | Cloudflare Worker config for the site (name, `site/` as static assets, workers.dev on). |
 | `.github/workflows/deploy-site.yml` | "Deploy website only": rebuilds the site from `jobs.json` and deploys it, no LinkedIn search (manual). |
@@ -105,3 +105,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-10: Referral plan is **10 people per job**: NIT Warangal alumni (up to 7), senior engineers to make 7, plus 3 recruiters / hiring managers. Added a "Recruiters & hiring managers" People search and a recruiter version of the note (asks to be considered rather than referred). I asked for the website to fetch names and send invites itself; not built, because the site can't see LinkedIn's logged-in People results and sending from a server would need my LinkedIn session (ban + leak risk). Fetching names and filling invites can instead be done in a Claude session with Claude in Chrome (my own logged-in browser), ~10 people per job, with me approving each send.
 - 2026-12-10: Decided to keep strong matches from outside India/Remote (US, UK, Singapore…) under Strong, not demote them; location only affects the score.
 - 2026-12-10: Added careers-site feeds (`careers.py`): Workday (NVIDIA, Salesforce, Adobe, Marvell), Greenhouse (Rubrik, Pure Storage), amazon.jobs. First test: 71 jobs from feeds in a 3-day look-back (Amazon 46, NVIDIA 13, Salesforce 11, Pure Storage 1), e.g. Pure Storage MTS – Portworx (Bangalore) 10/10. Feed companies dropped from LinkedIn company searches. LinkedIn time budget 8 → 7 min to make room.
+- 2026-12-10: Freshness rule for every source: only jobs **posted within `max_posted_age_days` (15)** are scored, kept in `jobs.json` and shown on the site (also enforced in `build_site.py`, so "Deploy website only" never shows stale ones). Careers sites keep long-open listings for months; those never appear. Site filter gained "Posted in last 15 days".
