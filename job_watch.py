@@ -168,6 +168,9 @@ def parse_cards(page):
             "location": grab(r'job-search-card__location[^>]*>(.*?)</span>'),
             "posted": (re.search(r'<time[^>]*datetime="([\d-]+)"', chunk) or [None, ""])[1],
             "posted_text": grab(r'job-search-card__listdate[^>]*>(.*?)</time>'),
+            # e.g. "netapp" from linkedin.com/company/netapp — used for the referral people searches
+            "company_slug": (re.search(r'base-search-card__subtitle.*?linkedin\.com/company/([^/?"]+)', chunk, re.S)
+                             or [None, ""])[1],
         })
     return jobs
 
@@ -221,6 +224,8 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days):
                 "source": j["source"],
                 "excerpt": j.get("excerpt", ""),
                 "criteria": j.get("criteria", {}),
+                "company_slug": j.get("company_slug") or (old or {}).get("company_slug", ""),
+                "extras": j.get("extras", []),
             }
     cutoff = now - timedelta(days=keep_days)
     db = {k: v for k, v in db.items() if datetime.fromisoformat(v["found_at"]) >= cutoff}
@@ -240,6 +245,7 @@ class Matcher:
         self.include = [re.compile(x, flags) for x in profile["title_include"]]
         self.exclude = [re.compile(x, flags) for x in profile["title_exclude"]]
         self.skills = {k: re.compile(v, flags) for k, v in profile["skills"].items()}
+        self.extras = {k: re.compile(v, flags) for k, v in profile.get("extra_keywords", {}).items()}
         self.domain = re.compile(profile["domain_pattern"], flags)
         self.years = re.compile(
             r"(\d{1,2})\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*(?:years?|yrs?)\b[^.\n]{0,60}?experience",
@@ -268,6 +274,9 @@ class Matcher:
         job["skills_label"] = "skills %d/%d (%d%%)" % (len(skills), len(self.skills), round(100 * job["skill_ratio"]))
         score = min(len(skills), p["skill_points_cap"])
         reasons = list(skills)
+        # Resume keywords: bonus points and chips, but not part of the 14-skill match %.
+        job["extras"] = [k for k, r in self.extras.items() if r.search(hay)]
+        score += min(len(job["extras"]), p.get("extra_points_cap", 0))
         dom = self.domain.search(hay)
         if dom:
             score += p["domain_points"]
@@ -282,7 +291,7 @@ class Matcher:
                 score += p["recent_points"]
         except ValueError:
             pass
-        return score, reasons
+        return min(score, 10), reasons
 
 
 # ---------- report ----------

@@ -166,6 +166,41 @@ details[open] summary::before { transform: rotate(90deg); }
 .btn.primary:hover { filter: brightness(1.07); }
 .btn.on { background: var(--good-soft); border-color: transparent; color: var(--good); }
 .btn.off { background: var(--low-soft); border-color: transparent; color: var(--low); }
+.skills span.extra { background: color-mix(in srgb, var(--brand-2) 12%, var(--surface)); border-color: transparent; color: color-mix(in srgb, var(--brand-2) 85%, var(--text)); }
+.btn.ref { border-color: color-mix(in srgb, var(--brand) 40%, var(--line)); color: var(--brand); }
+.btn.ref.open { background: var(--brand-soft); }
+.badge.refs { background: var(--good-soft); color: var(--good); }
+.badge.due { background: var(--warn-soft); color: var(--warn); }
+.refpanel { margin-top: 14px; border: 1px solid color-mix(in srgb, var(--brand) 30%, var(--line)); border-radius: 14px;
+  background: linear-gradient(180deg, var(--brand-soft), var(--surface) 140px); padding: 14px; }
+.refpanel h4 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.refpanel .step { margin-top: 14px; }
+.refpanel .step:first-child { margin-top: 0; }
+.people { display: flex; flex-wrap: wrap; gap: 8px; }
+.people a { display: inline-flex; flex-direction: column; gap: 1px; text-decoration: none; padding: 8px 12px; border-radius: 11px;
+  background: var(--surface); border: 1px solid var(--line); font-weight: 600; font-size: 14px; }
+.people a:hover { border-color: var(--brand); }
+.people a small { font-weight: 500; color: var(--faint); font-size: 12px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.refpanel input[type=text], .refpanel input[type=url], .refpanel textarea {
+  font: inherit; font-size: 14px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; outline: none; }
+.refpanel input:focus, .refpanel textarea:focus { border-color: var(--brand); }
+.refpanel textarea { width: 100%; min-height: 92px; resize: vertical; line-height: 1.45; margin-top: 8px; }
+.chars { font-size: 12px; color: var(--faint); }
+.chars.over { color: #dc2626; font-weight: 600; }
+.contacts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.contacts li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; padding: 6px 10px; font-size: 14px; }
+.contacts li .who { flex: 1 1 140px; font-weight: 600; overflow-wrap: anywhere; }
+.contacts li .who a { color: var(--brand); text-decoration: none; }
+.contacts li .when { color: var(--faint); font-size: 12px; }
+.contacts select { padding: 4px 8px; border-radius: 8px; font-size: 13px; box-shadow: none; }
+.contacts button { border: 0; background: transparent; color: var(--faint); cursor: pointer; font-size: 16px; }
+.tip { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #111827; color: #fff; padding: 9px 16px;
+  border-radius: 999px; font-size: 14px; box-shadow: 0 10px 30px -10px rgba(0,0,0,.5); opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 20; }
+.toast.on { opacity: 1; }
+.syncbar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 10px; }
 .empty { text-align: center; padding: 56px 20px; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 18px; margin-top: 24px; }
 .empty h3 { margin: 10px 0 4px; color: var(--text); font-size: 17px; }
 footer { color: var(--faint); font-size: 13px; padding: 40px 0 56px; text-align: center; }
@@ -213,7 +248,7 @@ footer b { color: var(--muted); font-weight: 600; }
   <section class="stats" aria-label="Summary">
     <div class="stat"><div class="label">Strong matches</div><div class="value grad" id="s-strong">0</div><div class="sub">high score with enough of your skills</div></div>
     <div class="stat"><div class="label">Posted today</div><div class="value" id="s-today">0</div><div class="sub">across all jobs</div></div>
-    <div class="stat"><div class="label">Companies</div><div class="value" id="s-cos">0</div><div class="sub">hiring for your profile</div></div>
+    <div class="stat"><div class="label">Referrals asked</div><div class="value" id="s-refs">0</div><div class="sub" id="s-refs-sub">people contacted</div></div>
     <div class="stat"><div class="label">Applied</div><div class="value" id="s-applied">0</div><div class="sub">tracked in this browser</div></div>
   </section>
 
@@ -247,8 +282,14 @@ footer b { color: var(--muted); font-weight: 600; }
 </main>
 
 <footer class="container">
-  <b>Job Radar</b> · LinkedIn jobs posted in the last 24 h, checked every 5 hours · "Applied" and "Not interested" are saved in this browser only.
+  <b>Job Radar</b> · LinkedIn jobs, checked every 5 hours · "Applied", "Not interested" and your referral tracker are saved in this browser.
+  <div class="syncbar">
+    <button class="btn" type="button" id="export">Export my tracker</button>
+    <label class="btn" for="importFile">Import tracker</label>
+    <input type="file" id="importFile" accept="application/json" hidden>
+  </div>
 </footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script type="application/json" id="data">__DATA__</script>
 <script>
@@ -260,6 +301,45 @@ footer b { color: var(--muted); font-weight: 600; }
   var store = {};
   try { store = JSON.parse(localStorage.getItem("jobradar") || "{}") || {}; } catch (e) { store = {}; }
   function save() { try { localStorage.setItem("jobradar", JSON.stringify(store)); } catch (e) {} }
+  // Referral tracker: { jobId: [ {name, url, status, date} ] }
+  var refs = {};
+  try { refs = JSON.parse(localStorage.getItem("jobradar_refs") || "{}") || {}; } catch (e) { refs = {}; }
+  function saveRefs() { try { localStorage.setItem("jobradar_refs", JSON.stringify(refs)); } catch (e) {} }
+  var REF = DATA.referral || {};
+  var STATUSES = [["sent", "Request sent"], ["accepted", "Accepted"], ["replied", "Replied"],
+                  ["referred", "Referred ✓"], ["no", "No response"]];
+  var openPanels = {}, typedNames = {};
+  function toast(msg) {
+    var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("on");
+    clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove("on"); }, 1800);
+  }
+  function copy(text) {
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("Copied"); } catch (e) { toast("Select the text and copy it"); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast("Copied"); }, fallback);
+    } else { fallback(); }
+  }
+  function cityOf(loc) { return (loc || "").split(",")[0].replace(/ (Division|Area)$/i, "").split("/")[0].trim(); }
+  function fill(tpl, j, name) {
+    var role = j.title.length > 60 ? j.title.slice(0, 57).trim() + "…" : j.title;
+    return (tpl || "").replace(/\{name\}/g, name || "there").replace(/\{role\}/g, role)
+      .replace(/\{company\}/g, j.company).replace(/\{job_id\}/g, j.id).replace(/\{url\}/g, j.url);
+  }
+  function peopleUrl(j, keywords) {
+    var kw = keywords.replace(/\{city\}/g, cityOf(j.location)).trim();
+    if (j.company_slug) {
+      return "https://www.linkedin.com/company/" + encodeURIComponent(j.company_slug) + "/people/?keywords=" + encodeURIComponent(kw);
+    }
+    return "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(j.company + " " + kw);
+  }
+  function followUpDue(c) {
+    var days = REF.follow_up_after_days || 5;
+    return (c.status === "sent" || c.status === "accepted") && (Date.now() - new Date(c.date).getTime()) > days * 86400000;
+  }
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -281,7 +361,8 @@ footer b { color: var(--muted); font-weight: 600; }
     clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     ext: '<path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>',
     check: '<path d="M5 12l5 5 9-10"/>',
-    x: '<path d="M6 6l12 12M18 6 6 18"/>'
+    x: '<path d="M6 6l12 12M18 6 6 18"/>',
+    people: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 5.8"/>'
   };
 
   // "2026-12-03" -> Date at local midnight
@@ -327,7 +408,6 @@ footer b { color: var(--muted); font-weight: 600; }
   jobs.forEach(function (j) { cos[j.company] = (cos[j.company] || 0) + 1; });
   document.getElementById("s-strong").textContent = jobs.filter(function (j) { return j.status === "match"; }).length;
   document.getElementById("s-today").textContent = jobs.filter(function (j) { return daysAgo(j.posted) === 0; }).length;
-  document.getElementById("s-cos").textContent = Object.keys(cos).length;
 
   var sel = document.getElementById("company");
   Object.keys(cos).sort(function (a, b) { return a.localeCompare(b); }).forEach(function (c) {
@@ -369,6 +449,12 @@ footer b { color: var(--muted); font-weight: 600; }
     facts.appendChild(el("span", "badge " + (j.source === "skill search" ? "skill" : "watch"),
                          j.source === "skill search" ? "Skill match" : "Watched company"));
     if (pend) facts.appendChild(el("span", "badge pend", "Not yet scored"));
+    var mine = refs[j.id] || [];
+    if (mine.length) {
+      var replied = mine.filter(function (c) { return c.status === "replied" || c.status === "referred"; }).length;
+      facts.appendChild(el("span", "badge refs", "Referrals: " + mine.length + " asked" + (replied ? " · " + replied + " replied" : "")));
+      if (mine.some(followUpDue)) facts.appendChild(el("span", "badge due", "Follow up"));
+    }
     if (j.posted) facts.appendChild(fact("cal", "Posted " + niceDate(j.posted)));
     facts.appendChild(fact("pin", j.location));
     facts.appendChild(fact("clock", "Found " + ago(j.found_at)));
@@ -384,9 +470,11 @@ footer b { color: var(--muted); font-weight: 600; }
     }
     c.appendChild(m);
 
-    if (j.skills.length || j.domain) {
+    var extras = j.extras || [];
+    if (j.skills.length || j.domain || extras.length) {
       var sk = el("div", "skills");
       j.skills.forEach(function (s) { sk.appendChild(el("span", null, s)); });
+      extras.forEach(function (s) { var x = el("span", "extra", s); x.title = "From your resume"; sk.appendChild(x); });
       if (j.domain) sk.appendChild(el("span", "dom", j.domain));
       c.appendChild(sk);
     }
@@ -407,6 +495,11 @@ footer b { color: var(--muted); font-weight: 600; }
     var open = el("a", "btn primary"); open.href = j.url; open.target = "_blank"; open.rel = "noopener noreferrer";
     open.appendChild(el("span", null, "Apply on LinkedIn")); open.appendChild(svg(ICON.ext));
     act.appendChild(open);
+    var refBtn = el("button", "btn ref" + (openPanels[j.id] ? " open" : ""));
+    refBtn.type = "button"; refBtn.appendChild(svg(ICON.people));
+    refBtn.appendChild(el("span", null, "Get a referral"));
+    refBtn.onclick = function () { openPanels[j.id] = !openPanels[j.id]; render(); };
+    act.appendChild(refBtn);
     [["applied", "Applied", "check", "on"], ["hidden", "Not interested", "x", "off"]].forEach(function (b) {
       var btn = el("button", "btn" + (st === b[0] ? " " + b[3] : ""));
       btn.type = "button"; btn.appendChild(svg(ICON[b[2]]));
@@ -415,8 +508,123 @@ footer b { color: var(--muted); font-weight: 600; }
       act.appendChild(btn);
     });
     c.appendChild(act);
+    if (openPanels[j.id]) c.appendChild(referralPanel(j));
     return c;
   }
+
+  function referralPanel(j) {
+    var p = el("div", "refpanel");
+
+    // 1) find people
+    var s1 = el("div", "step"); s1.appendChild(el("h4", null, "1 · Find 5–7 people at " + j.company));
+    var ppl = el("div", "people");
+    (REF.people_searches || []).forEach(function (ps) {
+      var a = el("a"); a.href = peopleUrl(j, ps.keywords); a.target = "_blank"; a.rel = "noopener noreferrer";
+      a.appendChild(document.createTextNode(ps.label.replace(/\{city\}/g, cityOf(j.location) || "the job's city")));
+      if (ps.hint) a.appendChild(el("small", null, ps.hint));
+      ppl.appendChild(a);
+    });
+    s1.appendChild(ppl);
+    s1.appendChild(el("div", "tip", "Opens LinkedIn's People search for this company. Pick senior engineers or managers, ideally in the same area as the role."));
+    p.appendChild(s1);
+
+    // 2) note
+    var s2 = el("div", "step"); s2.appendChild(el("h4", null, "2 · Connection note"));
+    var row = el("div", "row");
+    var nameIn = el("input"); nameIn.type = "text"; nameIn.placeholder = "Their first name"; nameIn.setAttribute("aria-label", "Their first name");
+    var copyNote = el("button", "btn primary"); copyNote.type = "button"; copyNote.appendChild(el("span", null, "Copy note"));
+    var copyFollow = el("button", "btn"); copyFollow.type = "button"; copyFollow.appendChild(el("span", null, "Copy follow-up message"));
+    var chars = el("span", "chars");
+    row.appendChild(nameIn); row.appendChild(copyNote); row.appendChild(copyFollow); row.appendChild(chars);
+    s2.appendChild(row);
+    var ta = el("textarea"); ta.setAttribute("aria-label", "Connection note");
+    s2.appendChild(ta);
+    function refresh() {
+      ta.value = fill(REF.note, j, nameIn.value.trim());
+      var n = ta.value.length; chars.textContent = n + " / 300";
+      chars.className = "chars" + (n > 300 ? " over" : "");
+    }
+    nameIn.value = typedNames[j.id] || "";
+    nameIn.addEventListener("input", function () { typedNames[j.id] = nameIn.value; refresh(); });
+    ta.addEventListener("input", function () { var n = ta.value.length; chars.textContent = n + " / 300"; chars.className = "chars" + (n > 300 ? " over" : ""); });
+    copyNote.onclick = function () { copy(ta.value); };
+    copyFollow.onclick = function () { copy(fill(REF.followup, j, nameIn.value.trim())); };
+    refresh();
+    s2.appendChild(el("div", "tip", "On their profile: Connect → Add a note → paste. Once they accept, send the follow-up message with the job link."));
+    p.appendChild(s2);
+
+    // 3) tracker
+    var s3 = el("div", "step"); s3.appendChild(el("h4", null, "3 · Track who you asked"));
+    var add = el("div", "row");
+    var who = el("input"); who.type = "text"; who.placeholder = "Name"; who.setAttribute("aria-label", "Name");
+    var link = el("input"); link.type = "url"; link.placeholder = "LinkedIn profile URL (optional)"; link.setAttribute("aria-label", "Profile URL");
+    link.style.flex = "1 1 200px";
+    var addBtn = el("button", "btn"); addBtn.type = "button"; addBtn.appendChild(el("span", null, "+ Add"));
+    add.appendChild(who); add.appendChild(link); add.appendChild(addBtn);
+    s3.appendChild(add);
+    function addContact() {
+      var name = who.value.trim() || nameIn.value.trim();
+      if (!name) { who.focus(); return; }
+      var url = link.value.trim();
+      if (url && !/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(url)) url = "";
+      (refs[j.id] = refs[j.id] || []).push({ name: name, url: url, status: "sent", date: new Date().toISOString() });
+      saveRefs(); render(); toast("Added " + name);
+    }
+    addBtn.onclick = addContact;
+    who.addEventListener("keydown", function (e) { if (e.key === "Enter") addContact(); });
+    var list = el("ul", "contacts");
+    (refs[j.id] || []).forEach(function (cnt, i) {
+      var li = el("li");
+      var w = el("span", "who");
+      if (cnt.url) { var a = el("a", null, cnt.name); a.href = cnt.url; a.target = "_blank"; a.rel = "noopener noreferrer"; w.appendChild(a); }
+      else w.textContent = cnt.name;
+      li.appendChild(w);
+      var sel2 = el("select"); sel2.setAttribute("aria-label", "Status");
+      STATUSES.forEach(function (s) { var o = el("option", null, s[1]); o.value = s[0]; if (cnt.status === s[0]) o.selected = true; sel2.appendChild(o); });
+      sel2.onchange = function () { cnt.status = sel2.value; cnt.date = new Date().toISOString(); saveRefs(); render(); };
+      li.appendChild(sel2);
+      li.appendChild(el("span", "when", (followUpDue(cnt) ? "⏰ follow up · " : "") + ago(cnt.date)));
+      var del = el("button", null, "×"); del.type = "button"; del.title = "Remove";
+      del.onclick = function () { refs[j.id].splice(i, 1); if (!refs[j.id].length) delete refs[j.id]; saveRefs(); render(); };
+      li.appendChild(del);
+      list.appendChild(li);
+    });
+    s3.appendChild(list);
+    if (!(refs[j.id] || []).length) s3.appendChild(el("div", "tip", "Add each person after you send the request, then update the status as they respond."));
+    p.appendChild(s3);
+    return p;
+  }
+
+  document.getElementById("export").onclick = function () {
+    var blob = new Blob([JSON.stringify({ app: "job-radar", exported_at: new Date().toISOString(), marks: store, referrals: refs }, null, 1)],
+                        { type: "application/json" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = "job-radar-tracker.json"; document.body.appendChild(a); a.click(); a.remove();
+  };
+  document.getElementById("importFile").onchange = function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var d = JSON.parse(r.result);
+        if (!d || d.app !== "job-radar") throw new Error("not a Job Radar export");
+        Object.keys(d.marks || {}).forEach(function (k) { if (typeof d.marks[k] === "string") store[k] = d.marks[k]; });
+        Object.keys(d.referrals || {}).forEach(function (k) {
+          var have = refs[k] || [];
+          (d.referrals[k] || []).forEach(function (c) {
+            if (c && typeof c.name === "string" && !have.some(function (h) { return h.name === c.name; })) {
+              have.push({ name: c.name, url: /^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(c.url || "") ? c.url : "",
+                          status: String(c.status || "sent"), date: String(c.date || new Date().toISOString()) });
+            }
+          });
+          if (have.length) refs[k] = have;
+        });
+        save(); saveRefs(); render(); toast("Tracker imported");
+      } catch (err) { toast("Couldn't import that file"); }
+      e.target.value = "";
+    };
+    r.readAsText(f);
+  };
 
   function passes(j, ignoreTab) {
     if (!ignoreTab && tab !== "all" && j.status !== tab) return false;
@@ -441,6 +649,14 @@ footer b { color: var(--muted); font-weight: 600; }
     ["match", "below", "pending", "all"].forEach(function (k) { document.getElementById("n-" + k).textContent = counts[k]; });
     var applied = 0; Object.keys(store).forEach(function (k) { if (store[k] === "applied") applied++; });
     document.getElementById("s-applied").textContent = applied;
+    var asked = 0, due = 0, referred = 0;
+    Object.keys(refs).forEach(function (k) {
+      (refs[k] || []).forEach(function (c) { asked++; if (followUpDue(c)) due++; if (c.status === "referred") referred++; });
+    });
+    document.getElementById("s-refs").textContent = asked;
+    document.getElementById("s-refs-sub").textContent =
+      referred ? referred + " referred" + (due ? " · " + due + " to follow up" : "") :
+      due ? due + " to follow up" : "people contacted";
 
     var shown = jobs.filter(function (j) { return passes(j, false); });
     document.getElementById("summary").textContent = shown.length + " job" + (shown.length === 1 ? "" : "s") +
@@ -505,7 +721,13 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap.add_argument("--jobs", default=os.path.join(here, "jobs.json"))
     ap.add_argument("--out", default=os.path.join(here, "site"))
+    ap.add_argument("--profile", default=os.path.join(here, "profile.json"))
     args = ap.parse_args()
+    try:
+        with open(args.profile, encoding="utf-8") as f:
+            referral = json.load(f).get("referral", {})
+    except (FileNotFoundError, json.JSONDecodeError):
+        referral = {}
 
     try:
         with open(args.jobs, encoding="utf-8") as f:
@@ -518,6 +740,7 @@ def main():
     data = {
         "built_at": now_utc.isoformat(),
         "next_run": next_run(now_utc).isoformat(),
+        "referral": referral,
         "jobs": jobs,
     }
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")  # safe inside <script>

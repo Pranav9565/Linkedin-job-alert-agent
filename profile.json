@@ -16,7 +16,9 @@
     "software engineer distributed systems",
     "systems engineer network security",
     "software engineer python REST API",
-    "software engineer storage backup disaster recovery"
+    "software engineer storage backup disaster recovery",
+    "software engineer identity access management",
+    "software engineer object storage S3"
   ],
   "skill_match_ratio": 0.4,
   "skill_below_ratio": 0.25,
@@ -76,6 +78,21 @@
   },
   "skill_points_cap": 5,
 
+  "_extra_note": "From my resume (Dec 2026). Not counted in the 14-skill match %, but each found adds +1 to the score (cap extra_points_cap) and shows as a chip.",
+  "extra_keywords": {
+    "Identity & access (RBAC/IAM/SSO)": "\\brbac\\b|\\biam\\b|identity|access management|\\bsso\\b|\\bsaml\\b|oauth|smart ?card",
+    "Security hardening (STIG/FIPS)": "\\bstig\\b|\\bfips\\b|hardening|\\bcis benchmark|\\bssrf\\b|vulnerabilit",
+    "Object storage / S3": "\\bs3\\b|object storage|\\baws\\b",
+    "Backup & data protection": "backup|netbackup|data protection|replication",
+    "Unit testing (GTest/Pytest)": "gtest|gmock|googletest|pytest|unit test",
+    "NGINX": "nginx",
+    "Swagger / OpenAPI": "swagger|openapi",
+    "CI/CD (Jenkins)": "jenkins|ci/cd",
+    "Shell scripting": "\\bbash\\b|shell script",
+    "Appliances / systems programming": "appliance|systems programming|multi-?thread|concurren"
+  },
+  "extra_points_cap": 2,
+
   "domain_pattern": "distributed|storage|backup|disaster recovery|infrastructure|platform|security|identity|data protection|file ?system|kubernetes|cloud",
   "domain_points": 2,
 
@@ -83,6 +100,18 @@
   "preferred_location_points": 2,
   "us_location_points": 1,
   "recent_points": 1,
+
+  "referral": {
+    "school": "NIT Warangal",
+    "people_searches": [
+      {"label": "NIT Warangal alumni", "keywords": "NIT Warangal", "hint": "Best reply rate: start here"},
+      {"label": "Senior engineers in {city}", "keywords": "Senior Software Engineer {city}", "hint": "Senior / Staff / Principal engineers"},
+      {"label": "Engineering managers", "keywords": "Engineering Manager", "hint": "Managers can refer and often own the role"}
+    ],
+    "note": "Hi {name}, I'm an NIT Warangal CSE grad with 6 yrs in C++, Go & distributed systems. I saw the {role} role at {company} (job {job_id}) and would be grateful for a referral. Happy to share my resume. Thanks!",
+    "followup": "Thanks for connecting, {name}! I'm interested in the {role} role at {company}: {url} . I have 6 years in C++, Go and distributed systems (NIT Warangal CSE). Would you be open to referring me? I can share my resume right away. Thank you!",
+    "follow_up_after_days": 5
+  },
 
   "min_score": 5,
   "min_skills_strong": 3,
