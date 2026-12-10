@@ -39,6 +39,15 @@
     "source": "skill search",
     "title": "(Senior)Backend Engineer (Golang)"
   },
+  "4455777985": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-10",
+    "key": "amazonwebser|softwareengineeriiawsdynamodb|seattle",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer II, AWS DynamoDB"
+  },
   "4455794195": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-10",
@@ -46,6 +55,15 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Software Development Engineer, AWS OpenSearch Service"
+  },
+  "4455908877": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-10",
+    "key": "amazonwebser|softwaredevelopmentengineerawsiamdistributeddatabasesystem|seattle",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer, AWS IAM Distributed Database System"
   },
   "4459979621": {
     "company": "Cloudflare",
@@ -62,6 +80,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Software Engineer"
+  },
+  "4464516388": {
+    "company": "Google",
+    "first_seen": "2026-12-10",
+    "key": "google|seniorsoftwareengineerinfrastructureaiandinfrastructure|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, AI and Infrastructure"
   },
   "4464780305": {
     "company": "Xsolla",
@@ -149,6 +176,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer"
   },
+  "4498336315": {
+    "company": "Oracle",
+    "first_seen": "2026-12-10",
+    "key": "oracle|softwaredeveloperengineer|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Software Developer Engineer"
+  },
   "4499313947": {
     "company": "Dell Technologies",
     "first_seen": "2026-12-09",
@@ -219,6 +255,15 @@
     "source": "skill search",
     "title": "Senior Developer"
   },
+  "4500607818": {
+    "company": "ARM TECHNOLOGIEZ L.L.C",
+    "first_seen": "2026-12-10",
+    "key": "armtechnolog|seniordistributedsystemsengineerrustgo|bengalurueast",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Distributed Systems Engineer (Rust / Go)"
+  },
   "4500642076": {
     "company": "Tardis Group",
     "first_seen": "2026-12-10",
@@ -226,5 +271,534 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "C++ Software Engineer"
+  },
+  "amzn-10609445": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerii|in",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II"
+  },
+  "amzn-10615106": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiprimebenefits|in",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Prime Benefits"
+  },
+  "amzn-10615121": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiiamazon|in",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer III, Amazon"
+  },
+  "amzn-10619560": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeramazonleoecommerce|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Leo e-commerce"
+  },
+  "amzn-10621188": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiadsaicoreinfra|in",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Dev Engineer II, Ads AI Core Infra"
+  },
+  "amzn-10621648": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineerii3ppricing|in",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II, 3P Pricing"
+  },
+  "amzn-10621985": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz274802|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ27480.2"
+  },
+  "amzn-10621986": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz281972|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ28197.2"
+  },
+  "amzn-10621988": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz265483|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ26548.3"
+  },
+  "amzn-10621989": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiiamz268922|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer III - AMZ26892.2"
+  },
+  "amzn-10621990": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz273732|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ27373.2"
+  },
+  "amzn-10622229": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerfleettelematicsandtraceability|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Fleet Telematics and Traceability"
+  },
+  "amzn-10622313": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerawsvulnerabilitymanagementavm|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Vulnerability Management (AVM)"
+  },
+  "amzn-10622558": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|srsoftwaredevelopmentengineerdevicesoftwarevegaos|us",
+    "score": 6,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer, Device Software, Vega OS"
+  },
+  "amzn-10622624": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiiamz10564069|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer III - AMZ10564069"
+  },
+  "amzn-10622642": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineercheckoutapplicationsteam|us",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, Checkout Applications Team"
+  },
+  "amzn-10622682": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz265172|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ26517.2"
+  },
+  "amzn-10622720": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerregionreliabilityengineering|us",
+    "score": 9,
+    "skill_ratio": 0.36,
+    "source": "careers site",
+    "title": "Software Development Engineer, Region Reliability Engineering"
+  },
+  "amzn-10622726": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiidentitysecurityabusepreventionmaask|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Identity Security & Abuse Prevention, MAASK"
+  },
+  "amzn-10622807": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerleomanufacturingsoftwaresystems|us",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Leo Manufacturing Software Systems"
+  },
+  "amzn-10622882": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiawsexperienceanalyticsawsexperienceanalytics|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer II, AWS Experience Analytics, AWS Experience Analytics"
+  },
+  "amzn-10622890": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineersellerandamgenaitools|in",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools"
+  },
+  "amzn-10622919": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerdeviceos|in",
+    "score": 4,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Device OS"
+  },
+  "amzn-10622990": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineervendorexperience|in",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Vendor Experience"
+  },
+  "amzn-10623197": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiaccountcompliancetech|in",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Account Compliance Tech"
+  },
+  "amzn-10623362": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeramazon|in",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon"
+  },
+  "amzn-10623398": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiwwsustainability|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, WW Sustainability "
+  },
+  "amzn-10623407": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiiamz10221856|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer III - AMZ10221856"
+  },
+  "amzn-10623412": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz10564001|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10564001"
+  },
+  "amzn-10623430": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriidevicesservicesenergy|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Devices & Services Energy"
+  },
+  "amzn-10623792": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeramazonleotrustservicesamazonleotrustservices|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services"
+  },
+  "amzn-10623829": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiawscrossdomainservicescds|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, AWS Cross Domain Services (CDS)"
+  },
+  "amzn-10623832": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|srsoftwaredevelopmentengineeramazonleoleopopcontrolplane|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Sr Software Development Engineer, Amazon Leo, LEO Pop Control Plane"
+  },
+  "amzn-10623854": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|wirelessembeddedsoftwaredeveloperrtiamazonleo|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Wireless Embedded Software Developer, RTI, Amazon Leo"
+  },
+  "amzn-10623945": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineeriiamz277361|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ27736.1"
+  },
+  "amzn-10623976": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerbrandmeasurement|us",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Brand Measurement"
+  },
+  "amzn-10624127": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineer|in",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer"
+  },
+  "amzn-10624153": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwareengineeriiawselasticblockstoreebsperformanceawselasticblockstoreebsperformance|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Engineer II - AWS Elastic Block Store (EBS) Performance,  AWS Elastic Block Store (EBS) Performance"
+  },
+  "amzn-10624601": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineer|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer"
+  },
+  "amzn-10624753": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|srsoftwareengineerpowersystems|us",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Sr. Software Engineer, Power Systems"
+  },
+  "amzn-10624803": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeramazonmsk|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon MSK"
+  },
+  "amzn-10624874": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerleotelemetryplatform|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Leo Telemetry Platform"
+  },
+  "amzn-10624883": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevengineerdeveloperexperience|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer, Developer Experience"
+  },
+  "amzn-10625030": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwareengineerdynamodbperformance|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineer, DynamoDB Performance"
+  },
+  "amzn-10625105": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineerawscontext|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Context"
+  },
+  "amzn-10625210": {
+    "company": "Amazon",
+    "first_seen": "2026-12-10",
+    "key": "amazon|softwaredevelopmentengineeriiefficiencyperformancealloyregionflexefficiency|us",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency"
+  },
+  "gh-purestorage-8401675": {
+    "company": "Pure Storage",
+    "first_seen": "2026-12-10",
+    "key": "purestorage|memberoftechnicalstaffportworx|bangalore",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Member of Technical Staff - Portworx"
+  },
+  "wd-salesforce-JR359080": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringsmts|washingtonbellevue",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "careers site",
+    "title": "Software Engineering SMTS"
+  },
+  "wd-salesforce-JR360029": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|memberoftechnicalstaffmtssoftwareengineeresfinanceplatformdataandinnovations|indianaindianapolis",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Member of Technical Staff (MTS), Software Engineer: ES & Finance Platform, Data and Innovations"
+  },
+  "wd-salesforce-JR363374": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringsmtsdataremote|californiasanfrancisco",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineering SMTS - Data (Remote)"
+  },
+  "wd-salesforce-JR365279": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringsmts|indianaindianapolis",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineering SMTS"
+  },
+  "wd-salesforce-JR365639": {
+    "company": "Salesforce",
+    "dropped": "asks for 10+ years",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|seniorsoftwareengineerdatainfrastructure|californiasanfrancisco",
+    "title": "Senior Software Engineer, Data Infrastructure"
+  },
+  "wd-salesforce-JR368687": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineerinfrastructureanddistributedsystems|californiasanfrancisco",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineer Infrastructure and Distributed Systems"
+  },
+  "wd-salesforce-JR368953": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|datascientistmts|washingtonbellevue",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Data Scientist - MTS"
+  },
+  "wd-salesforce-JR369322": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringsmtsmulesoft|indiahyderabad",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineering SMTS (Mulesoft)"
+  },
+  "wd-salesforce-JR370329": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringpmts|californiasanfrancisco",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineering PMTS"
+  },
+  "wd-salesforce-JR370562": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|systemsengineermarketingcloudengagement|californiasanfrancisco",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Systems Engineer, Marketing Cloud Engagement"
+  },
+  "wd-salesforce-JR371298": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|softwareengineeringlmts|californiasanfrancisco",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineering LMTS"
+  },
+  "wd-salesforce-JR371465": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-10",
+    "key": "salesforce|seniormemberoftechnicalstaffairesearchsmts|californiapaloalto",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Senior Member of Technical Staff - AI Research (SMTS)"
   }
 }

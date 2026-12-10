@@ -2,6 +2,110 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-10 11:20 IST — 13 new matches
+
+### New matches
+- **Member of Technical Staff - Portworx** — Pure Storage (Bangalore, India) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://job-boards.greenhouse.io/purestorage/jobs/8401675
+  Why it fits: C++, Go, Distributed systems, Active Directory / LDAP, domain: storage
+- **Software Engineering SMTS** — Salesforce (Washington - Bellevue) · score 10/10 · skills 5/14 (36%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-SMTS_JR359080
+  Why it fits: Go, Distributed systems, Networking, Network security, Generative AI, domain: platform
+- **Senior Software Engineer, Infrastructure, AI and Infrastructure** — Google (Sunnyvale, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4464516388 · posted 14 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Member of Technical Staff - AI Research (SMTS)** — Salesforce (California - Palo Alto) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Member-of-Technical-Staff---AI-Research--SMTS-_JR371465
+  Why it fits: C++, Python, Generative AI, domain: security
+- **Software Engineering LMTS** — Salesforce (California - San Francisco; Washington - Seattle; Washington - Bellevue) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2
+  Why it fits: Python, Distributed systems, Generative AI, domain: platform
+- **Software Engineering SMTS (Mulesoft)** — Salesforce (India - Hyderabad) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-SMTS--Mulesoft-_JR369322-1
+  Why it fits: Go, Python, REST APIs, domain: platform
+- **Software Dev Engineer II, Ads AI Core Infra** — Amazon (IN, KA, Bengaluru) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10621188/software-dev-engineer-ii-ads-ai-core-infra
+  Why it fits: Distributed systems, High availability, Generative AI, domain: distributed
+- **Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency** — Amazon (US, CA, Sunnyvale) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10625210/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency
+  Why it fits: C++, Distributed systems, Generative AI, domain: platform
+- **Software Development Engineer, Region Reliability Engineering** — Amazon (US, WA, Bellevue) · score 9/10 · skills 5/14 (36%) · via careers site
+  https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: cloud
+- **Software Engineering SMTS** — Salesforce (Indiana - Indianapolis; Texas - Dallas) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR365279
+  Why it fits: Go, Python, REST APIs, domain: platform
+- **Member of Technical Staff (MTS), Software Engineer: ES & Finance Platform, Data and Innovations** — Salesforce (Indiana - Indianapolis; Colorado - Denver; Georgia - Atlanta; Texas - Dallas) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Software-Engineer--Data---Observability-Platforms---MTS-SMTS_JR360029
+  Why it fits: Go, Python, Distributed systems, domain: platform
+- **Software Development Engineer, Amazon Leo e-commerce** — Amazon (US, WA, Redmond) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce
+  Why it fits: C++, Distributed systems, Generative AI, domain: distributed
+- **Sr. Software Development Engineer, Device Software, Vega OS** — Amazon (US, CA, Irvine) · score 6/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10622558/sr-software-development-engineer-device-software-vega-os
+  Why it fits: C++, Go, REST APIs, domain: security
+
+### Below threshold
+- Software Development Engineer II — Amazon (IN, KA, Bengaluru) · score 9/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii
+- Software Engineer Infrastructure and Distributed Systems — Salesforce (California - San Francisco) · score 8/10 · skills 2/14 (14%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687
+- Software Engineering PMTS — Salesforce (California - San Francisco; Washington - Bellevue) · score 8/10 · skills 2/14 (14%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329
+- Software Development Engineer, Leo Telemetry Platform — Amazon (US, WA, Redmond) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform
+- Software Development Engineer — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10624601/software-development-engineer
+- Software Engineer, DynamoDB Performance — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10625030/software-engineer-dynamodb-performance
+- Software Development Engineer, AWS IAM Distributed Database System — Amazon Web Services (AWS) (Seattle, WA) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4455908877
+- Software Development Engineer — Amazon (IN, TS, Hyderabad) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10624127/software-development-engineer
+- Software Engineer II - AWS Elastic Block Store (EBS) Performance,  AWS Elastic Block Store (EBS) Performance — Amazon (US, WA, Seattle) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624153/software-engineer-ii-aws-elastic-block-store-ebs-performance-aws-elastic-block-store-ebs-performance
+- Software Development Engineer, AWS Context — Amazon (US, WA, Bellevue) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context
+- Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services — Amazon (US, WA, Redmond) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10623792/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services
+- Software Development Engineer, AWS Vulnerability Management (AVM) — Amazon (US, TX, Austin) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10622313/software-development-engineer-aws-vulnerability-management-avm
+- Software Development Engineer II, Identity Security & Abuse Prevention, MAASK — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10622726/software-development-engineer-ii-identity-security-abuse-prevention-maask
+- Data Scientist - MTS — Salesforce (Washington - Bellevue) · score 6/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953
+- Software Development Engineer, Vendor Experience — Amazon (IN, KA, Bengaluru) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience
+- Software Development Engineer, Seller and AM GenAI Tools — Amazon (IN, TS, Hyderabad) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools
+- Software Development Engineer III, Amazon — Amazon (IN, TS, Hyderabad) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10615121/software-development-engineer-iii-amazon
+- Software Dev Engineer II - AMZ27736.1 — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623945/software-dev-engineer-ii-amz27736-1
+- Software Dev Engineer II - AMZ26517.2 — Amazon (US, VA, Herndon) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10622682/software-dev-engineer-ii-amz26517-2
+- Software Dev Engineer II - AMZ10564001 — Amazon (US, NY, New York) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623412/software-dev-engineer-ii-amz10564001
+- Software Dev Engineer II - AMZ27373.2 — Amazon (US, MA, Boston) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621990/software-dev-engineer-ii-amz27373-2
+- Software Dev Engineer II - AMZ26548.3 — Amazon (US, CA, Cupertino) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621988/software-dev-engineer-ii-amz26548-3
+- Software Dev Engineer II - AMZ28197.2 — Amazon (US, CA, East Palo Alto) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621986/software-dev-engineer-ii-amz28197-2
+- Software Dev Engineer II - AMZ27480.2 — Amazon (US, PA, Pittsburgh) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621985/software-dev-engineer-ii-amz27480-2
+- Software Dev Engineer, Developer Experience — Amazon (US, WA, Redmond) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience
+- Sr Software Development Engineer, Amazon Leo, LEO Pop Control Plane — Amazon (US, CA, Sunnyvale) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10623832/sr-software-development-engineer-amazon-leo-leo-pop-control-plane
+- Software Development Engineer II, Devices & Services Energy — Amazon (US, WA, Seattle) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10623430/software-development-engineer-ii-devices-services-energy
+- Software Development Engineer II, WW Sustainability  — Amazon (US, WA, Seattle) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10623398/software-development-engineer-ii-ww-sustainability
+- Software Engineer II, AWS DynamoDB — Amazon Web Services (AWS) (Seattle, WA) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4455777985
+- Software Engineering SMTS - Data (Remote) — Salesforce (California - San Francisco) · score 5/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374
+- Software Development Engineer II, Account Compliance Tech — Amazon (IN, KA, Bengaluru) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623197/software-development-engineer-ii-account-compliance-tech
+- Software Dev Engineer II, 3P Pricing — Amazon (IN, KA, Bengaluru) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621648/software-dev-engineer-ii-3p-pricing
+- Software Development Engineer, Amazon — Amazon (IN, KA, Bengaluru) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon
+- Software Development Engineer, Amazon MSK — Amazon (US, WA, Seattle) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk
+- Software Development Engineer II, AWS Cross Domain Services (CDS) — Amazon (US, WA, Seattle) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623829/software-development-engineer-ii-aws-cross-domain-services-cds
+- Software Dev Engineer III - AMZ10221856 — Amazon (US, NY, New York) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623407/software-dev-engineer-iii-amz10221856
+- Software Dev Engineer III - AMZ26892.2 — Amazon (US, FL, Miami) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621989/software-dev-engineer-iii-amz26892-2
+- Software Dev Engineer III - AMZ10564069 — Amazon (US, MN, Minneapolis) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10622624/software-dev-engineer-iii-amz10564069
+- Software Development Engineer II, AWS Experience Analytics, AWS Experience Analytics — Amazon (US, NY, New York) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10622882/software-development-engineer-ii-aws-experience-analytics-aws-experience-analytics
+- Wireless Embedded Software Developer, RTI, Amazon Leo — Amazon (US, CA, Sunnyvale) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10623854/wireless-embedded-software-developer-rti-amazon-leo
+- Systems Engineer, Marketing Cloud Engagement — Salesforce (California - San Francisco) · score 4/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Systems-Engineer--Marketing-Cloud-Engagement_JR370562-1
+- Software Development Engineer, Device OS — Amazon (IN, KA, Bengaluru) · score 4/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os
+- Software Development Engineer, Fleet Telematics and Traceability — Amazon (US, WA, Bellevue) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability
+- Sr. Software Engineer, Power Systems — Amazon (US, WA, Redmond) · score 4/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624753/sr-software-engineer-power-systems
+- Software Development Engineer, Checkout Applications Team — Amazon (US, WA, Seattle) · score 4/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10622642/software-development-engineer-checkout-applications-team
+- Software Development Engineer, Leo Manufacturing Software Systems — Amazon (US, WA, Bellevue) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems
+- Software Development Engineer II, Prime Benefits — Amazon (IN, KA, Bengaluru) · score 2/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits
+- Software Development Engineer, Brand Measurement — Amazon (US, NY, New York) · score 2/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 11 searches (skipped, retried first next run): ICE (Remote), Nutanix (Remote), SonicWall (India), Adobe (United States), skill search 'software engineer python REST API' (Remote), skill search 'senior software engineer' (India), DDN (Remote), skill search 'senior C++ engineer' (Remote), skill search 'backend engineer golang' (Remote), NVIDIA (United States), NetApp (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 101 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 13 of 93 slots (24 picked this run): Autodesk, Dell, Hitachi Vantara, JPMorgan, Marvell, Tardis Group, skill search · LinkedIn requests: 18 ok, 17 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 1, Salesforce 14, Amazon 49, Datadog 0, Cloudflare 0</sub>
+
+
 ## 2026-12-10 08:47 IST — 6 new matches
 
 ### New matches
