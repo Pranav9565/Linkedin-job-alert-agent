@@ -39,6 +39,15 @@
     "source": "skill search",
     "title": "(Senior)Backend Engineer (Golang)"
   },
+  "4439985917": {
+    "company": "Satispay",
+    "first_seen": "2026-12-10",
+    "key": "satispay|seniorbackendsoftwareengineerconsumergrowth|milan",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Backend Software Engineer - Consumer Growth"
+  },
   "4455777985": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-10",
@@ -114,6 +123,15 @@
     "source": "watched company",
     "title": "Software Development Engineer 2"
   },
+  "4474983492": {
+    "company": "Ciena",
+    "first_seen": "2026-12-10",
+    "key": "ciena|seniorembeddedsoftwareengineerrls|ottawa",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Embedded Software Engineer, RLS"
+  },
   "4477826957": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-10",
@@ -184,6 +202,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Software Developer Engineer"
+  },
+  "4498366174": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-10",
+    "key": "jpmorganchas|softwareengineeriiijavaawskafka|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, AWS, Kafka"
   },
   "4499313947": {
     "company": "Dell Technologies",

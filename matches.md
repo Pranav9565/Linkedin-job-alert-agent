@@ -2,6 +2,27 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-10 16:27 IST — 1 new matches
+
+### New matches
+- **Senior Embedded Software Engineer, RLS** — Ciena (Ottawa, Ontario, Canada) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4474983492 · posted 2 hours ago
+  Why it fits: C++, Linux, REST APIs, Networking, domain: infrastructure
+
+### Below threshold
+- Software Engineer III - Java, AWS, Kafka — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4498366174
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 13 searches (skipped, retried first next run): NVIDIA (United States), Nutanix (Remote), skill search 'hiring C++ engineer' (Remote), FlexTrade (United States), FlexTrade (Remote), DDN (Remote), skill search 'software engineer object storage S3' (Remote), skill search 'software engineer object storage S3' (India), Google (United States), Nutanix (United States), JPMorgan (United States), Adobe (United States), SentinelOne (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 124 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 11 of 93 slots (24 picked this run): Autodesk, Commvault, EPAM Systems, Google, Hitachi Vantara, Microsoft, NetApp, Nutanix, skill search · LinkedIn requests: 14 ok, 15 refused · Watch list: added Ciena (LinkedIn, India + Remote)</sub>
+
+
 ## 2026-12-10 11:20 IST — 13 new matches
 
 ### New matches
