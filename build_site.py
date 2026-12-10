@@ -197,6 +197,9 @@ details[open] summary::before { transform: rotate(90deg); }
 .contacts select { padding: 4px 8px; border-radius: 8px; font-size: 13px; box-shadow: none; }
 .contacts button { border: 0; background: transparent; color: var(--faint); cursor: pointer; font-size: 16px; }
 .tip { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+.tip.plan { margin: 0 0 10px; font-size: 13.5px; color: var(--text); font-weight: 500; }
+.tabs.notekind { margin-bottom: 10px; box-shadow: none; }
+.tabs.notekind .tab { font-size: 13px; padding: 6px 12px; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #111827; color: #fff; padding: 9px 16px;
   border-radius: 999px; font-size: 14px; box-shadow: 0 10px 30px -10px rgba(0,0,0,.5); opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 20; }
 .toast.on { opacity: 1; }
@@ -308,7 +311,7 @@ footer b { color: var(--muted); font-weight: 600; }
   var REF = DATA.referral || {};
   var STATUSES = [["sent", "Request sent"], ["accepted", "Accepted"], ["replied", "Replied"],
                   ["referred", "Referred ✓"], ["no", "No response"]];
-  var openPanels = {}, typedNames = {};
+  var openPanels = {}, typedNames = {}, noteKinds = {};
   function toast(msg) {
     var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("on");
     clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove("on"); }, 1800);
@@ -516,7 +519,8 @@ footer b { color: var(--muted); font-weight: 600; }
     var p = el("div", "refpanel");
 
     // 1) find people
-    var s1 = el("div", "step"); s1.appendChild(el("h4", null, "1 · Find 5–7 people at " + j.company));
+    var s1 = el("div", "step"); s1.appendChild(el("h4", null, "1 · Find people at " + j.company));
+    if (REF.plan) s1.appendChild(el("div", "tip plan", REF.plan));
     var ppl = el("div", "people");
     (REF.people_searches || []).forEach(function (ps) {
       var a = el("a"); a.href = peopleUrl(j, ps.keywords); a.target = "_blank"; a.rel = "noopener noreferrer";
@@ -525,11 +529,20 @@ footer b { color: var(--muted); font-weight: 600; }
       ppl.appendChild(a);
     });
     s1.appendChild(ppl);
-    s1.appendChild(el("div", "tip", "Opens LinkedIn's People search for this company. Pick senior engineers or managers, ideally in the same area as the role."));
+    s1.appendChild(el("div", "tip", "Each opens LinkedIn's People search for this company in a new tab."));
     p.appendChild(s1);
 
     // 2) note
     var s2 = el("div", "step"); s2.appendChild(el("h4", null, "2 · Connection note"));
+    var kind = noteKinds[j.id] || "referral";
+    var kinds = el("div", "tabs notekind");
+    [["referral", "Referral note (engineers)"], ["recruiter", "Recruiter note"]].forEach(function (k) {
+      var b = el("button", "tab", k[1]); b.type = "button"; b.setAttribute("aria-selected", String(kind === k[0]));
+      b.onclick = function () { noteKinds[j.id] = k[0]; render(); };
+      kinds.appendChild(b);
+    });
+    if (REF.recruiter_note) s2.appendChild(kinds);
+    var tpl = kind === "recruiter" && REF.recruiter_note ? REF.recruiter_note : REF.note;
     var row = el("div", "row");
     var nameIn = el("input"); nameIn.type = "text"; nameIn.placeholder = "Their first name"; nameIn.setAttribute("aria-label", "Their first name");
     var copyNote = el("button", "btn primary"); copyNote.type = "button"; copyNote.appendChild(el("span", null, "Copy note"));
@@ -540,7 +553,7 @@ footer b { color: var(--muted); font-weight: 600; }
     var ta = el("textarea"); ta.setAttribute("aria-label", "Connection note");
     s2.appendChild(ta);
     function refresh() {
-      ta.value = fill(REF.note, j, nameIn.value.trim());
+      ta.value = fill(tpl, j, nameIn.value.trim());
       var n = ta.value.length; chars.textContent = n + " / 300";
       chars.className = "chars" + (n > 300 ? " over" : "");
     }

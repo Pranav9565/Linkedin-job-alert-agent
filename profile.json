@@ -106,8 +106,11 @@
     "people_searches": [
       {"label": "NIT Warangal alumni", "keywords": "NIT Warangal", "hint": "Best reply rate: start here"},
       {"label": "Senior engineers in {city}", "keywords": "Senior Software Engineer {city}", "hint": "Senior / Staff / Principal engineers"},
-      {"label": "Engineering managers", "keywords": "Engineering Manager", "hint": "Managers can refer and often own the role"}
+      {"label": "Engineering managers", "keywords": "Engineering Manager", "hint": "Managers can refer and often own the role"},
+      {"label": "Recruiters & hiring managers", "keywords": "Technical Recruiter OR Talent Acquisition OR Hiring Manager", "hint": "Use the recruiter note", "note": "recruiter"}
     ],
+    "plan": "Aim for 10 people: NIT Warangal alumni (up to 7), then senior engineers to make 7, plus 3 recruiters / hiring managers.",
+    "recruiter_note": "Hi {name}, I'm an NIT Warangal CSE grad with 6 yrs in C++, Go & distributed systems. I'm interested in the {role} role at {company} (job {job_id}) and would love to be considered. Happy to share my resume. Thanks!",
     "note": "Hi {name}, I'm an NIT Warangal CSE grad with 6 yrs in C++, Go & distributed systems. I saw the {role} role at {company} (job {job_id}) and would be grateful for a referral. Happy to share my resume. Thanks!",
     "followup": "Thanks for connecting, {name}! I'm interested in the {role} role at {company}: {url} . I have 6 years in C++, Go and distributed systems (NIT Warangal CSE). Would you be open to referring me? I can share my resume right away. Thank you!",
     "follow_up_after_days": 5
