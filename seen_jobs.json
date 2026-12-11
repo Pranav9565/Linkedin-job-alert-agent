@@ -189,6 +189,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer (Python/Node.JS , AWS)"
   },
+  "4492923348": {
+    "company": "ICEYE",
+    "first_seen": "2026-12-12",
+    "key": "iceye|seniorsoftwareengineer|espoo",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer"
+  },
   "4496994614": {
     "company": "Eames Consulting",
     "dropped": "asks for 10+ years",
@@ -704,6 +713,24 @@
     "source": "careers site",
     "title": "Software Dev Engineer II - AMZ10418069"
   },
+  "amzn-10624515": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeramazontimepayinnovation|in",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Time & Pay Innovation"
+  },
+  "amzn-10624553": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevengineeriiamz273701|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ27370.1"
+  },
   "amzn-10624601": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -748,6 +775,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Dev Engineer, Developer Experience"
+  },
+  "amzn-10624937": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevengineeriiiamz10618419apigatewayworkflowsteam|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer III - AMZ10618419, API Gateway Workflows Team"
   },
   "amzn-10625030": {
     "company": "Amazon",
@@ -829,6 +865,114 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software"
+  },
+  "amzn-10626376": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|seniorsoftwareengineerelasticcontainerservice|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Elastic Container Service"
+  },
+  "amzn-10626380": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineerawsquick|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Quick"
+  },
+  "amzn-10626419": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineercorerelations|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, CoRe Relations"
+  },
+  "amzn-10626449": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineerawssimplestorageservices3|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Simple Storage Service, S3 "
+  },
+  "amzn-10626522": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineermeasurementadtechanddatasciencemads|us",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)"
+  },
+  "amzn-10626644": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineerintestiiamazonprimecoreservices|in",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer in Test II, Amazon Prime Core Services"
+  },
+  "amzn-10626645": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeriieuintechpgx|in",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, EU INTech PGX"
+  },
+  "amzn-10626978": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|seniorsoftwaredevelopmentengineeralexashopping|in",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Alexa Shopping "
+  },
+  "amzn-10627014": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeriiamazonflexlastmileutx|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX"
+  },
+  "amzn-10627138": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeriielasticblockstoreebselasticblockstoreprovisioning|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Elastic Block Store (EBS), Elastic Block Store, Provisioning"
+  },
+  "amzn-10627195": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|sdeconstellationoperationsamazonleo|us",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "SDE, Constellation Operations, Amazon Leo"
+  },
+  "amzn-10627232": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeriirecipientexperience|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Recipient Experience"
   },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",

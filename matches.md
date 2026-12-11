@@ -2,6 +2,41 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-12 02:12 IST — 1 new matches
+
+### New matches
+- **Software Development Engineer, AWS Quick** — Amazon (US, WA, Seattle) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick
+  Why it fits: C++, Distributed systems, Generative AI, domain: distributed
+
+### Below threshold
+- Senior Software Engineer — ICEYE (Espoo, Uusimaa, Finland) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4492923348
+- Software Development Engineer in Test II, Amazon Prime Core Services — Amazon (IN, KA, Bengaluru) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services
+- Software Development Engineer II, Elastic Block Store (EBS), Elastic Block Store, Provisioning — Amazon (US, WA, Seattle) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10627138/software-development-engineer-ii-elastic-block-store-ebs-elastic-block-store-provisioning
+- Software Development Engineer II, Recipient Experience — Amazon (US, WA, Bellevue) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10627232/software-development-engineer-ii-recipient-experience
+- Software Development Engineer, CoRe Relations — Amazon (US, AZ, Tempe) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626419/software-development-engineer-core-relations
+- Software Development Engineer, AWS Simple Storage Service, S3  — Amazon (US, WA, Seattle) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626449/software-development-engineer-aws-simple-storage-service-s3
+- Software Dev Engineer II - AMZ27370.1 — Amazon (US, CO, Denver) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624553/software-dev-engineer-ii-amz27370-1
+- Software Development Engineer II, Amazon Flex, Last Mile - UTX — Amazon (US, TX, Austin) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10627014/software-development-engineer-ii-amazon-flex-last-mile-utx
+- Software Dev Engineer III - AMZ10618419, API Gateway Workflows Team — Amazon (US, WA, Seattle) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624937/software-dev-engineer-iii-amz10618419-api-gateway-workflows-team
+- Software Development Engineer II, EU INTech PGX — Amazon (IN, KA, Bengaluru) · score 4/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
+- Senior Software Development Engineer, Alexa Shopping  — Amazon (IN, KA, Bengaluru) · score 4/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10626978/senior-software-development-engineer-alexa-shopping
+- Software Development Engineer, Amazon Time & Pay Innovation — Amazon (IN, TS, Hyderabad) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation
+- Senior Software Engineer, Elastic Container Service — Amazon (US, WA, Seattle) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10626376/senior-software-engineer-elastic-container-service
+- Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) — Amazon (US, TX, Austin) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10626522/software-development-engineer-measurement-ad-tech-and-data-science-mads
+- SDE, Constellation Operations, Amazon Leo — Amazon (US, WA, Redmond) · score 2/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 13 searches (skipped, retried first next run): skill search 'software engineer storage backup disaster recovery' (Remote), skill search 'C++ developer' (India), EPAM Systems (India), ICE (India), Maersk (Remote), Autodesk (India), SonicWall (Remote), skill search 'backend engineer golang' (Remote), Nutanix (United States), Nutanix (India), Google (United States), Microsoft (Remote), Ciena (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 223 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 12 of 97 slots (25 picked this run): Adobe, Cisco, Dell, EPAM Systems, FlexTrade, JPMorgan, Nutanix, SentinelOne, SonicWall, skill search · LinkedIn requests: 13 ok, 15 refused · Careers sites read (jobs in look-back): Amazon 61, Datadog 0, Cloudflare 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-11 20:27 IST — 1 new matches
 
 ### New matches
