@@ -3725,60 +3725,6 @@
     "title": "GO Software Engineer (m/f/d)",
     "url": "https://www.linkedin.com/jobs/view/4500293547"
   },
-  "4500299715": {
-    "company": "Microsoft",
-    "criteria": {
-      "Employment type": "Full-time",
-      "Industries": "Software Development",
-      "Seniority level": "Not Applicable"
-    },
-    "domain": "cloud",
-    "excerpt": "Overview\nAre you ready to solve some of the most challenging and impactful problems in cloud computing? Microsoft Specialized Clouds brings Azure to the world's most security-sensitive and highly regulated customers, including government and national security missions, in cloud environments that run in full isolation from the internet. In these airgapped clouds, traditional approaches don't work, and every system we build must meet rigorous security, compliance, and assurance requirements.\nAs a Software Engineer II, you will design, build, and operate the services, platforms, and automation that make Azure work in these environments. Depending on your team, you may help customers understand and control their cloud spend through Azure Cost Management; keep core services such as Azure Automation, Update Manager, Backup, Site Recovery, and Migrate resilient; run the bare-metal…",
-    "found_at": "2026-12-09T23:46:35.728661+05:30",
-    "id": "4500299715",
-    "location": "Reston, VA",
-    "posted": "2026-12-09",
-    "region": "Remote",
-    "score": 9,
-    "skill_ratio": 0.29,
-    "skills": [
-      "C++",
-      "Python",
-      "Linux",
-      "Distributed systems"
-    ],
-    "source": "watched company",
-    "status": "match",
-    "title": "Software Engineer II - CTJ - Poly",
-    "url": "https://www.linkedin.com/jobs/view/4500299715"
-  },
-  "4500402667": {
-    "company": "Microsoft",
-    "criteria": {
-      "Employment type": "Full-time",
-      "Industries": "Software Development",
-      "Seniority level": "Not Applicable"
-    },
-    "domain": "cloud",
-    "excerpt": "Overview\nMicrosoft's Cloud + AI organization builds, deploys and operates secure, hyperscale cloud infrastructure. It supports both the public Azure cloud and some of the world's most highly regulated and mission-critical environments, including US government clouds. We are looking for Software Engineers II to join one of several teams in this space, including the Cloud + AI Silver Team and Microsoft Specialized Clouds.\nIn this role, you will build hyperscale solutions that add and manage capacity in a fully automated way across multiple clouds. These solutions support new types of capacity, from AI to supercomputing. You will do full-stack engineering with an emphasis on backend development, building software that can run on millions of machines and provide the heartbeat of the cloud. You will also work with engineers across Azure to build, operate and improve critical cloud services,…",
-    "found_at": "2026-12-09T23:46:35.728661+05:30",
-    "id": "4500402667",
-    "location": "Reston, VA",
-    "posted": "2026-12-09",
-    "region": "Remote",
-    "score": 9,
-    "skill_ratio": 0.29,
-    "skills": [
-      "C++",
-      "Python",
-      "Disaster recovery",
-      "Generative AI"
-    ],
-    "source": "watched company",
-    "status": "match",
-    "title": "Software Engineer II - CTJ- POLY",
-    "url": "https://www.linkedin.com/jobs/view/4500402667"
-  },
   "4500403581": {
     "company": "Microsoft",
     "company_slug": "",
@@ -3798,32 +3744,6 @@
     "status": "pending",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4500403581"
-  },
-  "4500405579": {
-    "company": "Microsoft",
-    "criteria": {
-      "Employment type": "Full-time",
-      "Industries": "Software Development",
-      "Seniority level": "Not Applicable"
-    },
-    "domain": "cloud",
-    "excerpt": "Overview\nThe Cloud & AI organization accelerates Microsoft’s mission and bold ambitions to ensure that our company and industry is securing digital technology platforms, devices, and clouds in our customers’ heterogeneous environments, as well as ensuring the security of our own internal estate. Our culture is centered on embracing a growth mindset, a theme of inspiring excellence, and encouraging teams and leaders to bring their best each day. In doing so, we create life-changing innovations that impact billions of lives around the world. Microsoft is one of the largest enterprise service companies in the world.\nThe SCS Security Health team is looking for a Software Engineer II to help secure Microsoft’s clouds through innovative, cloud-native security solutions. We operate internal security services that power scanning, monitoring, alerting, and detection at scale, with a focus on…",
-    "found_at": "2026-12-09T23:46:35.728661+05:30",
-    "id": "4500405579",
-    "location": "Reston, VA",
-    "posted": "2026-12-09",
-    "region": "Remote",
-    "score": 8,
-    "skill_ratio": 0.21,
-    "skills": [
-      "C++",
-      "Python",
-      "Networking"
-    ],
-    "source": "watched company",
-    "status": "match",
-    "title": "Software Engineer II - CTJ - Poly",
-    "url": "https://www.linkedin.com/jobs/view/4500405579"
   },
   "4500406538": {
     "company": "Microsoft",
@@ -3871,32 +3791,6 @@
     "status": "match",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4500415273"
-  },
-  "4500416191": {
-    "company": "Microsoft",
-    "criteria": {
-      "Employment type": "Full-time",
-      "Industries": "Software Development",
-      "Seniority level": "Not Applicable"
-    },
-    "domain": "cloud",
-    "excerpt": "Overview\nAre you interested in building and securing cloud‑scale software that protects some of the world's most sensitive and mission‑critical environments? As a Software Engineer in Microsoft's Specialized Cloud Security team, you'll help design, deliver, and secure highly reliable services that underpin both internal security platforms and customer‑facing cloud offerings. Your work will directly contribute to protecting mission‑critical environments that demand the highest levels of trust, compliance, and operational excellence.\nIn this role, you'll solve complex systems and security challenges in a fast-paced, agile Cloud Environment. You'll collaborate with experienced engineers to solve complex problems in software engineering, distributed systems, security engineering, and reliability, leveraging modern tools (including AI-assisted development) and engineering practices. This is…",
-    "found_at": "2026-12-09T23:46:35.728661+05:30",
-    "id": "4500416191",
-    "location": "Redmond, WA",
-    "posted": "2026-12-09",
-    "region": "Remote",
-    "score": 8,
-    "skill_ratio": 0.21,
-    "skills": [
-      "C++",
-      "Python",
-      "Distributed systems"
-    ],
-    "source": "watched company",
-    "status": "match",
-    "title": "Software Engineer- CTJ - POLY",
-    "url": "https://www.linkedin.com/jobs/view/4500416191"
   },
   "4500419870": {
     "company": "Nasuni",
