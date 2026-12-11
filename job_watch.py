@@ -239,7 +239,7 @@ def posted_age_days(job, today):
         return 0
 
 
-def update_jobs_db(path, new, low, unscored, dropped, now, keep_days, max_posted_age_days=15):
+def update_jobs_db(path, new, low, unscored, dropped, now, keep_days, max_posted_age_days=15, title_ok=None):
     """jobs.json feeds the website, kept for `keep_days`.
 
     status: "match" / "below" (description read and scored), or "pending" (title fits but the
@@ -279,7 +279,8 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days, max_posted
     cutoff = now - timedelta(days=keep_days)
     db = {k: v for k, v in db.items()
           if datetime.fromisoformat(v["found_at"]) >= cutoff
-          and posted_age_days(v, now.date()) <= max_posted_age_days}
+          and posted_age_days(v, now.date()) <= max_posted_age_days
+          and (title_ok is None or title_ok(v.get("title", "")))}  # drop jobs today's title rules reject
     save_json(path, db)
 
 
@@ -781,7 +782,8 @@ def main():
         write_auto_companies(auto_path, auto_rows)  # always written, so the workflow's git add finds it
         prepend_report(os.path.join(d, "matches.md"), report)
         update_jobs_db(os.path.join(d, "jobs.json"), new, low, unscored, dropped, now,
-                       profile.get("site_keep_days", 30), profile.get("max_posted_age_days", 15))
+                       profile.get("site_keep_days", 30), profile.get("max_posted_age_days", 15),
+                       lambda t: matcher.title_ok(t)[0])
         print(report)
 
     if out:

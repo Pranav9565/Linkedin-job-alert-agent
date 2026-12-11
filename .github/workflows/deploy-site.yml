@@ -4,6 +4,10 @@ name: Deploy website only
 # LinkedIn. Use it after changing the page design (build_site.py) or when a deploy failed.
 on:
   workflow_dispatch: {}
+  # Also redeploy automatically when the site's code or settings change.
+  push:
+    branches: [main]
+    paths: ["build_site.py", "worker.js", "wrangler.jsonc", "profile.json"]
 
 permissions:
   contents: read
