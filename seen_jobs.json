@@ -848,6 +848,13 @@
     "source": "careers site",
     "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)"
   },
+  "wd-salesforce-JR338174": {
+    "company": "Salesforce",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|softwareengineeringlmtsbackenddistributedsystems|indiabangalore",
+    "title": "Software Engineering LMTS - Backend Distributed Systems"
+  },
   "wd-salesforce-JR359080": {
     "company": "Salesforce",
     "first_seen": "2026-12-10",
@@ -952,6 +959,22 @@
     "source": "careers site",
     "title": "Systems Engineer, Marketing Cloud Engagement"
   },
+  "wd-salesforce-JR370680": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|seniorsoftwareengineeringsiemplatform|californiasanfrancisco",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineering - SIEM Platform"
+  },
+  "wd-salesforce-JR371290": {
+    "company": "Salesforce",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|seniorsoftwareengineermanagedreleasesteam|californiasanfrancisco",
+    "title": "Senior Software Engineer ( Managed Releases Team)"
+  },
   "wd-salesforce-JR371298": {
     "company": "Salesforce",
     "first_seen": "2026-12-10",
@@ -969,5 +992,14 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Senior Member of Technical Staff - AI Research (SMTS)"
+  },
+  "wd-salesforce-JR371711": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-11",
+    "key": "salesforce|seniorsoftwareengineerendpointsecurity|newyorknewyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Endpoint Security"
   }
 }

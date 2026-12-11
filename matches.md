@@ -2,6 +2,30 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-11 20:27 IST — 1 new matches
+
+### New matches
+- **Senior Software Engineer, Endpoint Security** — Salesforce (New York - New York) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Software-Engineer--Endpoint-Security_JR371711
+  Why it fits: Go, Python, Distributed systems, Network security, domain: security
+
+### Below threshold
+- Senior Software Engineering - SIEM Platform — Salesforce (California - San Francisco) · score 6/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineering---SIEM-Platform_JR370680
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- LinkedIn refused 8 searches (skipped, retried first next run): Cisco (Remote), EPAM Systems (India), Cloudflare (India), skill search 'backend engineer golang' (Remote), Ciena (India), Maersk (Remote), Google (United States), skill search 'senior software engineer' (India).
+- Stopped searching: used this run's 7-minute search time.
+- 195 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 8 of 104 slots (26 picked this run): Amazon, Cisco, DDN, Dell, ICE, NetApp, Nutanix · LinkedIn requests: 8 ok, 8 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 14 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-11 02:18 IST — 4 new matches
 
 ### New matches

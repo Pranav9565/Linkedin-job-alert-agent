@@ -3,9 +3,9 @@
     "Amazon": "2026-12-11T02:18:56.036895+05:30",
     "Cloudflare": "2026-12-11T02:18:56.036895+05:30",
     "Datadog": "2026-12-11T02:18:56.036895+05:30",
-    "Pure Storage": "2026-12-11T02:18:56.036895+05:30",
-    "Rubrik": "2026-12-11T02:18:56.036895+05:30",
-    "Salesforce": "2026-12-11T02:18:56.036895+05:30"
+    "Pure Storage": "2026-12-11T20:27:00.258242+05:30",
+    "Rubrik": "2026-12-11T20:27:00.258242+05:30",
+    "Salesforce": "2026-12-11T20:27:00.258242+05:30"
   },
   "company_last_match": {
     "amazon": "2026-12-11",
@@ -22,7 +22,7 @@
     "ICE": "2026-12-10",
     "Tardis Group": "2026-12-10"
   },
-  "last_run_at": "2026-12-11T02:18:56.036895+05:30",
+  "last_run_at": "2026-12-11T20:27:00.258242+05:30",
   "last_searched": {
     "*skills*|C++ developer|India": "2026-12-09T23:46:35.728661+05:30",
     "*skills*|C++ developer|Remote": "2026-12-10T11:20:04.145725+05:30",
@@ -53,15 +53,20 @@
     "*skills*|systems engineer network security|Remote": "2026-12-10T07:56:34.841940+05:30",
     "Adobe|software engineer|India": "2026-12-10T08:47:11.664339+05:30",
     "Adobe|software engineer|Remote": "2026-12-11T02:18:56.036895+05:30",
+    "Amazon|software engineer|India": "2026-12-11T20:27:00.258242+05:30",
+    "Amazon|software engineer|Remote": "2026-12-11T20:27:00.258242+05:30",
     "Autodesk|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
     "Autodesk|software engineer|Remote": "2026-12-10T11:20:04.145725+05:30",
     "Autodesk|software engineer|United States": "2026-12-10T16:27:14.909009+05:30",
     "Ciena|software engineer|Remote": "2026-12-11T02:18:56.036895+05:30",
+    "Cisco|software engineer|India": "2026-12-11T20:27:00.258242+05:30",
     "Commvault|software engineer|India": "2026-12-10T07:56:34.841940+05:30",
     "Commvault|software engineer|Remote": "2026-12-10T16:27:14.909009+05:30",
     "Commvault|software engineer|United States": "2026-12-09T23:46:35.728661+05:30",
     "DDN|software engineer|India": "2026-12-11T02:18:56.036895+05:30",
+    "DDN|software engineer|Remote": "2026-12-11T20:27:00.258242+05:30",
     "DDN|software engineer|United States": "2026-12-10T08:47:11.664339+05:30",
+    "Dell|software engineer|India": "2026-12-11T20:27:00.258242+05:30",
     "Dell|software engineer|Remote": "2026-12-09T23:46:35.728661+05:30",
     "Dell|software engineer|United States": "2026-12-10T11:20:04.145725+05:30",
     "EPAM Systems|software engineer|Remote": "2026-12-10T16:27:14.909009+05:30",
@@ -76,6 +81,7 @@
     "Google|software engineer|Remote": "2026-12-10T08:47:11.664339+05:30",
     "Hitachi Vantara|software engineer|India": "2026-12-10T16:27:14.909009+05:30",
     "Hitachi Vantara|software engineer|Remote": "2026-12-10T11:20:04.145725+05:30",
+    "ICE|software engineer|Remote": "2026-12-11T20:27:00.258242+05:30",
     "JPMorgan|software engineer|India": "2026-12-10T11:20:04.145725+05:30",
     "JPMorgan|software engineer|Remote": "2026-12-10T07:56:34.841940+05:30",
     "Maersk|software engineer|India": "2026-12-10T08:47:11.664339+05:30",
@@ -91,7 +97,9 @@
     "NVIDIA|software engineer|United States": "2026-12-11T02:18:56.036895+05:30",
     "NetApp|software engineer|India": "2026-12-10T16:27:14.909009+05:30",
     "NetApp|software engineer|Remote": "2026-12-11T02:18:56.036895+05:30",
+    "NetApp|software engineer|United States": "2026-12-11T20:27:00.258242+05:30",
     "Nutanix|member of technical staff|India": "2026-12-09T23:46:35.728661+05:30",
+    "Nutanix|member of technical staff|Remote": "2026-12-11T20:27:00.258242+05:30",
     "Nutanix|member of technical staff|United States": "2026-12-10T16:27:14.909009+05:30",
     "Nutanix|software engineer|India": "2026-12-09T23:46:35.728661+05:30",
     "Nutanix|software engineer|Remote": "2026-12-10T08:47:11.664339+05:30",
@@ -156,6 +164,23 @@
       "source": "skill search",
       "title": "Software Engineer (C++ & Geometry)"
     },
+    "4447782043": {
+      "company": "ICE",
+      "company_slug": "icemarkets",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4447782043",
+      "location": "New York, NY",
+      "posted": "2026-12-10",
+      "posted_text": "20 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Full Stack Software Engineer"
+    },
     "4455931376": {
       "company": "Amazon Web Services (AWS)",
       "extras": [
@@ -176,6 +201,25 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "SDE II, Identity-IAM, AWS IAM Distributed Database System"
+    },
+    "4458781599": {
+      "company": "Cisco",
+      "company_slug": "cisco",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4458781599",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-10",
+      "posted_text": "20 hours ago",
+      "reasons": [
+        "C++"
+      ],
+      "region": "India",
+      "score": 4,
+      "skill_ratio": 0.07142857142857142,
+      "skills_label": "skills 1/14 (7%)",
+      "source": "watched company",
+      "title": "Software Engineer- Embedded Developer- C/C++"
     },
     "4461124908": {
       "company": "NetApp",
@@ -306,6 +350,25 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "Senior Software Engineer, Identity & Access Management (FedRamp)"
+    },
+    "4467970882": {
+      "company": "Cisco",
+      "company_slug": "cisco",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4467970882",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-10",
+      "posted_text": "20 hours ago",
+      "reasons": [
+        "C++"
+      ],
+      "region": "India",
+      "score": 4,
+      "skill_ratio": 0.07142857142857142,
+      "skills_label": "skills 1/14 (7%)",
+      "source": "watched company",
+      "title": "Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 5 to 7 years"
     },
     "4468273121": {
       "company": "Amazon",
@@ -1357,6 +1420,23 @@
       "source": "skill search",
       "title": "Senior Backend Engineer (Python), Brazil"
     },
+    "4492923348": {
+      "company": "ICEYE",
+      "company_slug": "iceye",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4492923348",
+      "location": "Espoo, Uusimaa, Finland",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Software Engineer"
+    },
     "4493228638": {
       "company": "Amazon",
       "extras": [],
@@ -1975,6 +2055,23 @@
       "source": "skill search",
       "title": "Senior Software Engineer - Confluent, Product Security Access Management"
     },
+    "4498785638": {
+      "company": "NetApp",
+      "company_slug": "netapp",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4498785638",
+      "location": "San Jose, CA",
+      "posted": "2026-12-10",
+      "posted_text": "16 hours ago",
+      "reasons": [],
+      "region": "United States",
+      "score": 2,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Engineer"
+    },
     "4498842501": {
       "company": "Amazon",
       "extras": [],
@@ -2530,6 +2627,28 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Software Engineer 4 - Database Management Services"
+    },
+    "4500135828": {
+      "company": "Nutanix",
+      "company_slug": "nutanix",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4500135828",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [
+        "Go",
+        "Linux",
+        "Distributed systems",
+        "domain: distributed"
+      ],
+      "region": "Remote",
+      "score": 8,
+      "skill_ratio": 0.21428571428571427,
+      "skills_label": "skills 3/14 (21%)",
+      "source": "watched company",
+      "title": "MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)"
     },
     "4500205721": {
       "company": "Zachary Piper Solutions",
@@ -3239,6 +3358,279 @@
       "skills_label": "skills 1/14 (7%)",
       "source": "watched company",
       "title": "Senior Software Engineer (C/C++, File System)"
+    },
+    "4500876838": {
+      "company": "Prime Video & Amazon MGM Studios",
+      "company_slug": "primevideoamazonstudios",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4500876838",
+      "location": "Arlington, VA",
+      "posted": "2026-12-10",
+      "posted_text": "19 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Dev Engineer - II Prime Video, Prime Video Ads"
+    },
+    "4500886637": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4500886637",
+      "location": "Santa Clara, CA",
+      "posted": "2026-12-10",
+      "posted_text": "19 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, Amazon Search"
+    },
+    "4500890140": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4500890140",
+      "location": "Hyderabad, Telangana, India",
+      "posted": "2026-12-10",
+      "posted_text": "19 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Dev Engineer II, Amazon Freight"
+    },
+    "4501079424": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501079424",
+      "location": "Herndon, VA",
+      "posted": "2026-12-11",
+      "posted_text": "13 hours ago",
+      "reasons": [
+        "domain: security"
+      ],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, US ADC Security"
+    },
+    "4501082501": {
+      "company": "Amazon Web Services (AWS)",
+      "company_slug": "amazon-web-services",
+      "extras": [
+        "Identity & access (RBAC/IAM/SSO)",
+        "Object storage / S3"
+      ],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501082501",
+      "location": "Toronto, Ontario, Canada",
+      "posted": "2026-12-11",
+      "posted_text": "13 hours ago",
+      "reasons": [
+        "domain: identity"
+      ],
+      "region": "Remote",
+      "score": 7,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer II, AWS Identity - IAM Identity Center"
+    },
+    "4501083432": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501083432",
+      "location": "Austin, TX",
+      "posted": "2026-12-11",
+      "posted_text": "13 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, Audio Advertising"
+    },
+    "4501338956": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501338956",
+      "location": "Tempe, AZ",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, CoRe Relations"
+    },
+    "4501340614": {
+      "company": "Cisco",
+      "company_slug": "cisco",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501340614",
+      "location": "Ahmedabad, Gujarat, India",
+      "posted": "2026-12-11",
+      "posted_text": "1 hour ago",
+      "reasons": [
+        "C++"
+      ],
+      "region": "India",
+      "score": 2,
+      "skill_ratio": 0.07142857142857142,
+      "skills_label": "skills 1/14 (7%)",
+      "source": "watched company",
+      "title": "Software Engineer - C/C++"
+    },
+    "4501344814": {
+      "company": "Amazon Web Services (AWS)",
+      "company_slug": "amazon-web-services",
+      "extras": [
+        "Object storage / S3"
+      ],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501344814",
+      "location": "Seattle, WA",
+      "posted": "2026-12-11",
+      "posted_text": "1 hour ago",
+      "reasons": [
+        "domain: storage"
+      ],
+      "region": "Remote",
+      "score": 6,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, AWS Simple Storage Service, S3"
+    },
+    "4501348699": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501348699",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "India",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer II, EU INTech PGX"
+    },
+    "4501349272": {
+      "company": "Cisco",
+      "company_slug": "cisco",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501349272",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11",
+      "posted_text": "1 hour ago",
+      "reasons": [
+        "C++"
+      ],
+      "region": "India",
+      "score": 4,
+      "skill_ratio": 0.07142857142857142,
+      "skills_label": "skills 1/14 (7%)",
+      "source": "watched company",
+      "title": "Software Engineer - C/C++"
+    },
+    "4501350591": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501350591",
+      "location": "Austin, TX",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)"
+    },
+    "4501351599": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501351599",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "India",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer II, EU INTech PGX"
+    },
+    "4501352563": {
+      "company": "Amazon",
+      "company_slug": "amazon",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501352563",
+      "location": "New York, NY",
+      "posted": "2026-12-11",
+      "posted_text": "2 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Development Engineer"
+    },
+    "4501355156": {
+      "company": "Cisco",
+      "company_slug": "cisco",
+      "extras": [],
+      "found_at": "2026-12-11T20:27:00.258242+05:30",
+      "id": "4501355156",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-11",
+      "posted_text": "1 hour ago",
+      "reasons": [
+        "Linux",
+        "Networking"
+      ],
+      "region": "India",
+      "score": 5,
+      "skill_ratio": 0.14285714285714285,
+      "skills_label": "skills 2/14 (14%)",
+      "source": "watched company",
+      "title": "Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging | 4-9 years | Bangalore)"
     }
   }
 }
