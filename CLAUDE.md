@@ -30,7 +30,7 @@ This repo checks LinkedIn every 5 hours for jobs **posted in the last 24 hours**
 
 ### Must pass (otherwise the job is ignored)
 1. **Title** matches the target family (`title_include`) and none of `title_exclude`: no intern/junior/associate/SDE I, no level 5+ (MTS 5, Engineer 5/V), no principal/staff/architect/lead/manager/director, no QA/SDET, front-end/mobile, sales/solutions/support, hardware/verification.
-2. **Not too senior:** if the description asks for more than `max_min_years` (8) years of experience, drop it.
+2. **Experience fits my ~6 years** (`experience_years`, `exp_over_ok` 1, `exp_under_ok` 1): read from the title first (recruiter titles like "| 8-12 years"), else from description mentions next to "experience" ("5-8 years", "7+ yrs", "minimum 5 years"). Keep if the minimum asked is ≤ 7 and the upper bound (if any) is ≥ 5 — so 2–5, 3–7, 5–8, 5+, 7+ fit; 8–12, 10+, 0–2, 3–4 don't. Not stated → kept. The range shows on cards and in the details panel.
 
 ### Score (0–10)
 - +1 per core skill found in the title/description (cap +5).
@@ -59,6 +59,10 @@ Descriptions are read in priority order: pending → watched companies → prefe
 - With no LinkedIn ID, it searches `<keyword> <company name>` and keeps only cards whose company name matches.
 - Pacing: 4–7 s random delay between LinkedIn requests; 7 min LinkedIn time + up to 4 min careers feeds per run. GitHub minutes budget (private repo, 2,000 free/month): ~5 real runs/day × ~10 min avg (feeds only run on ~half the runs) ≈ 1,500 + ~5 backup checks/day × 1 min ≈ 150. Don't add more schedule slots or raise the time budget without redoing this sum.
 - **Not implemented yet:** fallback to company careers pages. Each careers site is different; if a company is often blocked or missing, we add a per-company scraper.
+
+## Phone alerts (ntfy)
+
+After each real run, if there are **new strong matches posted in the last day**, one push notification goes to the ntfy app: title "N new strong job matches", the top 6 as "Title — Company (City) · score", tap opens the site; priority high if any scores ≥ 9. Needs the GitHub secret `NTFY_TOPIC` (my private channel name; only someone who knows it can read the alerts). Not set → no alert (the report footer says so). The alert text goes through ntfy.sh's free public server.
 
 ## Growing the watch list (automatic)
 
@@ -116,3 +120,4 @@ Newer entries override older rules above when they conflict.
 - 2026-12-10: Confirmed GitHub never ran a scheduled run for this repo (all results came from manual runs). Added a Cloudflare Worker cron (`worker.js`) that starts the workflow via the GitHub API every 5 hours with gate=true; needs the `GITHUB_TOKEN` Worker secret.
 - 2026-12-11: Site redesigned for space: full-width responsive grid of compact cards (title, company · city, posted date, score, top 3 skills), details in a slide-in panel on click. On phones the tabs scroll sideways and filters are two per row so jobs show on the first screen. Jobs whose titles fail today's rules are now also removed from jobs.json each run (cleared 4 old Microsoft CTJ/Poly jobs). 'Deploy website only' now also runs on pushes that change build_site.py / worker.js / wrangler.jsonc / profile.json.
 - 2026-12-11: Decided to leave failing Workday feeds (NVIDIA, Adobe, Marvell — HTTP 429 from GitHub) as they are: keep trying each time they are due, fall back to LinkedIn. No automatic pause.
+- 2026-12-11: Experience-range matching replaces the old "> 8 years" check; my rule is 3–7 yrs fine and 2–5 fine (I have 5+), 8+ minimum or ranges ending below 5 don't fit. Removed the Cisco "8-12 years" job. Added ntfy phone alerts for new strong matches posted in the last day. Fixed city names for "IN, KA, Bengaluru" (Amazon/NVIDIA) and "India - Hyderabad" (Salesforce) style locations.

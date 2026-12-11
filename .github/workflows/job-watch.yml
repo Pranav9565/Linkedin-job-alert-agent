@@ -44,6 +44,7 @@ jobs:
         id: run
         env:
           PYTHONUNBUFFERED: "1"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # phone alerts via the ntfy app; skipped if not set
         # Timed runs (GitHub schedule or the Cloudflare timer) skip if a run happened < 3 h ago;
         # a manual "Run workflow" click always searches.
         run: python3 job_watch.py ${{ (github.event_name == 'schedule' || inputs.gate == 'true') && '--min-gap-hours 3' || '' }}

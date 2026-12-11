@@ -231,6 +231,42 @@ def extract_description(raw, limit=900):
     return body, criteria
 
 
+def city_of(location):
+    """First city in a location. Handles Amazon/NVIDIA style "IN, KA, Bengaluru" / "US, CA, Santa Clara"."""
+    first = re.split(r"[;|]", location or "")[0].strip()
+    m = re.match(r"^[A-Z]{2},\s*[A-Z]{2,3},\s*(.+)$", first)
+    city = m.group(1) if m else first.split(",")[0]
+    m = re.match(r"^(?:India|United States|USA|US|California|Washington|Texas|[A-Z][a-z]+)\s+-\s+(.+)$", city)
+    if m:  # Salesforce style "India - Hyderabad", "California - Palo Alto"
+        city = m.group(1)
+    return re.sub(r"\s+(Division|Area)$", "", city.split("/")[0]).strip()
+
+
+def notify_phone(new, today):
+    """One ntfy push for new strong matches posted in the last day (needs NTFY_TOPIC; see CLAUDE.md)."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    fresh = [j for j in new if posted_age_days(j, today) <= 1]
+    if not topic or not fresh:
+        return "no phone alert (%s)" % ("NTFY_TOPIC not set" if not topic else "no new strong matches from the last day")
+    fresh.sort(key=lambda j: -j["score"])
+    lines = ["%s — %s (%s) · %d/10" % (j["title"][:70], j["company"], city_of(j["location"]), j["score"])
+             for j in fresh[:6]]
+    if len(fresh) > 6:
+        lines.append("+%d more on Job Radar" % (len(fresh) - 6))
+    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    site = os.environ.get("SITE_URL", "https://job-radar-9565.pranav-pawar-job.workers.dev/")
+    req = urllib.request.Request(
+        "%s/%s" % (server, urllib.parse.quote(topic)), data="\n".join(lines).encode("utf-8"), method="POST",
+        headers={"Title": "%d new strong job match%s" % (len(fresh), "" if len(fresh) == 1 else "es"),
+                 "Click": site, "Tags": "briefcase",
+                 "Priority": "4" if any(j["score"] >= 9 for j in fresh) else "3"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return "phone alert sent (%d jobs, HTTP %d)" % (len(fresh), r.status)
+    except Exception as e:  # never fail the run over a notification
+        return "phone alert failed: %s" % str(e)[:80]
+
+
 def posted_age_days(job, today):
     """Days since the job was posted; 0 if the posting date is unknown."""
     try:
@@ -274,6 +310,7 @@ def update_jobs_db(path, new, low, unscored, dropped, now, keep_days, max_posted
                 "criteria": j.get("criteria", {}),
                 "company_slug": j.get("company_slug") or (old or {}).get("company_slug", ""),
                 "extras": j.get("extras", []),
+                "exp": j.get("exp", ""),  # experience the job asks for, e.g. "5–8 yrs"
             }
     # Keep a job only while it's fresh: posted within `max_posted_age_days`, found within `keep_days`.
     cutoff = now - timedelta(days=keep_days)
@@ -320,10 +357,52 @@ class Matcher:
         self.skills = {k: re.compile(v, flags) for k, v in profile["skills"].items()}
         self.extras = {k: re.compile(v, flags) for k, v in profile.get("extra_keywords", {}).items()}
         self.domain = re.compile(profile["domain_pattern"], flags)
-        self.years = re.compile(
-            r"(\d{1,2})\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*(?:years?|yrs?)\b[^.\n]{0,60}?experience",
-            flags,
-        )
+        # Experience asked for: "5-8 years", "5 to 8 yrs", "7+ years", "minimum 5 years", "at least 4 yrs".
+        self.exp_range = re.compile(r"(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})\s*\+?\s*(?:years?|yrs?)\b", flags)
+        self.exp_min = re.compile(r"(?:(?:minimum|min\.?|at least|over)\s*(?:of\s*)?(\d{1,2})\s*\+?\s*(?:years?|yrs?)\b)"
+                                  r"|(?:(\d{1,2})\s*(?:\+|plus)\s*(?:years?|yrs?)\b)"
+                                  r"|(?:(\d{1,2})\s*(?:years?|yrs?)\b(?=[^.\n]{0,40}experienc))", flags)
+
+    def experience(self, title, text=""):
+        """What experience the job asks for: {"min", "max" (or None), "label"}, or None if it doesn't say.
+        The title wins (recruiter titles like "| 8-12 years"); otherwise mentions in the description that
+        sit next to the word "experience" are used (the highest minimum; the highest upper bound)."""
+        def scan(s, need_context):
+            lows, highs, spans = [], [], []
+            for m in self.exp_range.finditer(s):
+                a, b = int(m.group(1)), int(m.group(2))
+                ctx = s[max(0, m.start() - 40): m.end() + 60].lower()
+                spans.append((m.start(), m.end()))
+                if a <= b <= 25 and (not need_context or "experienc" in ctx):
+                    lows.append(a); highs.append(b)
+            for m in self.exp_min.finditer(s):
+                if any(st <= m.start() < en for st, en in spans):
+                    continue  # the "2 years" inside "0-2 years" is a range's upper end, not a minimum
+                n = int(next(g for g in m.groups() if g))
+                ctx = s[max(0, m.start() - 40): m.end() + 60].lower()
+                if n <= 20 and (not need_context or "experienc" in ctx):
+                    lows.append(n)
+            return lows, highs
+        lows, highs = scan(title or "", False)
+        if not lows:
+            lows, highs = scan(text or "", True)
+        if not lows:
+            return None
+        lo, hi = max(lows), (max(highs) if highs else None)
+        if hi is not None and hi < lo:
+            hi = None
+        return {"min": lo, "max": hi, "label": ("%d–%d yrs" % (lo, hi)) if hi is not None else ("%d+ yrs" % lo)}
+
+    def experience_mismatch(self, exp):
+        """Reason the experience doesn't fit my ~6 years, or "" if it fits (or isn't stated)."""
+        if not exp:
+            return ""
+        mine = self.p.get("experience_years", 6)
+        if exp["min"] > mine + self.p.get("exp_over_ok", 1):
+            return "asks for %s (I have ~%d)" % (exp["label"], mine)
+        if exp["max"] is not None and exp["max"] < mine - self.p.get("exp_under_ok", 2):
+            return "asks for only %s (I have ~%d)" % (exp["label"], mine)
+        return ""
 
     def title_ok(self, title):
         if not any(r.search(title) for r in self.include):
@@ -331,13 +410,14 @@ class Matcher:
         for r in self.exclude:
             if r.search(title):
                 return False, "title excluded (%s)" % r.pattern
+        why = self.experience_mismatch(self.experience(title))
+        if why:
+            return False, "title " + why  # e.g. "Senior C++ Engineer | 8-12 years"
         return True, ""
 
-    def too_senior(self, text):
-        mins = [int(m.group(1)) for m in self.years.finditer(text) if int(m.group(1)) <= 30]
-        if mins and max(mins) > self.p["max_min_years"]:
-            return "asks for %d+ years" % max(mins)
-        return ""
+    def too_senior(self, text, title=""):
+        """Experience mismatch from the title or description (name kept for history)."""
+        return self.experience_mismatch(self.experience(title, text))
 
     def score(self, job, text, region, today):
         p = self.p
@@ -596,7 +676,9 @@ def main():
         """Score one job whose description we have, and file it as strong / below / dropped."""
         record = {"first_seen": today.isoformat(), "company": job["company"], "title": job["title"],
                   "key": job_key(job)}
-        senior = matcher.too_senior(text)
+        exp = matcher.experience(job["title"], text)
+        job["exp"] = exp["label"] if exp else ""
+        senior = matcher.experience_mismatch(exp)
         listed = False
         if senior:
             record["dropped"] = senior
@@ -766,6 +848,8 @@ def main():
     if watch_notes:
         footer += " · Watch list: " + "; ".join(
             ("added " + w) if not w.startswith(("paused", "found")) else w for w in watch_notes)
+    if not args.dry_run:
+        footer += " · " + notify_phone(new, today)
     report = render(now, new, low, problems, footer)
 
     if args.dry_run:

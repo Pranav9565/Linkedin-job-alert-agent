@@ -399,7 +399,14 @@ footer b { color: var(--muted); font-weight: 600; }
       navigator.clipboard.writeText(text).then(function () { toast("Copied"); }, fallback);
     } else { fallback(); }
   }
-  function cityOf(loc) { return (loc || "").split(",")[0].replace(/ (Division|Area)$/i, "").split("/")[0].trim(); }
+  function cityOf(loc) {
+    var first = (loc || "").split(/[;|]/)[0].trim();
+    var m = first.match(/^[A-Z]{2},\s*[A-Z]{2,3},\s*(.+)$/);  // "IN, KA, Bengaluru" / "US, CA, Santa Clara"
+    var city = m ? m[1] : first.split(",")[0];
+    var m2 = city.match(/^(?:India|United States|USA|US|[A-Z][a-z]+)\s+-\s+(.+)$/);  // "India - Hyderabad"
+    if (m2) city = m2[1];
+    return city.split("/")[0].replace(/\s+(Division|Area)$/i, "").trim();
+  }
   function fill(tpl, j, name) {
     var role = j.title.length > 60 ? j.title.slice(0, 57).trim() + "…" : j.title;
     return (tpl || "").replace(/\{name\}/g, name || "there").replace(/\{role\}/g, role)
@@ -438,6 +445,7 @@ footer b { color: var(--muted); font-weight: 600; }
     ext: '<path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>',
     check: '<path d="M5 12l5 5 9-10"/>',
     x: '<path d="M6 6l12 12M18 6 6 18"/>',
+    bag: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>',
     people: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 5.8"/>'
   };
 
@@ -518,6 +526,7 @@ footer b { color: var(--muted); font-weight: 600; }
 
     var meta = el("div", "jc-meta");
     if (j.posted) meta.appendChild(fact("cal", niceDate(j.posted)));
+    if (j.exp) meta.appendChild(fact("bag", j.exp));
     if ((Date.now() - new Date(j.found_at).getTime()) < 6 * 3600 * 1000) meta.appendChild(el("span", "badge new", "New"));
     if (j.source === "careers site") meta.appendChild(el("span", "badge career", "Careers site"));
     if (pend) meta.appendChild(el("span", "badge pend", "Not yet scored"));
@@ -577,6 +586,7 @@ footer b { color: var(--muted); font-weight: 600; }
       if (mine.some(followUpDue)) facts.appendChild(el("span", "badge due", "Follow up"));
     }
     if (j.posted) facts.appendChild(fact("cal", "Posted " + niceDate(j.posted)));
+    if (j.exp) facts.appendChild(fact("bag", "Asks for " + j.exp));
     facts.appendChild(fact("pin", j.location));
     facts.appendChild(fact("clock", "Found " + ago(j.found_at)));
     c.appendChild(facts);

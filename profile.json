@@ -68,7 +68,10 @@
     "\\bctj\\b", "\\bpoly(graph)?\\b", "clearance", "\\bts/sci\\b", "\\bsecret\\b", "hardware", "mechanical", "electrical", "verification", "\\basic\\b", "\\bfpga\\b"
   ],
 
-  "max_min_years": 8,
+  "experience_years": 6,
+  "_exp_note": "A job fits if it asks for at most experience_years + exp_over_ok (7) as its minimum, and its upper bound (if any) is at least experience_years - exp_under_ok (5). My rule: 3-7 yrs fine, 2-5 fine, 8+ minimum too senior, ranges ending below 5 too junior.",
+  "exp_over_ok": 1,
+  "exp_under_ok": 1,
 
   "skills": {
     "C++": "c\\+\\+|\\bcpp\\b",
