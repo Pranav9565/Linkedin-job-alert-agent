@@ -2,6 +2,19 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-12 17:01 IST — 0 new matches
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 7 searches (skipped, retried first next run): Fortinet (United States), skill search 'golang developer' (India), Marvell (United States), Adobe (India), Commvault (India), JPMorgan (Remote), Google (Remote).
+- Stopped searching: used this run's 7-minute search time.
+- 298 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 17 of 99 slots (25 picked this run): Ciena, Commvault, DDN, Ericsson, Fortinet, Hitachi Vantara, ICE, Maersk, Microsoft, Nutanix, skill search · LinkedIn requests: 17 ok, 7 refused · Careers sites read (jobs in look-back): Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-12 13:10 IST — 2 new matches
 
 ### New matches
