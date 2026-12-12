@@ -17,3 +17,5 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | ICE |  |  | active |  |  | 2026-12-10 |
 | Ciena |  |  | active |  |  | 2026-12-10 |
 | Cisco |  |  | active |  |  | 2026-12-11 |
+| Atto Trading |  |  | active |  | greenhouse attotrading | 2026-12-12 |
+| Ericsson |  |  | active |  |  | 2026-12-12 |

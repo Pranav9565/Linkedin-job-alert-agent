@@ -173,6 +173,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - CoreAI"
   },
+  "4484708777": {
+    "company": "Atto Trading",
+    "first_seen": "2026-12-12",
+    "key": "attotrading|softwareengineerctradingplatform|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Software Engineer C++ - Trading Platform"
+  },
   "4491156397": {
     "company": "Hitachi Vantara",
     "first_seen": "2026-12-10",
@@ -188,6 +197,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Software Engineer (Python/Node.JS , AWS)"
+  },
+  "4492156055": {
+    "company": "Ericsson",
+    "first_seen": "2026-12-12",
+    "key": "ericsson|seniorsoftwaredeveloperbackend|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Developer - Backend"
   },
   "4492923348": {
     "company": "ICEYE",
@@ -902,6 +920,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, AWS Simple Storage Service, S3 "
   },
+  "amzn-10626494": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|seniorsoftwaredevengineerleoavionicstestsoftware|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Senior Software Dev Engineer, Leo Avionics Test Software"
+  },
   "amzn-10626522": {
     "company": "Amazon",
     "first_seen": "2026-12-12",
@@ -974,6 +1001,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Recipient Experience"
   },
+  "amzn-10627395": {
+    "company": "Amazon",
+    "first_seen": "2026-12-12",
+    "key": "amazon|softwaredevelopmentengineeriiamazonquickdata|in",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Quick Data"
+  },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",
     "first_seen": "2026-12-10",
@@ -982,6 +1018,15 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Member of Technical Staff - Portworx"
+  },
+  "wd-salesforce-JR307116": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-12",
+    "key": "salesforce|softwareengineeringamts|indiabangalore",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineering AMTS"
   },
   "wd-salesforce-JR338172": {
     "company": "Salesforce",
@@ -998,6 +1043,15 @@
     "first_seen": "2026-12-11",
     "key": "salesforce|softwareengineeringlmtsbackenddistributedsystems|indiabangalore",
     "title": "Software Engineering LMTS - Backend Distributed Systems"
+  },
+  "wd-salesforce-JR356580": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-12",
+    "key": "salesforce|softwareengineeringamts|indiahyderabad",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Engineering AMTS"
   },
   "wd-salesforce-JR359080": {
     "company": "Salesforce",
@@ -1145,5 +1199,14 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Senior Software Engineer, Endpoint Security"
+  },
+  "wd-salesforce-JR371805": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-12",
+    "key": "salesforce|softwareengineer|californiasanfrancisco",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Engineer"
   }
 }

@@ -2,6 +2,34 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-12 13:10 IST — 2 new matches
+
+### New matches
+- **Software Engineer C++ - Trading Platform** — Atto Trading (New York, NY) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4484708777 · posted 8 hours ago
+  Why it fits: C++, Linux, Networking, Generative AI, domain: platform
+- **Senior Software Developer - Backend** — Ericsson (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4492156055 · posted 8 hours ago
+  Why it fits: Python, Linux, REST APIs, Distributed systems, domain: cloud
+
+### Below threshold
+- Software Engineering AMTS — Salesforce (India - Hyderabad; India - Bangalore) · score 7/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580
+- Software Development Engineer II, Amazon Quick Data — Amazon (IN, TN, Chennai) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10627395/software-development-engineer-ii-amazon-quick-data
+- Software Engineering AMTS — Salesforce (India - Bangalore; India - Hyderabad) · score 6/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116
+- Software Engineer — Salesforce (California - San Francisco) · score 6/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805
+- Senior Software Dev Engineer, Leo Avionics Test Software — Amazon (US, WA, Redmond) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10626494/senior-software-dev-engineer-leo-avionics-test-software
+
+### Problems
+- NVIDIA careers feed failed (Expecting value: line 1 column 1 (char 0) from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (Expecting value: line 1 column 1 (char 0) from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (Expecting value: line 1 column 1 (char 0) from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 10 searches (skipped, retried first next run): Maersk (United States), skill search 'systems engineer network security' (India), Fortinet (India), ICE (India), Commvault (India), skill search 'software engineer storage backup disaster recovery' (Remote), skill search 'software engineer distributed systems' (Remote), Commvault (United States), Ciena (India), JPMorgan (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 278 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 15 of 97 slots (25 picked this run): Autodesk, EPAM Systems, Google, Maersk, Microsoft, NVIDIA, Nutanix, SonicWall, skill search · LinkedIn requests: 17 ok, 13 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 14, Amazon 41, Datadog 0, Cloudflare 0 · Watch list: added Atto Trading (greenhouse attotrading); added Ericsson (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-12 02:12 IST — 1 new matches
 
 ### New matches
