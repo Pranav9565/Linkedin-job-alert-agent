@@ -1010,6 +1010,40 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Amazon Quick Data"
   },
+  "amzn-10627458": {
+    "company": "Amazon",
+    "first_seen": "2026-12-14",
+    "key": "amazon|softwaredevelopmentengineeraimlawsneuronmodelinference|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference"
+  },
+  "amzn-10627463": {
+    "company": "Amazon",
+    "first_seen": "2026-12-14",
+    "key": "amazon|softwaredevelopmentengineertimepayinnovation|in",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, Time & Pay Innovation"
+  },
+  "amzn-10627464": {
+    "company": "Amazon",
+    "first_seen": "2026-12-14",
+    "key": "amazon|softwaredevelopmentengineeriitimehubexperience|in",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Timehub Experience"
+  },
+  "amzn-10627524": {
+    "company": "Amazon",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-14",
+    "key": "amazon|srsoftwareengineeramazonnow|in",
+    "title": "Sr Software Engineer, Amazon Now "
+  },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",
     "first_seen": "2026-12-10",
@@ -1018,6 +1052,15 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Member of Technical Staff - Portworx"
+  },
+  "wd-adobe-R173252": {
+    "company": "Adobe",
+    "first_seen": "2026-12-14",
+    "key": "adobe|fullstackseniorsoftwareengineer|lehi",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Full Stack -Senior Software Engineer"
   },
   "wd-salesforce-JR307116": {
     "company": "Salesforce",

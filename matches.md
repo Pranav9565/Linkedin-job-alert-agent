@@ -2,6 +2,30 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-14 01:23 IST — 2 new matches
+
+### New matches
+- **Full Stack -Senior Software Engineer** — Adobe (Lehi) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Forward-Deployed-Engineer_R173252
+  Why it fits: Python, REST APIs, Generative AI, domain: platform
+- **Software Development Engineer, AI/ML, AWS Neuron, Model Inference** — Amazon (US, CA, Cupertino) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference
+  Why it fits: C++, Python, Generative AI, domain: infrastructure
+
+### Below threshold
+- Software Development Engineer, Time & Pay Innovation — Amazon (IN, TS, Hyderabad) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation
+- Software Development Engineer II, Timehub Experience — Amazon (IN, TS, Hyderabad) · score 6/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 8 searches (skipped, retried first next run): skill search 'hiring senior software engineer' (India), Microsoft (India), Nutanix (United States), Tardis Group (Remote), skill search 'senior C++ engineer' (India), Marvell (India), NetApp (India), Fortinet (United States).
+- Stopped searching: used this run's 7-minute search time.
+- 235 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 12 of 96 slots (24 picked this run): Autodesk, Commvault, Dell, Google, Hitachi Vantara, Marvell, skill search · LinkedIn requests: 12 ok, 8 refused · Careers sites read (jobs in look-back): Adobe 1, Salesforce 6, Amazon 31, Datadog 0, Cloudflare 0, Atto Trading 0, Rubrik 0, Pure Storage 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-13 07:28 IST — 0 new matches
 
 ### Problems
