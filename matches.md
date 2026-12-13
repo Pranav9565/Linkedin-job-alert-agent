@@ -2,6 +2,24 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-13 07:28 IST — 0 new matches
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Salesforce careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Atto Trading careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- LinkedIn refused 8 searches (skipped, retried first next run): skill search 'hiring senior software engineer' (India), Dell (United States), skill search 'senior software engineer' (Remote), Datadog (Remote), Marvell (United States), Atto Trading (India), Amazon (United States), Amazon (Remote).
+- Stopped searching: used this run's 7-minute search time.
+- 311 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 10 of 114 slots (29 picked this run): Adobe, Atto Trading, Cloudflare, Commvault, Datadog, Ericsson, Google, JPMorgan, skill search · LinkedIn requests: 10 ok, 8 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-12 17:01 IST — 0 new matches
 
 ### Problems
