@@ -938,6 +938,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)"
   },
+  "amzn-10626634": {
+    "company": "Amazon",
+    "first_seen": "2026-12-14",
+    "key": "amazon|sdeiiaffsamazon|in",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "SDE II, AFFS, Amazon"
+  },
   "amzn-10626644": {
     "company": "Amazon",
     "first_seen": "2026-12-12",
@@ -1095,6 +1104,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Engineering AMTS"
+  },
+  "wd-salesforce-JR356805": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-14",
+    "key": "salesforce|memberoftechnicalstaffsoftwareengineering|indiahyderabad",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Member of Technical Staff, Software Engineering"
   },
   "wd-salesforce-JR359080": {
     "company": "Salesforce",

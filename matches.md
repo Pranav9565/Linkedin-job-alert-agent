@@ -2,6 +2,23 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-14 14:28 IST — 0 new matches
+
+### Below threshold
+- Member of Technical Staff, Software Engineering — Salesforce (India - Hyderabad) · score 7/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Member-of-Technical-Staff--Software-Engineering_JR356805
+- SDE II, AFFS, Amazon — Amazon (IN, MH, Pune) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10626634/sde-ii-affs-amazon
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 12 searches (skipped, retried first next run): Ciena (Remote), NetApp (Remote), skill search 'hiring senior software engineer' (India), FlexTrade (Remote), EPAM Systems (Remote), skill search 'hiring C++ engineer' (India), Tardis Group (India), Autodesk (Remote), Microsoft (India), skill search 'software engineer object storage S3' (India), skill search 'C++ engineer' (Remote), Marvell (India).
+- Stopped searching: used this run's 7-minute search time.
+- 207 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 10 of 99 slots (25 picked this run): Adobe, FlexTrade, Fortinet, Marvell, NVIDIA, NetApp, Nutanix, skill search · LinkedIn requests: 10 ok, 12 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 7, Amazon 16, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-14 01:23 IST — 2 new matches
 
 ### New matches
