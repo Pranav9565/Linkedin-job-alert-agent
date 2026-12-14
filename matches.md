@@ -2,6 +2,29 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-14 21:54 IST — 3 new matches
+
+### New matches
+- **Software Engineer, PhD, Early Career, 2026** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4431858476 · posted 8 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: distributed
+- **Software Engineer, PhD, Early Career, 2026** — Google (Hyderabad, Telangana, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4431876252 · posted 7 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: distributed
+- **Software Engineer - Automation** — Commvault (Seoul, Seoul, South Korea) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4439984880 · posted 5 hours ago
+  Why it fits: Go, Python, REST APIs, Networking, domain: security
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 6 searches (skipped, retried first next run): Nutanix (Remote), EPAM Systems (Remote), Microsoft (India), NetApp (United States), NetApp (Remote), skill search 'senior C++ engineer' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 219 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 18 of 96 slots (24 picked this run): Autodesk, Ciena, DDN, FlexTrade, Marvell, NVIDIA, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 24 ok, 12 refused · Careers sites read (jobs in look-back): Adobe 1 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-14 14:28 IST — 0 new matches
 
 ### Below threshold
