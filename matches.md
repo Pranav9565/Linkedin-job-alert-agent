@@ -2,6 +2,51 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-15 13:07 IST — 4 new matches
+
+### New matches
+- **Software Engineering, (MTS) Identity Access Management (Mulesoft)** — Salesforce (Washington - Bellevue; California - San Francisco) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1
+  Why it fits: REST APIs, Distributed systems, Active Directory / LDAP, domain: identity
+- **Software Development Engineer, EGSE** — Amazon (US, WA, Redmond) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse
+  Why it fits: C++, Go, Python, domain: cloud
+- **Software Dev Engineer II, Amazon DocumentDB** — Amazon (US, WA, Seattle) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10627307/software-dev-engineer-ii-amazon-documentdb
+  Why it fits: C++, Distributed systems, Networking, domain: distributed
+- **Senior Software Development Engineer, AWS Network Product Developme** — Amazon (US, NC, Raleigh) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10628805/senior-software-development-engineer-aws-network-product-developme
+  Why it fits: Distributed systems, Networking, Generative AI, domain: cloud
+
+### Below threshold
+- Sr. Software Dev Engineer, Amazon Business — Amazon (IN, TS, Hyderabad) · score 9/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10624826/sr-software-dev-engineer-amazon-business
+- Software Development Engineer, Fauna — Amazon (US, NY, New York) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna
+- Software Development Engineer II, Amazon Foundational Security Services — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628821/software-development-engineer-ii-amazon-foundational-security-services
+- Software Development Engineer, Ads AI Core Infra — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra
+- Software Development Engineer, AWS Neuron, Annapurna Labs — Amazon (US, CA, Cupertino) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs
+- Software Development Engineer, Quick — Amazon (US, CA, Santa Clara) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick
+- Sr. Software Development Engineer (Amazon Neptune Graph Database) — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10629039/sr-software-development-engineer-amazon-neptune-graph-database
+- Software Development Engineer, Tax and Account Compliance Tech — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech
+- Software Development Engineer, Amazon Quick Suite — Amazon (US, WA, Bellevue) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite
+- Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analytics — Amazon (US, WA, Bellevue) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628776/senior-software-dev-engineer-aws-cloudwatch-aws-observability-analytics
+- Senior Software Development Engineer, Route 53 Propagation — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628397/senior-software-development-engineer-route-53-propagation
+- Software Development Engineer II, CLS Infrastructure and Product Security — Amazon (US, TX, Austin) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628469/software-development-engineer-ii-cls-infrastructure-and-product-security
+- Software Development Engineer, ACE RTX — Amazon (US, WA, Redmond) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx
+- Software Development Engineer, CloudTrail  — Amazon (US, WA, Seattle) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail
+- Software Development Engineer, Central Tracking OTA — Amazon (US, WA, Redmond) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota
+- Senior Software Development Engineer, Amazon Leo Commerce — Amazon (US, WA, Redmond) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10628250/senior-software-development-engineer-amazon-leo-commerce
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 9 searches (skipped, retried first next run): ICE (Remote), SentinelOne (United States), SonicWall (United States), Microsoft (India), Cisco (Remote), Nutanix (United States), EPAM Systems (Remote), Cisco (India), EPAM Systems (United States).
+- Stopped searching: used this run's 7-minute search time.
+- 221 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 15 of 99 slots (25 picked this run): Adobe, Dell, FlexTrade, JPMorgan, NetApp, Nutanix, SentinelOne, skill search · LinkedIn requests: 15 ok, 9 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 8, Amazon 30, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-14 21:54 IST — 3 new matches
 
 ### New matches

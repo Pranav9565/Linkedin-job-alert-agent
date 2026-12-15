@@ -830,6 +830,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, Amazon MSK"
   },
+  "amzn-10624826": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|srsoftwaredevengineeramazonbusiness|in",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Sr. Software Dev Engineer, Amazon Business"
+  },
   "amzn-10624874": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -1064,6 +1073,24 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Recipient Experience"
   },
+  "amzn-10627307": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevengineeriiamazondocumentdb|us",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Dev Engineer II, Amazon DocumentDB"
+  },
+  "amzn-10627376": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeramazonquicksuite|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Quick Suite"
+  },
   "amzn-10627395": {
     "company": "Amazon",
     "first_seen": "2026-12-12",
@@ -1106,6 +1133,150 @@
     "first_seen": "2026-12-14",
     "key": "amazon|srsoftwareengineeramazonnow|in",
     "title": "Sr Software Engineer, Amazon Now "
+  },
+  "amzn-10627529": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeradsaicoreinfra|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Ads AI Core Infra"
+  },
+  "amzn-10628145": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineercentraltrackingota|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Central Tracking OTA"
+  },
+  "amzn-10628250": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|seniorsoftwaredevelopmentengineeramazonleocommerce|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Amazon Leo Commerce"
+  },
+  "amzn-10628282": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeracertx|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, ACE RTX"
+  },
+  "amzn-10628397": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|seniorsoftwaredevelopmentengineerroute53propagation|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Route 53 Propagation"
+  },
+  "amzn-10628469": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeriiclsinfrastructureandproductsecurity|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, CLS Infrastructure and Product Security"
+  },
+  "amzn-10628697": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineerawsneuronannapurnalabs|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Neuron, Annapurna Labs"
+  },
+  "amzn-10628748": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineerfauna|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Fauna"
+  },
+  "amzn-10628771": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineercloudtrail|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, CloudTrail "
+  },
+  "amzn-10628776": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|seniorsoftwaredevengineerawscloudwatchawsobservabilityanalytics|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analytics"
+  },
+  "amzn-10628805": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|seniorsoftwaredevelopmentengineerawsnetworkproductdevelopme|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, AWS Network Product Developme"
+  },
+  "amzn-10628810": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineerquick|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Quick"
+  },
+  "amzn-10628821": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeriiamazonfoundationalsecurityservices|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Foundational Security Services"
+  },
+  "amzn-10628846": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineeregse|us",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, EGSE"
+  },
+  "amzn-10628909": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|softwaredevelopmentengineertaxandaccountcompliancetech|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Tax and Account Compliance Tech"
+  },
+  "amzn-10629039": {
+    "company": "Amazon",
+    "first_seen": "2026-12-15",
+    "key": "amazon|srsoftwaredevelopmentengineeramazonneptunegraphdatabase|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer (Amazon Neptune Graph Database)"
   },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",
@@ -1305,6 +1476,15 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Senior Member of Technical Staff - AI Research (SMTS)"
+  },
+  "wd-salesforce-JR371481": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-15",
+    "key": "salesforce|softwareengineeringmtsidentityaccessmanagementmulesoft|washingtonbellevue",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineering, (MTS) Identity Access Management (Mulesoft)"
   },
   "wd-salesforce-JR371711": {
     "company": "Salesforce",
