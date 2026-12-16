@@ -2,6 +2,19 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-16 13:17 IST — 0 new matches
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 15 searches (skipped, retried first next run): skill search 'golang developer' (India), Nutanix (Remote), EPAM Systems (United States), SonicWall (Remote), Ericsson (Remote), skill search 'golang developer' (Remote), JPMorgan (India), Ericsson (India), Maersk (India), DDN (United States), Google (Remote), skill search 'software engineer identity access management' (India), Commvault (India), ICE (Remote), skill search 'hiring senior software engineer' (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 229 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 10 of 99 slots (25 picked this run): Ciena, EPAM Systems, Fortinet, Google, ICE, JPMorgan, skill search · LinkedIn requests: 10 ok, 16 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-16 10:13 IST — 0 new matches
 
 ### Below threshold
