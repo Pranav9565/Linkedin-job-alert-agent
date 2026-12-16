@@ -2,6 +2,29 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-16 21:26 IST — 1 new matches
+
+### New matches
+- **Member of Technical Staff - Flash Array (Files)** — Pure Storage (Bangalore, India) · score 10/10 · skills 6/14 (43%) · via careers site
+  https://job-boards.greenhouse.io/purestorage/jobs/8392207
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: storage
+
+### Below threshold
+- Software Dev Engineer II – AMZ004768 — Amazon (US, MN, Minneapolis) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768
+- Software Development Engineer III, FireTV — Amazon (IN, KA, Bengaluru) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv
+- Software Development Engineer II, Timehub Pay Extract — Amazon (IN, TS, Hyderabad) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 8 searches (skipped, retried first next run): EPAM Systems (United States), Commvault (India), Google (Remote), Ericsson (Remote), Commvault (Remote), JPMorgan (India), skill search 'golang developer' (Remote), skill search 'software engineer python REST API' (Remote).
+- Stopped searching: used this run's 7-minute search time.
+- 247 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 11 of 99 slots (25 picked this run): Autodesk, DDN, Dell, Ericsson, ICE, Marvell, SonicWall, skill search · LinkedIn requests: 11 ok, 8 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 1, Salesforce 8, Amazon 56, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-16 13:17 IST — 0 new matches
 
 ### Problems
