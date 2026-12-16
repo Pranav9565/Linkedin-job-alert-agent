@@ -2,6 +2,41 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-16 10:13 IST — 0 new matches
+
+### Below threshold
+- Software Development Engineer II, Amazon Business — Amazon (IN, TS, Hyderabad) · score 8/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10624848/software-development-engineer-ii-amazon-business
+- Software Development Engineer II, Amazon Security — Amazon (US, VA, Arlington) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630286/software-development-engineer-ii-amazon-security
+- Software Development Engineer II, AWS CloudFormation — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628628/software-development-engineer-ii-aws-cloudformation
+- Software Development Engineer, S3 Repair — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10629008/software-development-engineer-s3-repair
+- Software Development Engineer II, Tax Services — Amazon (IN, TS, Hyderabad) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services
+- Software Dev Engineer II - AMZ10593773 — Amazon (US, MA, Boston) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10629477/software-dev-engineer-ii-amz10593773
+- Software Dev Engineer II - AMZ10617562 — Amazon (US, GA, Atlanta) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10629473/software-dev-engineer-ii-amz10617562
+- Software Dev Engineer II – AMZ005918 — Amazon (US, TX, Austin) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10629324/software-dev-engineer-ii-amz005918
+- Software Dev Engineer II - AMZ10563993 — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10628823/software-dev-engineer-ii-amz10563993
+- Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630499/software-development-engineer-tax-and-account-compliance-tech-tax-and-account-compliance-tech
+- Software Development Engineer III, ProfitSphere — Amazon (IN, KA, Bengaluru) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10626056/software-development-engineer-iii-profitsphere
+- Sr. Software Development Engineer — Amazon (US, CA, Sunnyvale) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630477/sr-software-development-engineer
+- Software Development Engineer II, AWS Invoicing — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing
+- Software Dev Engineer II - AMZ10563933 — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10628822/software-dev-engineer-ii-amz10563933
+- Embedded Software Engineer, Embedded Platform — Amazon (US, WA, Redmond) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform
+- Senior Software Development Engineer, Amazon Manufacturing Services (AMS) — Amazon (US, WA, Bellevue) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630569/senior-software-development-engineer-amazon-manufacturing-services-ams
+- Embedded Software Engineer, Amazon Leo Embedded Platform SW — Amazon (US, WA, Redmond) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw
+- Sr Software Dev Engineer, AWS Fintech — Amazon (US, WA, Seattle) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10630292/sr-software-dev-engineer-aws-fintech
+- Software Development Engineer II, FAI Asset Creation Technology (FACT) — Amazon (IN, TS, Hyderabad) · score 4/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact
+- Software Development Engineer, Prime Video - Linear Experience — Amazon (IN, KA, Bengaluru) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 8 searches (skipped, retried first next run): EPAM Systems (Remote), skill search 'golang developer' (Remote), skill search 'senior C++ engineer' (India), EPAM Systems (United States), Nutanix (Remote), SonicWall (Remote), EPAM Systems (India), ICE (India).
+- Stopped searching: used this run's 7-minute search time.
+- 201 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 14 of 99 slots (25 picked this run): Autodesk, Cisco, Commvault, Fortinet, Hitachi Vantara, Maersk, Microsoft, Nutanix, SonicWall, skill search · LinkedIn requests: 14 ok, 8 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 5, Amazon 54, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-15 18:32 IST — 0 new matches
 
 ### Problems

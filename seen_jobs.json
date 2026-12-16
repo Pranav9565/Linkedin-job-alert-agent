@@ -434,6 +434,15 @@
     "source": "careers site",
     "title": "Software Development Engineer III, Amazon"
   },
+  "amzn-10618709": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineerprimevideolinearexperience|in",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Prime Video - Linear Experience"
+  },
   "amzn-10619560": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -839,6 +848,15 @@
     "source": "careers site",
     "title": "Sr. Software Dev Engineer, Amazon Business"
   },
+  "amzn-10624848": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriiamazonbusiness|in",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Business"
+  },
   "amzn-10624874": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -928,6 +946,15 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027"
+  },
+  "amzn-10626056": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriiiprofitsphere|in",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer III, ProfitSphere"
   },
   "amzn-10626058": {
     "company": "Amazon",
@@ -1188,6 +1215,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, CLS Infrastructure and Product Security"
   },
+  "amzn-10628628": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriiawscloudformation|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, AWS CloudFormation"
+  },
   "amzn-10628697": {
     "company": "Amazon",
     "first_seen": "2026-12-15",
@@ -1251,6 +1287,24 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Amazon Foundational Security Services"
   },
+  "amzn-10628822": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevengineeriiamz10563933|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10563933"
+  },
+  "amzn-10628823": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevengineeriiamz10563993|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10563993"
+  },
   "amzn-10628846": {
     "company": "Amazon",
     "first_seen": "2026-12-15",
@@ -1269,6 +1323,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, Tax and Account Compliance Tech"
   },
+  "amzn-10629008": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineers3repair|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, S3 Repair"
+  },
   "amzn-10629039": {
     "company": "Amazon",
     "first_seen": "2026-12-15",
@@ -1277,6 +1340,130 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Sr. Software Development Engineer (Amazon Neptune Graph Database)"
+  },
+  "amzn-10629323": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|embeddedsoftwareengineeramazonleoembeddedplatformsw|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Embedded Software Engineer, Amazon Leo Embedded Platform SW"
+  },
+  "amzn-10629324": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevengineeriiamz005918|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II – AMZ005918"
+  },
+  "amzn-10629331": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|embeddedsoftwareengineerembeddedplatform|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Embedded Software Engineer, Embedded Platform"
+  },
+  "amzn-10629473": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevengineeriiamz10617562|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10617562"
+  },
+  "amzn-10629477": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevengineeriiamz10593773|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10593773"
+  },
+  "amzn-10629931": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriitaxservices|in",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Tax Services"
+  },
+  "amzn-10630097": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriifaiassetcreationtechnologyfact|in",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)"
+  },
+  "amzn-10630286": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriiamazonsecurity|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Security"
+  },
+  "amzn-10630292": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|srsoftwaredevengineerawsfintech|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr Software Dev Engineer, AWS Fintech"
+  },
+  "amzn-10630402": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineeriiawsinvoicing|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, AWS Invoicing"
+  },
+  "amzn-10630456": {
+    "company": "Amazon",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-16",
+    "key": "amazon|seniorsoftwaredevelopmentengineeragiamazonknowledgegraphakgruntime|us",
+    "title": "Senior Software Development Engineer, AGI, Amazon Knowledge Graph - AKG Runtime"
+  },
+  "amzn-10630477": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|srsoftwaredevelopmentengineer|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer"
+  },
+  "amzn-10630499": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|softwaredevelopmentengineertaxandaccountcompliancetechtaxandaccountcompliancetech|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech"
+  },
+  "amzn-10630569": {
+    "company": "Amazon",
+    "first_seen": "2026-12-16",
+    "key": "amazon|seniorsoftwaredevelopmentengineeramazonmanufacturingservicesams|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Amazon Manufacturing Services (AMS)"
   },
   "gh-purestorage-8401675": {
     "company": "Pure Storage",
@@ -1415,6 +1602,13 @@
     "first_seen": "2026-12-11",
     "key": "salesforce|seniormemberoftechnicalstaffautonomousaisecurity|washingtonbellevue",
     "title": "Senior Member of Technical Staff: Autonomous AI Security"
+  },
+  "wd-salesforce-JR369665": {
+    "company": "Salesforce",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-16",
+    "key": "salesforce|softwareengineeringpmts|washingtonbellevue",
+    "title": "Software Engineering PMTS"
   },
   "wd-salesforce-JR369964": {
     "company": "Salesforce",
