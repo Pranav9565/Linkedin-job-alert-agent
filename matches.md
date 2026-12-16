@@ -2,6 +2,19 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-17 01:56 IST — 0 new matches
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 7 searches (skipped, retried first next run): NetApp (India), Google (Remote), skill search 'senior software engineer' (Remote), EPAM Systems (United States), FlexTrade (United States), Hitachi Vantara (India), skill search 'C++ engineer' (Remote).
+- Stopped searching: used this run's 7-minute search time.
+- 267 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 16 of 99 slots (25 picked this run): Commvault, Ericsson, Fortinet, JPMorgan, Maersk, Marvell, NVIDIA, Nutanix, skill search · LinkedIn requests: 16 ok, 7 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-16 21:26 IST — 1 new matches
 
 ### New matches
