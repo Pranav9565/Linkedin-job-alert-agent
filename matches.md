@@ -2,6 +2,88 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-18 05:06 IST — 15 new matches
+
+### New matches
+- **Member of Technical Staff, Flash Blade (File Protocols)** — Pure Storage (Bangalore, India) · score 10/10 · skills 6/14 (43%) · via careers site
+  https://job-boards.greenhouse.io/purestorage/jobs/8437587
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: storage
+- **Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure)** — Salesforce (California - San Francisco) · score 10/10 · skills 7/14 (50%) · via careers site
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1
+  Why it fits: Go, Python, Linux, Distributed systems, High availability, Disaster recovery, Networking, domain: infrastructure
+- **SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS** — Amazon (US, CA, Cupertino) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10632513/soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws
+  Why it fits: C++, Python, Linux, Distributed systems, domain: infrastructure
+- **Software Engineer - LLMs, MCPs, APIs, orchestration, telemetry and distributed systems** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4502214049 · posted 19 hours ago
+  Why it fits: Go, Python, Distributed systems, Networking, Certificate management, Generative AI, domain: distributed
+- **Senior Software Engineer, Foundational Storage** — Sentry (Toronto, Ontario, Canada) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4479220666 · posted 9 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: storage
+- **Software Development Engineer- Storage solutions on DPUs** — AMD (Bengaluru, Karnataka, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4484340813 · posted 14 hours ago
+  Why it fits: C++, Linux, Networking, domain: storage
+- **Software Engineer III, Infrastructure, Google Cloud Data Management** — Google (Kirkland, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4501851478 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer, Object storage (RING, ADI, ARTESCA)** — Scality (Paris, Île-de-France, France) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4501936827 · posted 2 days ago
+  Why it fits: Go, Linux, Distributed systems, Generative AI, domain: storage
+- **Senior Systems/Software Engineer – Storage with C++ Expertise** — Hewlett Packard Enterprise (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503493135 · posted 11 hours ago
+  Why it fits: C++, Python, Linux, domain: storage
+- **Core Infrastructure Engineer 2** — Oracle (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4501633184 · posted 13 hours ago
+  Why it fits: Linux, REST APIs, Distributed systems, domain: infrastructure
+- **Software Engineer - Identity & Access Management (all genders)** — simplesurance (Lisbon Metropolitan Area) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503234146 · posted 1 day ago
+  Why it fits: Go, Distributed systems, Certificate management, domain: identity
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Rochester, MN) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4484627494 · posted 16 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Senior Software Engineer - Platform Identity (Hybrid)** — Instructure (Budapest, Budapest, Hungary) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4484672543 · posted 2 days ago
+  Why it fits: Go, Python, Distributed systems, domain: platform
+- **Software Engineer - 5 to 8 years - Wi-Fi - C/C++ or Python** — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4501766079 · posted 2 days ago
+  Why it fits: C++, Python, Linux, Networking, Certificate management, domain: cloud
+- **Software Development Engineer II, Embedded Networking, Amazon Leo** — Amazon (US, CA, Sunnyvale) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10631985/software-development-engineer-ii-embedded-networking-amazon-leo
+  Why it fits: C++, Networking, Network security, domain: security
+
+### Below threshold
+- Senior Software Engineer-Windows Cloud Experiences Team — Microsoft (Suzhou, Jiangsu, China) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503717503
+- Software Dev Engineer, Hub Tech — Amazon (IN, HR, Gurugram) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10632142/software-dev-engineer-hub-tech
+- Sr. Software Dev Engineer, Ads AI Core Infra — Amazon (IN, KA, Bengaluru) · score 8/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10621189/sr-software-dev-engineer-ads-ai-core-infra
+- SDE II, Global Trade Foundations, Global Trade — Amazon (IN, KA, Bengaluru) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade
+- Software Development Engineer, Agentic AI, Velocity Labs — Amazon (US, WA, Seattle) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs
+- Software Dev Engineer II - AMZ10587218 — Amazon (US, TX, Irving) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631075/software-dev-engineer-ii-amz10587218
+- Sr. Software Development Engineer, Embedded Networking, Amazon Leo — Amazon (US, CA, Sunnyvale) · score 7/10 · skills 3/14 (21%) · https://www.amazon.jobs/en/jobs/10631980/sr-software-development-engineer-embedded-networking-amazon-leo
+- Embedded Software Engineer, Leo Autopilot — Amazon (US, WA, Redmond) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10632106/embedded-software-engineer-leo-autopilot
+- Software Development Engineer II, Amazon Foundational Security Services, Midway — Amazon (US, VA, Herndon) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10632020/software-development-engineer-ii-amazon-foundational-security-services-midway
+- Senior Software Development Engineer, AWS Quick — Amazon (US, CA, San Francisco) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10632613/senior-software-development-engineer-aws-quick
+- Software Development Engineer II, Alexa Excellence — Amazon (IN, TN, Chennai) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence
+- Software Development Engineer, ADC2S — Amazon (US, CO, Denver) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10632127/software-development-engineer-adc2s
+- Software Dev Engineer II - AMZ10593786 — Amazon (US, VA, Herndon) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631410/software-dev-engineer-ii-amz10593786
+- Senior Software Development Engineer, Embedded Networking, Amazon Leo — Amazon (US, CA, Sunnyvale) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631983/senior-software-development-engineer-embedded-networking-amazon-leo
+- Senior C++ Software Engineer – Trading Platforms — Wolverine Trading (Chicago, IL) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4467575010
+- Senior Engineer, IAM Platform Engineering — Cencora (Pune Division, Maharashtra, India) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4491963589
+- Senior Software Engineer, Interfaces and Contracts, Amazon LEO, D2D Software — Amazon (US, WA, Redmond) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630470/senior-software-engineer-interfaces-and-contracts-amazon-leo-d2d-software
+- Software Engineer (4-6 years of experience/Distributed Systems) — Nutanix (Belgrade, Serbia) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4496502307
+- Senior Backend Engineer – Identity Platform - Remote Work | REF#303830 — BairesDev (Veracruz, Mexico) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4491719063
+- Senior Backend Engineer – Identity Platform - Remote Work | REF#303828 — BairesDev (Mexico) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4497031666
+- Software Development Engineer III, Price Perception and Evaluation — Amazon (US, WA, Seattle) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10632433/software-development-engineer-iii-price-perception-and-evaluation
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 6 searches (skipped, retried first next run): Dell (Remote), Cisco (India), skill search 'software engineer distributed systems' (India), Cisco (Remote), Marvell (India), NetApp (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 668 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 18 of 96 slots (24 picked this run): Dell, FlexTrade, JPMorgan, Microsoft, NVIDIA, Nutanix, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 37 ok, 13 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 4, Salesforce 5, Amazon 92, Datadog 0, Cloudflare 0, Atto Trading 0 · Watch list: added Sentry (ashby sentry); added AMD (LinkedIn, India + Remote); added Scality (lever scality) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-18 01:12 IST — 7 new matches
 
 ### New matches

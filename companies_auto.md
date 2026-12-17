@@ -19,3 +19,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Cisco |  |  | active |  |  | 2026-12-11 |
 | Atto Trading |  |  | active |  | greenhouse attotrading | 2026-12-12 |
 | Ericsson |  |  | active |  |  | 2026-12-12 |
+| Sentry |  |  | active |  | ashby sentry | 2026-12-18 |
+| AMD |  |  | active |  |  | 2026-12-18 |
+| Scality |  |  | active |  | lever scality | 2026-12-18 |
