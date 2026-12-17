@@ -434,6 +434,15 @@
     "source": "careers site",
     "title": "Software Development Engineer III, Amazon"
   },
+  "amzn-10615126": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineer3psellertoolsandgenaisolutionsiss|in",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS"
+  },
   "amzn-10618709": {
     "company": "Amazon",
     "first_seen": "2026-12-16",
@@ -1458,6 +1467,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, AWS Invoicing"
   },
+  "amzn-10630424": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeriiebssnapshots|us",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Development Engineer II, EBS Snapshots"
+  },
   "amzn-10630447": {
     "company": "Amazon",
     "first_seen": "2026-12-17",
@@ -1708,6 +1726,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, Amazon Leo"
   },
+  "amzn-10631666": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevengineeriiiamazoninteractivevideoserviceivs|us",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "careers site",
+    "title": "Software Dev Engineer III, Amazon Interactive Video Service (IVS)"
+  },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
     "first_seen": "2026-12-16",
@@ -1725,6 +1752,13 @@
     "skill_ratio": 0.29,
     "source": "careers site",
     "title": "Member of Technical Staff - Portworx"
+  },
+  "gh-purestorage-8461835": {
+    "company": "Pure Storage",
+    "dropped": "asks for 15+ yrs (I have ~6)",
+    "first_seen": "2026-12-17",
+    "key": "purestorage|memberoftechnicalstaff|bangalore",
+    "title": "Member of Technical Staff"
   },
   "wd-adobe-R173252": {
     "company": "Adobe",

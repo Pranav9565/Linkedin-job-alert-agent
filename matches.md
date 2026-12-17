@@ -2,6 +2,30 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-17 17:07 IST — 2 new matches
+
+### New matches
+- **Software Dev Engineer III, Amazon Interactive Video Service (IVS)** — Amazon (US, CA, San Francisco) · score 10/10 · skills 5/14 (36%) · via careers site
+  https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Development Engineer II, EBS Snapshots** — Amazon (US, WA, Seattle) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots
+  Why it fits: C++, Distributed systems, Disaster recovery, Generative AI, domain: distributed
+
+### Below threshold
+- Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS — Amazon (IN, TS, Hyderabad) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 9 searches (skipped, retried first next run): skill search 'software engineer object storage S3' (India), Dell (Remote), SentinelOne (Remote), FlexTrade (India), Marvell (India), DDN (India), JPMorgan (United States), Adobe (United States), skill search 'senior software engineer' (India).
+- Stopped searching: used this run's 7-minute search time.
+- 271 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 10 of 99 slots (25 picked this run): Ciena, Commvault, DDN, FlexTrade, NetApp, Nutanix, SentinelOne, skill search · LinkedIn requests: 10 ok, 9 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 3, Salesforce 4, Amazon 75, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-17 06:54 IST — 1 new matches
 
 ### New matches

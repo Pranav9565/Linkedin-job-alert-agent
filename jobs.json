@@ -1491,9 +1491,9 @@
     "found_at": "2026-12-10T16:27:14.909009+05:30",
     "id": "4461124908",
     "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-11",
+    "posted": "2026-12-16",
     "region": "India",
-    "score": 5,
+    "score": 6,
     "skill_ratio": 0.07,
     "skills": [
       "Python"
@@ -2922,6 +2922,29 @@
     "title": "Senior Platform Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4481437774"
   },
+  "4481604176": {
+    "company": "Bentley Systems",
+    "company_slug": "bentley-systems",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4481604176",
+    "location": "Vilnius, Vilniaus, Lithuania",
+    "posted": "2026-12-17",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "C++ Engineer (Mid-level) 4D PRO",
+    "url": "https://www.linkedin.com/jobs/view/4481604176"
+  },
   "4481644688": {
     "company": "Flow Traders",
     "company_slug": "flow-traders",
@@ -4330,6 +4353,29 @@
     "status": "pending",
     "title": "Senior C/C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4486035084"
+  },
+  "4486048085": {
+    "company": "S&P Global",
+    "company_slug": "spglobal",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4486048085",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 3,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer, Backend Development (Python)",
+    "url": "https://www.linkedin.com/jobs/view/4486048085"
   },
   "4486172064": {
     "company": "Bazaarvoice",
@@ -6764,6 +6810,29 @@
     "status": "pending",
     "title": "Software Engineer II-Golang & Kubernetes",
     "url": "https://www.linkedin.com/jobs/view/4494403269"
+  },
+  "4494614900": {
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4494614900",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer - C++",
+    "url": "https://www.linkedin.com/jobs/view/4494614900"
   },
   "4494663567": {
     "company": "Atarus",
@@ -10991,6 +11060,27 @@
     "title": "Software Development Engineer - 3",
     "url": "https://www.linkedin.com/jobs/view/4500699688"
   },
+  "4500714368": {
+    "company": "Thermo Fisher Scientific",
+    "company_slug": "thermo-fisher-scientific",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4500714368",
+    "location": "Bengaluru East, Karnataka, India",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Engineer III, Software",
+    "url": "https://www.linkedin.com/jobs/view/4500714368"
+  },
   "4500734924": {
     "company": "Shuru",
     "company_slug": "shurutech",
@@ -12085,6 +12175,29 @@
     "title": "C++ Engineers | Low Latency Systems | Leading Trading Platform | Mumbai",
     "url": "https://www.linkedin.com/jobs/view/4501175305"
   },
+  "4501185359": {
+    "company": "Capace Software Private Limited",
+    "company_slug": "capace-software-private-limited",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4501185359",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Python Developer",
+    "url": "https://www.linkedin.com/jobs/view/4501185359"
+  },
   "4501215114": {
     "company": "moOngy",
     "company_slug": "moongy",
@@ -13153,6 +13266,98 @@
     "title": "AI-First Golang Developer (Microservices, PostgreSQL)",
     "url": "https://www.linkedin.com/jobs/view/4501593142"
   },
+  "4501647443": {
+    "company": "Soliton Technologies",
+    "company_slug": "solitontechnologies",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4501647443",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Project Engineer - C++",
+    "url": "https://www.linkedin.com/jobs/view/4501647443"
+  },
+  "4501656084": {
+    "company": "Siemens Healthineers",
+    "company_slug": "siemens-healthineers",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4501656084",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Developer - C++,Windows",
+    "url": "https://www.linkedin.com/jobs/view/4501656084"
+  },
+  "4501661703": {
+    "company": "Navtech",
+    "company_slug": "nav-technologies",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4501661703",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior C++ Developer",
+    "url": "https://www.linkedin.com/jobs/view/4501661703"
+  },
+  "4501681256": {
+    "company": "Aventior",
+    "company_slug": "aventior",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4501681256",
+    "location": "Pune District, Maharashtra, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Backend Engineer - Python",
+    "url": "https://www.linkedin.com/jobs/view/4501681256"
+  },
   "4501715819": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -13651,6 +13856,27 @@
     "title": "Senior Backend Engineer (Golang preferred)",
     "url": "https://www.linkedin.com/jobs/view/4502101868"
   },
+  "4502108433": {
+    "company": "Capital Numbers",
+    "company_slug": "capitalnumbers",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4502108433",
+    "location": "Gurugram, Haryana, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Backend Engineer – AI Platform",
+    "url": "https://www.linkedin.com/jobs/view/4502108433"
+  },
   "4502112000": {
     "company": "Google",
     "company_slug": "google",
@@ -13693,6 +13919,29 @@
     "title": "Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4502114723"
   },
+  "4502147649": {
+    "company": "Software Mind",
+    "company_slug": "software-mind",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4502147649",
+    "location": "San José, San Jose, Costa Rica",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior C++ Software Engineer — Real‑Time Graphics (Talent Pool)",
+    "url": "https://www.linkedin.com/jobs/view/4502147649"
+  },
   "4502169126": {
     "company": "Google",
     "company_slug": "google",
@@ -13713,6 +13962,29 @@
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4502169126"
+  },
+  "4502188863": {
+    "company": "GlobalLogic",
+    "company_slug": "globallogic",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4502188863",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Backend Engineer – Python IRC308672",
+    "url": "https://www.linkedin.com/jobs/view/4502188863"
   },
   "4502203337": {
     "company": "Cisco",
@@ -13886,6 +14158,52 @@
     "status": "pending",
     "title": "Software Engineer III - Python/Java/Django",
     "url": "https://www.linkedin.com/jobs/view/4502299996"
+  },
+  "4502345828": {
+    "company": "Ziya HealthTech Pvt Ltd",
+    "company_slug": "ziya-health-tech-pvt-ltd",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4502345828",
+    "location": "Ahmedabad, Gujarat, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 2,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Python Backend Developers",
+    "url": "https://www.linkedin.com/jobs/view/4502345828"
+  },
+  "4502365592": {
+    "company": "Expertrons Delhi",
+    "company_slug": "expertrons-delhi",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4502365592",
+    "location": "Greater Kolkata Area",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 2,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer(Python Django) - Kolkata",
+    "url": "https://www.linkedin.com/jobs/view/4502365592"
   },
   "4502601920": {
     "company": "JPMorganChase",
@@ -14351,6 +14669,29 @@
     "title": "Senior Software Developer - Golang",
     "url": "https://www.linkedin.com/jobs/view/4503077543"
   },
+  "4503084070": {
+    "company": "PayPal",
+    "company_slug": "paypal",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "4503084070",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer - Python",
+    "url": "https://www.linkedin.com/jobs/view/4503084070"
+  },
   "4503236739": {
     "company": "Fortinet",
     "company_slug": "fortinet",
@@ -14466,6 +14807,30 @@
     "status": "below",
     "title": "Software Development Engineer III, Amazon",
     "url": "https://www.amazon.jobs/en/jobs/10615121/software-development-engineer-iii-amazon"
+  },
+  "amzn-10615126": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon's International Seller Services (ISS) org is seeking a Software Development Engineer on a team working on transformative products and tools to help 3P Sellers. We are developing innovative products that leverage generative and agentic AI to transform workflows for Sellers and AMs. Our aim is to help 3P Sellers in every aspect to help sellers improve selection, grow and expand their business worldwide.\nKey job responsibilities\nYou will be a high performing software engineer, building internal tools and external solutions powered by cloud computing and generative AI for 3P Sellers. This role offers an opportunity to work at the forefront of agentic AI and distributed systems, building new products and services from the ground up and enhancing existing tools.\nA day in the life\nIn a typical day, you will be working with a team of engineers working on a variety of products ranging…",
+    "exp": "3+ yrs",
+    "extras": [],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "amzn-10615126",
+    "location": "IN, TS, Hyderabad",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+    "url": "https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss"
   },
   "amzn-10618709": {
     "company": "Amazon",
@@ -17320,6 +17685,36 @@
     "title": "Software Development Engineer II, AWS Invoicing",
     "url": "https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing"
   },
+  "amzn-10630424": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "If solving complex distributed systems problems at massive scale excites you, EBS Snapshots is the place to do it. Our team builds and operates one of the largest distributed storage systems at AWS — infrastructure that is foundational to how AWS runs. EC2 instance launches, cross-region disaster recovery, and backup workflows across AWS all depend on what we build.\nWe're looking for a Software Development Engineer to help us design, build, and operate the systems behind EBS Snapshots — from control plane APIs and large-scale data movement to storage lifecycle management. You'll tackle challenges involving consistency at scale, cross-region data operations, and building services that millions of customers rely on every day.\nWe operate infrastructure in the critical path for AWS and regularly collaborate across organizational boundaries to deliver for customers. If you want your…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Backup & data protection",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "amzn-10630424",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Distributed systems",
+      "Disaster recovery",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Development Engineer II, EBS Snapshots",
+    "url": "https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots"
+  },
   "amzn-10630447": {
     "company": "Amazon",
     "company_slug": "",
@@ -18011,6 +18406,36 @@
     "status": "below",
     "title": "Software Development Engineer, Amazon Leo",
     "url": "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
+  },
+  "amzn-10631666": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "Amazon Interactive Video Service (Amazon IVS) is AWS's fully managed live streaming service, built on the same battle-tested technology that powers Twitch and trusted by thousands of enterprises across gaming, social, live commerce, sports, and entertainment.\nOur mission: enable developers to build communities around live video. We handle everything from ingest to processing to delivery at global scale, so developers can focus on creating interactive, engaging live experiences for their audiences. Whether you're streaming to tens of millions of concurrent viewers or just getting started, Amazon IVS removes the complexity so developers can move fast.\nAs a Software Dev Engineer III on Amazon IVS’ Real Time Video team, you will design and build the systems that power real-time and sub-second video distribution at massive scale. You will work deep in the stack to ensure low-latency,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T17:07:54.832161+05:30",
+    "id": "amzn-10631666",
+    "location": "US, CA, San Francisco",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Dev Engineer III, Amazon Interactive Video Service (IVS)",
+    "url": "https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
