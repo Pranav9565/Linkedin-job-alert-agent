@@ -1055,6 +1055,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, EU INTech PGX"
   },
+  "amzn-10626887": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineerawselasticdisasterrecovery|us",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Elastic Disaster Recovery"
+  },
   "amzn-10626978": {
     "company": "Amazon",
     "first_seen": "2026-12-12",
@@ -1413,6 +1422,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)"
   },
+  "amzn-10630277": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|seniorsoftwareengineerleointelligencetechnologies|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Leo Intelligence Technologies"
+  },
   "amzn-10630286": {
     "company": "Amazon",
     "first_seen": "2026-12-16",
@@ -1440,12 +1458,30 @@
     "source": "careers site",
     "title": "Software Development Engineer II, AWS Invoicing"
   },
+  "amzn-10630447": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|seniorsoftwaredevelopmentengineerroute53route53|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer - Route 53, Route 53"
+  },
   "amzn-10630456": {
     "company": "Amazon",
     "dropped": "asks for 8+ yrs (I have ~6)",
     "first_seen": "2026-12-16",
     "key": "amazon|seniorsoftwaredevelopmentengineeragiamazonknowledgegraphakgruntime|us",
     "title": "Senior Software Development Engineer, AGI, Amazon Knowledge Graph - AKG Runtime"
+  },
+  "amzn-10630465": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineerkiro|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Kiro"
   },
   "amzn-10630477": {
     "company": "Amazon",
@@ -1491,6 +1527,186 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Dev Engineer II – AMZ004768"
+  },
+  "amzn-10630886": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineernetworkoperations|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Network Operations"
+  },
+  "amzn-10630911": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|srsoftwaredevelopmentengineerleoautopilot|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer, Leo Autopilot"
+  },
+  "amzn-10630913": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineerleoautopilot|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Leo Autopilot"
+  },
+  "amzn-10630957": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineerinformationgroundingservices|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer,  Information Grounding Services"
+  },
+  "amzn-10630963": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineerknowledgegraphsagiinformationandmultimodalaiexperience|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience"
+  },
+  "amzn-10631040": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevengineer2amazontalentevaluation|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Dev Engineer - 2, Amazon Talent Evaluation"
+  },
+  "amzn-10631062": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevengineeriiamz10563916|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer II - AMZ10563916"
+  },
+  "amzn-10631074": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeriionroadexecution|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, On Road Execution"
+  },
+  "amzn-10631343": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeradvertisingtrustadvertisingtrusttech|in",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech"
+  },
+  "amzn-10631345": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeriinetworkoperations|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Network Operations"
+  },
+  "amzn-10631373": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|sdeiifinx|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "SDE II, FinX"
+  },
+  "amzn-10631374": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeriifinx|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, FinX"
+  },
+  "amzn-10631451": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeralexapersonalagent|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Alexa Personal Agent"
+  },
+  "amzn-10631454": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|srsoftwaredevelopmentengineeralexapersonalagents|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer, Alexa Personal Agents"
+  },
+  "amzn-10631455": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|seniorsoftwaredevelopmentengineeralexapersonalagents|us",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Alexa Personal Agents"
+  },
+  "amzn-10631458": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwareengineertestiialexapersonalagents|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineer Test, II, Alexa Personal Agents"
+  },
+  "amzn-10631460": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeralexapersonalagents|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Alexa Personal Agents"
+  },
+  "amzn-10631516": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeramazonquick|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Quick"
+  },
+  "amzn-10631548": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|seniorsoftwaredevelopmentengineeramazonleo|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Amazon Leo"
+  },
+  "amzn-10631549": {
+    "company": "Amazon",
+    "first_seen": "2026-12-17",
+    "key": "amazon|softwaredevelopmentengineeramazonleo|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Leo"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
@@ -1604,6 +1820,13 @@
     "first_seen": "2026-12-10",
     "key": "salesforce|seniorsoftwareengineerdatainfrastructure|californiasanfrancisco",
     "title": "Senior Software Engineer, Data Infrastructure"
+  },
+  "wd-salesforce-JR365753": {
+    "company": "Salesforce",
+    "dropped": "asks for 12+ yrs (I have ~6)",
+    "first_seen": "2026-12-17",
+    "key": "salesforce|softwareengineersmts|newyorknewyork",
+    "title": "Software Engineer SMTS"
   },
   "wd-salesforce-JR368588": {
     "company": "Salesforce",

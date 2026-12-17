@@ -1,17 +1,17 @@
 {
   "careers_last": {
     "Adobe": "2026-12-14T21:54:01.707807+05:30",
-    "Amazon": "2026-12-16T21:26:11.768058+05:30",
-    "Atto Trading": "2026-12-16T21:26:11.768058+05:30",
-    "Cloudflare": "2026-12-16T21:26:11.768058+05:30",
-    "Datadog": "2026-12-16T21:26:11.768058+05:30",
-    "Pure Storage": "2026-12-16T21:26:11.768058+05:30",
-    "Rubrik": "2026-12-16T21:26:11.768058+05:30",
-    "Salesforce": "2026-12-16T21:26:11.768058+05:30"
+    "Amazon": "2026-12-17T06:54:03.170117+05:30",
+    "Atto Trading": "2026-12-17T06:54:03.170117+05:30",
+    "Cloudflare": "2026-12-17T06:54:03.170117+05:30",
+    "Datadog": "2026-12-17T06:54:03.170117+05:30",
+    "Pure Storage": "2026-12-17T06:54:03.170117+05:30",
+    "Rubrik": "2026-12-17T06:54:03.170117+05:30",
+    "Salesforce": "2026-12-17T06:54:03.170117+05:30"
   },
   "company_last_match": {
     "adobe": "2026-12-14",
-    "amazon": "2026-12-15",
+    "amazon": "2026-12-17",
     "attotrading": "2026-12-12",
     "ciena": "2026-12-10",
     "cisco": "2026-12-11",
@@ -23,14 +23,14 @@
   },
   "feed_detect_last": {
     "Atto Trading": "2026-12-12",
-    "Ciena": "2026-12-10",
+    "Ciena": "2026-12-17",
     "Cisco": "2026-12-11",
     "Ericsson": "2026-12-12",
     "Hitachi Vantara": "2026-12-17",
     "ICE": "2026-12-17",
     "Tardis Group": "2026-12-17"
   },
-  "last_run_at": "2026-12-17T01:56:05.488975+05:30",
+  "last_run_at": "2026-12-17T06:54:03.170117+05:30",
   "last_searched": {
     "*skills*|C++ developer|India": "2026-12-16T10:13:59.433134+05:30",
     "*skills*|C++ developer|Remote": "2026-12-16T21:26:11.768058+05:30",
@@ -47,7 +47,7 @@
     "*skills*|senior C++ engineer|India": "2026-12-16T13:17:27.760687+05:30",
     "*skills*|senior C++ engineer|Remote": "2026-12-16T21:26:11.768058+05:30",
     "*skills*|senior software engineer|India": "2026-12-15T13:07:20.387140+05:30",
-    "*skills*|senior software engineer|Remote": "2026-12-14T01:23:37.139738+05:30",
+    "*skills*|senior software engineer|Remote": "2026-12-17T06:54:03.170117+05:30",
     "*skills*|software engineer C++ Linux|India": "2026-12-17T01:56:05.488975+05:30",
     "*skills*|software engineer C++ Linux|Remote": "2026-12-16T10:13:59.433134+05:30",
     "*skills*|software engineer distributed systems|India": "2026-12-16T10:13:59.433134+05:30",
@@ -66,7 +66,7 @@
     "Adobe|software engineer|Remote": "2026-12-15T13:07:20.387140+05:30",
     "Adobe|software engineer|United States": "2026-12-15T13:07:20.387140+05:30",
     "Autodesk|software engineer|India": "2026-12-16T10:13:59.433134+05:30",
-    "Autodesk|software engineer|Remote": "2026-12-14T21:54:01.707807+05:30",
+    "Autodesk|software engineer|Remote": "2026-12-17T06:54:03.170117+05:30",
     "Autodesk|software engineer|United States": "2026-12-16T21:26:11.768058+05:30",
     "Ciena|software engineer|India": "2026-12-16T13:17:27.760687+05:30",
     "Ciena|software engineer|Remote": "2026-12-14T21:54:01.707807+05:30",
@@ -83,7 +83,7 @@
     "Dell|software engineer|United States": "2026-12-16T21:26:11.768058+05:30",
     "EPAM Systems|software engineer|India": "2026-12-16T13:17:27.760687+05:30",
     "EPAM Systems|software engineer|Remote": "2026-12-16T13:17:27.760687+05:30",
-    "EPAM Systems|software engineer|United States": "2026-12-12T02:12:13.814130+05:30",
+    "EPAM Systems|software engineer|United States": "2026-12-17T06:54:03.170117+05:30",
     "Ericsson|software engineer|India": "2026-12-16T21:26:11.768058+05:30",
     "Ericsson|software engineer|Remote": "2026-12-17T01:56:05.488975+05:30",
     "FlexTrade|software engineer|India": "2026-12-15T13:07:20.387140+05:30",
@@ -93,9 +93,9 @@
     "Fortinet|software engineer|Remote": "2026-12-16T10:13:59.433134+05:30",
     "Fortinet|software engineer|United States": "2026-12-17T01:56:05.488975+05:30",
     "Google|software engineer|India": "2026-12-16T13:17:27.760687+05:30",
-    "Google|software engineer|Remote": "2026-12-13T07:28:57.891629+05:30",
+    "Google|software engineer|Remote": "2026-12-17T06:54:03.170117+05:30",
     "Google|software engineer|United States": "2026-12-15T18:32:47.368939+05:30",
-    "Hitachi Vantara|software engineer|India": "2026-12-14T01:23:37.139738+05:30",
+    "Hitachi Vantara|software engineer|India": "2026-12-17T06:54:03.170117+05:30",
     "Hitachi Vantara|software engineer|Remote": "2026-12-16T10:13:59.433134+05:30",
     "ICE|software engineer|India": "2026-12-16T13:17:27.760687+05:30",
     "ICE|software engineer|Remote": "2026-12-16T21:26:11.768058+05:30",
@@ -126,11 +126,11 @@
     "SentinelOne|software engineer|India": "2026-12-14T21:54:01.707807+05:30",
     "SentinelOne|software engineer|Remote": "2026-12-15T13:07:20.387140+05:30",
     "SentinelOne|software engineer|United States": "2026-12-15T18:32:47.368939+05:30",
-    "SonicWall|software engineer|India": "2026-12-14T21:54:01.707807+05:30",
+    "SonicWall|software engineer|India": "2026-12-17T06:54:03.170117+05:30",
     "SonicWall|software engineer|Remote": "2026-12-16T21:26:11.768058+05:30",
     "SonicWall|software engineer|United States": "2026-12-16T10:13:59.433134+05:30",
     "Tardis Group|software engineer|India": "2026-12-14T21:54:01.707807+05:30",
-    "Tardis Group|software engineer|Remote": "2026-12-14T21:54:01.707807+05:30"
+    "Tardis Group|software engineer|Remote": "2026-12-17T06:54:03.170117+05:30"
   },
   "pending": {
     "4132361741": {
@@ -171,6 +171,25 @@
       "skills_label": "skills 1/14 (7%)",
       "source": "skill search",
       "title": "Backend Engineer - Distributed Systems (India)"
+    },
+    "4320959215": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4320959215",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-16",
+      "posted_text": "12 hours ago",
+      "reasons": [
+        "domain: cloud"
+      ],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Engineer III, Full Stack, Google Cloud"
     },
     "4365584225": {
       "company": "Google",
@@ -1173,6 +1192,44 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Software Engineer III (Java Full Stack)"
+    },
+    "4477570675": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4477570675",
+      "location": "Sunnyvale, CA",
+      "posted": "2026-12-16",
+      "posted_text": "13 hours ago",
+      "reasons": [
+        "domain: infrastructure"
+      ],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Software Engineer, Infrastructure, Google Cloud AI"
+    },
+    "4477570676": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4477570676",
+      "location": "Kirkland, WA",
+      "posted": "2026-12-16",
+      "posted_text": "13 hours ago",
+      "reasons": [
+        "domain: infrastructure"
+      ],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Software Engineer, Infrastructure, Google Cloud AI"
     },
     "4477888580": {
       "company": "Sentry",
@@ -4218,6 +4275,93 @@
       "source": "skill search",
       "title": "Software Engineer II"
     },
+    "4501806532": {
+      "company": "Autodesk",
+      "company_slug": "autodesk",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4501806532",
+      "location": "Oslo, Oslo, Norway",
+      "posted": "2026-12-15",
+      "posted_text": "1 day ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 2,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Full-stack Software Engineer (Product)"
+    },
+    "4501809340": {
+      "company": "Autodesk",
+      "company_slug": "autodesk",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4501809340",
+      "location": "Oslo, Oslo, Norway",
+      "posted": "2026-12-15",
+      "posted_text": "1 day ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 2,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Full-Stack Software Engineer (Systems)"
+    },
+    "4501814175": {
+      "company": "Autodesk",
+      "company_slug": "autodesk",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4501814175",
+      "location": "Oslo, Oslo, Norway",
+      "posted": "2026-12-15",
+      "posted_text": "1 day ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 2,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Full-stack Software Engineer (Product)"
+    },
+    "4501817039": {
+      "company": "Autodesk",
+      "company_slug": "autodesk",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4501817039",
+      "location": "Oslo, Oslo, Norway",
+      "posted": "2026-12-15",
+      "posted_text": "1 day ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 2,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Full-Stack Software Engineer (Systems)"
+    },
+    "4501851478": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4501851478",
+      "location": "Kirkland, WA",
+      "posted": "2026-12-15",
+      "posted_text": "1 day ago",
+      "reasons": [
+        "domain: infrastructure"
+      ],
+      "region": "Remote",
+      "score": 4,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Engineer III, Infrastructure, Google Cloud Data Management"
+    },
     "4501895751": {
       "company": "Dell Technologies",
       "company_slug": "delltechnologies",
@@ -4453,6 +4597,25 @@
       "source": "skill search",
       "title": "Senior Backend Engineer (Golang preferred)"
     },
+    "4502112000": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4502112000",
+      "location": "Seattle, WA",
+      "posted": "2026-12-16",
+      "posted_text": "17 hours ago",
+      "reasons": [
+        "domain: infrastructure"
+      ],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
+    },
     "4502114723": {
       "company": "Ericsson",
       "company_slug": "ericsson",
@@ -4469,6 +4632,23 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Software Developer"
+    },
+    "4502169126": {
+      "company": "Google",
+      "company_slug": "google",
+      "extras": [],
+      "found_at": "2026-12-17T06:54:03.170117+05:30",
+      "id": "4502169126",
+      "location": "Austin, TX",
+      "posted": "2026-12-16",
+      "posted_text": "8 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 3,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "watched company",
+      "title": "Senior Software Engineer"
     },
     "4502203337": {
       "company": "Cisco",

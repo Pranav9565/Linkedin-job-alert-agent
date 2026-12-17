@@ -89,6 +89,27 @@
     "title": "Software Engineer, Ray Core",
     "url": "https://www.linkedin.com/jobs/view/4308798292"
   },
+  "4320959215": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4320959215",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Full Stack, Google Cloud",
+    "url": "https://www.linkedin.com/jobs/view/4320959215"
+  },
   "4361803888": {
     "company": "UST",
     "company_slug": "ustglobal",
@@ -2638,6 +2659,48 @@
     "status": "pending",
     "title": "Senior Backend Engineer",
     "url": "https://www.linkedin.com/jobs/view/4477442615"
+  },
+  "4477570675": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4477570675",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud AI",
+    "url": "https://www.linkedin.com/jobs/view/4477570675"
+  },
+  "4477570676": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4477570676",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud AI",
+    "url": "https://www.linkedin.com/jobs/view/4477570676"
   },
   "4477826957": {
     "company": "Amazon Web Services (AWS)",
@@ -13198,6 +13261,111 @@
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4501786979"
   },
+  "4501806532": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4501806532",
+    "location": "Oslo, Oslo, Norway",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Full-stack Software Engineer (Product)",
+    "url": "https://www.linkedin.com/jobs/view/4501806532"
+  },
+  "4501809340": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4501809340",
+    "location": "Oslo, Oslo, Norway",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Full-Stack Software Engineer (Systems)",
+    "url": "https://www.linkedin.com/jobs/view/4501809340"
+  },
+  "4501814175": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4501814175",
+    "location": "Oslo, Oslo, Norway",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Full-stack Software Engineer (Product)",
+    "url": "https://www.linkedin.com/jobs/view/4501814175"
+  },
+  "4501817039": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4501817039",
+    "location": "Oslo, Oslo, Norway",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Full-Stack Software Engineer (Systems)",
+    "url": "https://www.linkedin.com/jobs/view/4501817039"
+  },
+  "4501851478": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4501851478",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Data Management",
+    "url": "https://www.linkedin.com/jobs/view/4501851478"
+  },
   "4501895751": {
     "company": "Dell Technologies",
     "company_slug": "delltechnologies",
@@ -13483,6 +13651,27 @@
     "title": "Senior Backend Engineer (Golang preferred)",
     "url": "https://www.linkedin.com/jobs/view/4502101868"
   },
+  "4502112000": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4502112000",
+    "location": "Seattle, WA",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Platforms",
+    "url": "https://www.linkedin.com/jobs/view/4502112000"
+  },
   "4502114723": {
     "company": "Ericsson",
     "company_slug": "ericsson",
@@ -13503,6 +13692,27 @@
     "status": "pending",
     "title": "Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4502114723"
+  },
+  "4502169126": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "4502169126",
+    "location": "Austin, TX",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4502169126"
   },
   "4502203337": {
     "company": "Cisco",
@@ -15996,6 +16206,36 @@
     "title": "Software Development Engineer II, EU INTech PGX",
     "url": "https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx"
   },
+  "amzn-10626887": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "disaster recovery",
+    "excerpt": "AWS Elastic Disaster Recovery (DRS) is a disaster recovery service provided by AWS that enables organizations to minimize downtime and data loss with fast, reliable recovery of on-premises and cloud-based applications. DRS uses cost-effective AWS resources to maintain an up-to-date copy of source servers on AWS, allowing for point-in-time recovery and failback to the primary site after an issue is resolved.\nWe are looking for passionate software developers to join out team and help to solve a challenging set of problems in a space packed full of opportunities. In this role, you will participate in the full life cycle of AWS services including requirements definition, software design, implementation and ownership of the product.\nThe ideal candidate will be enthusiastic with working on mission critical applications that operate at scale. They will also be passionate about technology and…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10626887",
+    "location": "US, CA, Santa Clara",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Distributed systems",
+      "High availability",
+      "Disaster recovery"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Development Engineer, AWS Elastic Disaster Recovery",
+    "url": "https://www.amazon.jobs/en/jobs/10626887/software-development-engineer-aws-elastic-disaster-recovery"
+  },
   "amzn-10626978": {
     "company": "Amazon",
     "company_slug": "",
@@ -16982,6 +17222,29 @@
     "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)",
     "url": "https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact"
   },
+  "amzn-10630277": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "Help factory engineers resolve satellite hardware issues and stop them from coming back. As a Senior Software Development Engineer, you'll lead the evolution of a production AI system that supports non-conformance decisions, turn patterns in quality and test data into upstream fixes, and then extend that work to root cause analysis of issues found in orbit.\nExport Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.\nKey job responsibilities\n- Own the technical direction of a production AI system that helps factory engineers diagnose and resolve non-conformances: Architecture, roadmap, AWS infrastructure, on-call, design reviews, and mentoring the engineers who build it with you\n- Improve the…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630277",
+    "location": "US, WA, Bellevue",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer, Leo Intelligence Technologies",
+    "url": "https://www.amazon.jobs/en/jobs/10630277/senior-software-engineer-leo-intelligence-technologies"
+  },
   "amzn-10630286": {
     "company": "Amazon",
     "company_slug": "",
@@ -17056,6 +17319,59 @@
     "status": "below",
     "title": "Software Development Engineer II, AWS Invoicing",
     "url": "https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing"
+  },
+  "amzn-10630447": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.\nYou’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630447",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer - Route 53, Route 53",
+    "url": "https://www.amazon.jobs/en/jobs/10630447/senior-software-development-engineer-route-53-route-53"
+  },
+  "amzn-10630465": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "The future of software development is agentic. AWS is building Kiro — a frontier AI coding agent that tackles development tasks end-to-end, retains context across complex workflows, and continuously learns from its work. Kiro is already transforming how developers build and maintain software, and we're just getting started.\nWe're looking for engineers who want to shape this transformation. You'll work alongside exceptional talent solving novel problems at the intersection of AI and software engineering. The challenges are unique: orchestrating AI workflows across dozens of models, building context systems that make every interaction smarter than the last, and scaling it all to meet AWS's exacting standards for reliability and security.\nYour impact will be immediate and visible. You'll ship features that directly improve how developers work — from launching new models in hours, to…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630465",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Distributed systems"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Kiro",
+    "url": "https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro"
   },
   "amzn-10630477": {
     "company": "Amazon",
@@ -17180,6 +17496,521 @@
     "status": "below",
     "title": "Software Dev Engineer II – AMZ004768",
     "url": "https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768"
+  },
+  "amzn-10630886": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Are you passionate about building software that makes a meaningful difference for millions of customers? We are looking for a Software Development Engineer to join our team at Amazon and help design, build, and operate systems that solve real-world problems at scale. In this role, you will contribute across the full software development lifecycle—from understanding customer needs and defining solutions to writing high-quality code, deploying services, and ensuring operational excellence. You will work alongside talented engineers in a collaborative environment where your ideas matter, your code ships, and your impact is felt by customers every day. If you are a self-starter who enjoys tackling complex technical challenges and continuously improving the systems you work on, we would love to hear from you.\nExport Control Requirement: Due to applicable export control laws and regulations,…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630886",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Network Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations"
+  },
+  "amzn-10630911": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon Leo is an initiative to increase global broadband access through a constellation of 3,236 satellites in low Earth orbit (LEO). Its mission is to bring fast, affordable broadband to unserved and underserved communities around the world. Amazon Leo will help close the digital divide by delivering fast, affordable broadband to a wide range of customers, including consumers, businesses, government agencies, and other organizations operating in places without reliable connectivity.\nExport Control Requirement:\nDue to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.\nKey job responsibilities\n- Work with our peer teams and customers to design suitable software systems to fulfill the mission needs.\n- Develop cloud native…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630911",
+    "location": "US, TX, Austin",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Software Development Engineer, Leo Autopilot",
+    "url": "https://www.amazon.jobs/en/jobs/10630911/sr-software-development-engineer-leo-autopilot"
+  },
+  "amzn-10630913": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon Leo is an initiative to increase global broadband access through a constellation of 3,236 satellites in low Earth orbit (LEO). Its mission is to bring fast, affordable broadband to unserved and underserved communities around the world. Amazon Leo will help close the digital divide by delivering fast, affordable broadband to a wide range of customers, including consumers, businesses, government agencies, and other organizations operating in places without reliable connectivity.\nExport Control Requirement:\nDue to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.\nKey job responsibilities\n- Work with our peer teams and customers to design suitable software systems to fulfill the mission needs.\n- Develop cloud native…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630913",
+    "location": "US, TX, Austin",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Leo Autopilot",
+    "url": "https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot"
+  },
+  "amzn-10630957": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Do you want to be part of the AGI organization and help build innovative applications leveraging the state of the art generative AI? Are you passionate about building scalable web services utilizing large language models? Do you believe that complex tasks can be achieved in an intuitive way?\nBuild a scalable search product that provides grounding evidence to multiple internal and AWS experiences. Grounding large language models (LLMs) ensures that their interactions with users are informed, relevant, consistent, and trustworthy. It ensures accuracy and relevance by providing context-specific responses and mitigating the risk of generating false information through techniques like Retrieval-Augmented Generation (RAG). Grounding allows LLMs to adapt to rapid information changes without constant retraining, maintaining up-to-date and reliable outputs. This is accomplished by linking the…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630957",
+    "location": "US, CA, Santa Barbara",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer,  Information Grounding Services",
+    "url": "https://www.amazon.jobs/en/jobs/10630957/software-development-engineer-information-grounding-services"
+  },
+  "amzn-10630963": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Amazon's AGI IMAX organization builds the grounding services that give AI agents and assistants accurate and current knowledge of the world. Our grounding service and underlying information retrieval systems power AWS grounding products such as the Web Search Tool and Web Answer in Amazon Bedrock AgentCore, as well as Alexa+ and other Amazon products, for millions of customers. We are rapidly expanding these services globally and improving each layer of our technology stack across all languages and locations used by our customers.\nWithin AGI IMAX organization, the Amazon Knowledge Graph (AKG) provides a single, shared view of real-world entities: products, organizations, people, places, creative works, events, and more. Our team grows that graph by extracting structured knowledge from the open web and writing it into AKG at production quality. We are looking for a Software Development…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10630963",
+    "location": "US, CA, Sunnyvale",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience",
+    "url": "https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience"
+  },
+  "amzn-10631040": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Are you looking to build software that shapes how Amazon recognizes and develops its people? We are searching for a Software Development Engineer II to design, build, and operate the systems behind Amazon's talent evaluation process, which managers, HRBPs, and leaders use to evaluate hundreds of thousands of employees in every talent cycle. In this role, you will own features end to end, from design through production. You will make sound technical trade-offs and deliver solutions that are reliable, secure, and easy to maintain. If you are a collaborative, curious engineer who enjoys ambiguous problems and high-visibility launches, we want to hear from you.\nThe Talent Evaluation team within Amazon's Talent Solutions organization owns the employee rating systems of Amazon's talent cycle. That includes the services that store and serve evaluation data and the manager and HRBP experiences…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631040",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Dev Engineer - 2, Amazon Talent Evaluation",
+    "url": "https://www.amazon.jobs/en/jobs/10631040/software-dev-engineer-2-amazon-talent-evaluation"
+  },
+  "amzn-10631062": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "MULTIPLE POSITIONS AVAILABLE\nEmployer: AMAZON.COM SERVICES LLC\nOffered Position: Software Dev Engineer II\nJob Location: Nashville, Tennessee\nJob Number: AMZ10563916\nPosition Responsibilities:\nDesign, develop, implement, test, and document embedded or distributed software applications, tools, systems and services. Translate functional requirements into robust, efficient, supportable solutions that work well within the overall system architecture. Participate in the full development cycle, end-to-end, from design, implementation, and testing to documentation, delivery and maintenance. Produce comprehensive, usable software documentation. Evaluate and make decisions around the use of new or existing software products and tools. Mentor junior development engineers.\nPosition Requirements:\nBachelor's degree or foreign equivalent degree in Computer Science, Engineering, Mathematics, or a…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631062",
+    "location": "US, TN, Nashville",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Dev Engineer II - AMZ10563916",
+    "url": "https://www.amazon.jobs/en/jobs/10631062/software-dev-engineer-ii-amz10563916"
+  },
+  "amzn-10631074": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Own the backend that puts 10+ billion packages a year into customers' hands. On-Road Execution (ORE) builds the Tier-1 services that manage the real-time execution state of every Amazon delivery driver's itinerary — the critical link between route planning, station operations, and the Rabbit app.\nWe're looking for a backend engineer who wants hard distributed-systems problems at massive scale, with real ownership and end-to-end autonomy. In this role you'll:\n- Design and operate Tier-1 services at up to 99.95% uptime, absorbing 2-3X traffic during peak\n- Help stand up a brand-new Tier-1 service from the ground up\n- Drive a live architecture migration and re-architect our enrichment platform to an event-driven model\n- Power Amazon's fastest delivery programs — same-day, ultra-fast, and 15-30 minute deliveries\n- Work in a GenAI-forward team where AI tooling is part of how every engineer…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Security hardening (STIG/FIPS)",
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631074",
+    "location": "US, WA, Bellevue",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer II, On Road Execution",
+    "url": "https://www.amazon.jobs/en/jobs/10631074/software-development-engineer-ii-on-road-execution"
+  },
+  "amzn-10631343": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Have you ever been shown an irrelevant ad? How about and an embarrassing one with a child or parent watching? Here, you can help us be part of Amazon's solution to ensuring you and millions of customer like you never face this. Here, you can help us make a world wide impact on the Amazon Advertising experience. Amazon is investing heavily in building a world class advertising business and we are building a new team responsible for ensuring that the ads served to customers meet the same high quality bar that you've come to love and trust.\nWe're looking for candidates to join us as full-time Software Development Engineers in our friendly team in Bengaluru. You will work as part of an agile team to help drive automation of ad moderation, quality, and content checks world wide. As an engineer, you will be involved in the full software development lifecycle from idea generation to delivery…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631343",
+    "location": "IN, KA, Bengaluru",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech",
+    "url": "https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech"
+  },
+  "amzn-10631345": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Are you passionate about building software that makes a meaningful difference for millions of customers? We are looking for a Software Development Engineer to join our team at Amazon and help design, build, and operate systems that solve real-world problems at scale. In this role, you will contribute across the full software development lifecycle—from understanding customer needs and defining solutions to writing high-quality code, deploying services, and ensuring operational excellence. You will work alongside talented engineers in a collaborative environment where your ideas matter, your code ships, and your impact is felt by customers every day. If you are a self-starter who enjoys tackling complex technical challenges and continuously improving the systems you work on, we would love to hear from you.\nExport Control Requirement:\nDue to applicable export control laws and regulations,…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631345",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer II, Network Operations",
+    "url": "https://www.amazon.jobs/en/jobs/10631345/software-development-engineer-ii-network-operations"
+  },
+  "amzn-10631373": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "We’re on the lookout for the curious, those who think big and want to define the world of tomorrow. At Amazon, you will grow into the high impact person you know you’re ready to be. Every day will be filled with exciting new challenges, developing new skills, and achieving personal growth. How often can you say that your work changes the world? At Amazon, you’ll say it often. Join us and define tomorrow.\nDo you want to solve business challenges through innovative technology? Do you enjoy working on scalable services technology in a team environment? Do you like working on industry-defining projects that move the needle?\nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. The focus we have on our customers is why we are one of the world’s most beloved brands – customer obsession is part of our company DNA. Our Software Development Engineers…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631373",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "SDE II, FinX",
+    "url": "https://www.amazon.jobs/en/jobs/10631373/sde-ii-finx"
+  },
+  "amzn-10631374": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Are you passionate about building software that makes a meaningful difference for millions of customers? As a Software Development Engineer II at Amazon, you will design, build, and deliver features across the full software development lifecycle. You will tackle complex technical challenges, contribute clean and maintainable code, and collaborate with talented engineers to create solutions that scale. This is an opportunity to grow your craft, mentor fellow engineers, and shape the systems that power customer experiences at Amazon. If you are a curious, self-starter engineer who thrives on solving real problems and continuously improving, we want to hear from you.\nKey job responsibilities\n- Design and implement software solutions that address complex problems, balancing scalability, maintainability, and performance to deliver high-quality customer experiences.\n- Contribute across the…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631374",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer II, FinX",
+    "url": "https://www.amazon.jobs/en/jobs/10631374/software-development-engineer-ii-finx"
+  },
+  "amzn-10631451": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "The Amazon Devices Software & Services team is looking for a Software Development Engineer to join a high-velocity, specialized team. This is not a traditional framework or infrastructure role - we are building a new groundbreaking customer experience that will define how millions of users worldwide interact with their technology - making it more proactive, intuitive, and invisible.\nWe’re building the systems that put AI into production — the runtime, services, and tooling that turn large language models and autonomous agents into reliable, safe, scalable products. As a Software Development Engineer II, you’ll design and ship core software in this stack: model and tool integrations, the agent execution loop, evaluation and quality pipelines, and the APIs that product teams build on. You’ll own meaningful components end to end, make real design decisions, and write production code that…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631451",
+    "location": "US, CA, Irvine",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Alexa Personal Agent",
+    "url": "https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent"
+  },
+  "amzn-10631454": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Build the systems behind the next generation of AI-powered experiences. Join Amazon as a Senior Software Development Engineer and help shape AI-native software development through hands-on engineering and technical leadership.\nIn Amazon Devices Software and Services, you will lead the design and delivery of systems that connect agentic AI capabilities, applications, and cloud services. You will turn customer problems into technical approaches, make difficult architecture tradeoffs, and write production code for critical components. Your ownership will span multiple features and their dependencies, from early experiments through launch and operations.\nAI-native development is central to how we work. You will use coding agents directly, develop practical ways for engineers and agents to collaborate, and help the team adopt approaches that improve delivery and quality. You will bring…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631454",
+    "location": "US, CA, Irvine",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Software Development Engineer, Alexa Personal Agents",
+    "url": "https://www.amazon.jobs/en/jobs/10631454/sr-software-development-engineer-alexa-personal-agents"
+  },
+  "amzn-10631455": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "Are you looking for your next challenge in software engineering — one where you can shape the technical direction of systems that serve customers at massive scale? We are looking for a Software Development Engineer III to join our team at Amazon. In this role, you will lead the design and delivery of software systems that span the full development lifecycle, from defining product strategy to implementation, deployment, and maintenance. You will tackle problems where the technology path is not yet defined, balancing competing constraints to build solutions that are extensible, performant, and secure. Your technical judgment and collaborative approach will directly influence your team's architecture and long-term roadmap, and your contributions will set the standard for engineering quality across the team.\nKey job responsibilities\n- Lead technical design for significant product areas…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631455",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer, Alexa Personal Agents",
+    "url": "https://www.amazon.jobs/en/jobs/10631455/senior-software-development-engineer-alexa-personal-agents"
+  },
+  "amzn-10631458": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Build the software that makes the next generation of AI-powered experiences reliable. Help shape AI-native development at Amazon by creating the testing and evaluation systems that engineers and AI coding agents use to build and ship with confidence.\nAmazon Devices Software and Services is seeking a Software Development Engineer in Test II to build reusable frameworks, tools, and automation for applications, cloud services, and agentic AI systems. You will own the design, implementation, and delivery of testing solutions for significant product areas, working with software engineers, quality assurance engineers, and applied scientists to prevent defects and make complex behavior measurable.\nThis is a hands-on software engineering role. You will write maintainable code, improve product testability, and bring reliable feedback into development workflows. You will also use AI coding tools…",
+    "exp": "1+ yrs",
+    "extras": [
+      "Security hardening (STIG/FIPS)",
+      "Unit testing (GTest/Pytest)"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631458",
+    "location": "US, CA, Irvine",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Linux"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Engineer Test, II, Alexa Personal Agents",
+    "url": "https://www.amazon.jobs/en/jobs/10631458/software-engineer-test-ii-alexa-personal-agents"
+  },
+  "amzn-10631460": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "The Amazon Devices Software & Services team is looking for a Software Development Engineer to join a high-velocity, specialized team. This is not a traditional framework or infrastructure role - we are building a new groundbreaking customer experience that will define how millions of users worldwide interact with their technology - making it more proactive, intuitive, and invisible.\nWe’re building the systems that put AI into production — the runtime, services, and tooling that turn large language models and autonomous agents into reliable, safe, scalable products. As a Software Development Engineer II, you’ll design and ship core software in this stack: model and tool integrations, the agent execution loop, evaluation and quality pipelines, and the APIs that product teams build on. You’ll own meaningful components end to end, make real design decisions, and write production code that…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631460",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Alexa Personal Agents",
+    "url": "https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents"
+  },
+  "amzn-10631516": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "Generative AI is transforming how people work, but here's the unsolved problem: how do you give an AI assistant to 100,000 employees while keeping the right guardrails in place? How do you enforce data sovereignty, audit every AI action, and ensure compliance with regulations like the EU AI Act — all without slowing down the teams building the product?\nKey job responsibilities\nWe are looking for a Software Development Engineer II to build the policy infrastructure and enforcement systems that make enterprise AI safe at scale. You will design, implement, and operate distributed services that sit at the intersection of authorization, compliance, and AI governance — systems where correctness is non-negotiable and every decision must be explainable.\nChallenges you'll tackle:\n* Policy management at scale: Build the APIs and services that let administrators create, version, assign, and manage…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631516",
+    "location": "US, NY, New York",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Amazon Quick",
+    "url": "https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick"
+  },
+  "amzn-10631548": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon Leo is an initiative to increase global broadband access through a constellation of 3,236 satellites in low Earth orbit (LEO). Its mission is to bring fast, affordable broadband to unserved and underserved communities around the world. The Leo Bus Software and Flight organization builds the software that flies on every satellite, the services that operate it from the ground, and the tooling that builds, tests and ships it. Our teams work across flight software, ground and cloud services, simulation, CI/CD and test infrastructure, and AI-driven engineering tools.\nAs a Senior Software Development Engineer, you will lead the design of systems that span components and teams. You will set technical direction for your team, take on the most ambiguous problems, and raise the bar for the engineers around you.\nExport Control Requirement: Due to applicable export control laws and…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631548",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer, Amazon Leo",
+    "url": "https://www.amazon.jobs/en/jobs/10631548/senior-software-development-engineer-amazon-leo"
+  },
+  "amzn-10631549": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon Leo is an initiative to increase global broadband access through a constellation of 3,236 satellites in low Earth orbit (LEO). Its mission is to bring fast, affordable broadband to unserved and underserved communities around the world. The Leo Bus Software and Flight organization builds the software that flies on every satellite, the services that operate it from the ground, and the tooling that builds, tests and ships it. Our teams work across flight software, ground and cloud services, simulation, CI/CD and test infrastructure, and AI-driven engineering tools.\nAs a Software Development Engineer, you will own features and components from design to operation. You will turn loosely defined problems into working software, make sound design trade-offs, and help newer engineers on the team.\nExport Control Requirement: Due to applicable export control laws and regulations, candidates…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-17T06:54:03.170117+05:30",
+    "id": "amzn-10631549",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Amazon Leo",
+    "url": "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",

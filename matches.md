@@ -2,6 +2,49 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-17 06:54 IST — 1 new matches
+
+### New matches
+- **Software Development Engineer, AWS Elastic Disaster Recovery** — Amazon (US, CA, Santa Clara) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10626887/software-development-engineer-aws-elastic-disaster-recovery
+  Why it fits: C++, Distributed systems, High availability, Disaster recovery, domain: disaster recovery
+
+### Below threshold
+- Software Development Engineer, Amazon Quick — Amazon (US, NY, New York) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick
+- Software Development Engineer,  Information Grounding Services — Amazon (US, CA, Santa Barbara) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630957/software-development-engineer-information-grounding-services
+- Software Dev Engineer - 2, Amazon Talent Evaluation — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631040/software-dev-engineer-2-amazon-talent-evaluation
+- Software Development Engineer, Leo Autopilot — Amazon (US, TX, Austin) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot
+- Software Engineer Test, II, Alexa Personal Agents — Amazon (US, CA, Irvine) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631458/software-engineer-test-ii-alexa-personal-agents
+- Software Development Engineer, Kiro — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro
+- Senior Software Development Engineer, Amazon Leo — Amazon (US, WA, Redmond) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631548/senior-software-development-engineer-amazon-leo
+- Software Development Engineer, Amazon Leo — Amazon (US, WA, Redmond) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo
+- Software Development Engineer II, On Road Execution — Amazon (US, WA, Bellevue) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631074/software-development-engineer-ii-on-road-execution
+- Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience — Amazon (US, CA, Sunnyvale) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience
+- Software Dev Engineer II - AMZ10563916 — Amazon (US, TN, Nashville) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631062/software-dev-engineer-ii-amz10563916
+- Software Development Engineer, Alexa Personal Agents — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents
+- Software Development Engineer II, Network Operations — Amazon (US, WA, Redmond) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631345/software-development-engineer-ii-network-operations
+- Software Development Engineer, Network Operations — Amazon (US, WA, Redmond) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations
+- Software Development Engineer II, FinX — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631374/software-development-engineer-ii-finx
+- Software Development Engineer, Alexa Personal Agent — Amazon (US, CA, Irvine) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent
+- Senior Software Development Engineer - Route 53, Route 53 — Amazon (US, WA, Seattle) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10630447/senior-software-development-engineer-route-53-route-53
+- Software Development Engineer, Advertising Trust, Advertising Trust Tech — Amazon (IN, KA, Bengaluru) · score 6/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech
+- SDE II, FinX — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10631373/sde-ii-finx
+- Sr. Software Development Engineer, Leo Autopilot — Amazon (US, TX, Austin) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630911/sr-software-development-engineer-leo-autopilot
+- Senior Software Engineer, Leo Intelligence Technologies — Amazon (US, WA, Bellevue) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10630277/senior-software-engineer-leo-intelligence-technologies
+- Senior Software Development Engineer, Alexa Personal Agents — Amazon (US, WA, Seattle) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10631455/senior-software-development-engineer-alexa-personal-agents
+- Sr. Software Development Engineer, Alexa Personal Agents — Amazon (US, CA, Irvine) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10631454/sr-software-development-engineer-alexa-personal-agents
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 11 searches (skipped, retried first next run): skill search 'C++ engineer' (Remote), Tardis Group (India), DDN (Remote), skill search 'hiring C++ engineer' (India), Marvell (India), SentinelOne (Remote), skill search 'software engineer object storage S3' (India), skill search 'software engineer python REST API' (India), DDN (India), NetApp (India), skill search 'software engineer identity access management' (Remote).
+- Stopped searching: used this run's 7-minute search time.
+- 277 matching-title jobs postponed to the next run (description not fetched yet; shown on the website as 'Not yet scored').
+
+<sub>Searched 7 of 99 slots (25 picked this run): Autodesk, EPAM Systems, Google, Hitachi Vantara, SonicWall, Tardis Group, skill search · LinkedIn requests: 7 ok, 11 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 1, Salesforce 5, Amazon 72, Datadog 0, Cloudflare 0, Atto Trading 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-17 01:56 IST — 0 new matches
 
 ### Problems
