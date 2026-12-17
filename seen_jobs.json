@@ -1,4 +1,13 @@
 {
+  "4320959215": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|softwareengineeriiifullstackgooglecloud|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Full Stack, Google Cloud"
+  },
   "4390629869": {
     "company": "ICE",
     "first_seen": "2026-12-10",
@@ -128,6 +137,13 @@
     "source": "watched company",
     "title": "Software Development Engineer, AWS IAM Distributed Database System"
   },
+  "4458907228": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "nvidia|seniordistributedsoftwareengineergolangdgxcloud|santaclara",
+    "title": "Senior Distributed Software Engineer, Golang - DGX Cloud"
+  },
   "4459979621": {
     "company": "Cloudflare",
     "first_seen": "2026-12-10",
@@ -135,6 +151,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Software Engineer, R2 Gateway"
+  },
+  "4461124908": {
+    "company": "NetApp",
+    "first_seen": "2026-12-18",
+    "key": "netapp|softwareengineerclouddistributedjavapython|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer (Cloud / Distributed / Java / Python)"
   },
   "4462823377": {
     "company": "Microsoft",
@@ -186,6 +211,31 @@
     "source": "skill search",
     "title": "Senior Embedded Software Engineer, RLS"
   },
+  "4475605682": {
+    "company": "Marvell Technology",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "marvelltechn|networkplatformdevelopmentengineerswitchsainossdkroutingtunnelingoverlayprotocolsl2l3developmentclinuxkerneldpdk|bengaluru",
+    "title": "Network Platform Development Engineer (Switch, SAI, NOS/SDK, Routing/Tunneling/Overlay protocols, L2/L3 Development, C, Linux Kernel, DPDK)"
+  },
+  "4477570675": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|seniorsoftwareengineerinfrastructuregooglecloudai|sunnyvale",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud AI"
+  },
+  "4477570676": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|seniorsoftwareengineerinfrastructuregooglecloudai|kirkland",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud AI"
+  },
   "4477826957": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-10",
@@ -209,6 +259,13 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer II"
+  },
+  "4483447124": {
+    "company": "Marvell Technology",
+    "dropped": "asks for 8–18 yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "marvelltechn|networkplatformdevelopmentengineerphyswitchsainossdkl1l2developmentclinuxkernelmacsecserdes|bengaluru",
+    "title": "Network Platform Development Engineer (PHY, Switch, SAI, NOS/SDK, L1/L2 Development, C, Linux Kernel, MACsec, SerDes)"
   },
   "4484086355": {
     "company": "Microsoft",
@@ -243,6 +300,24 @@
     "source": "watched company",
     "title": "Senior Software Engineer (Python/Node.JS , AWS)"
   },
+  "4491832337": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-18",
+    "key": "autodesk|softwareengineerpythonnodejsaws|pune",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer (Python/Node.JS,AWS)"
+  },
+  "4491949187": {
+    "company": "NetApp",
+    "first_seen": "2026-12-18",
+    "key": "netapp|softwareengineergokubernetescloud|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer (Go / Kubernetes / Cloud)"
+  },
   "4492156055": {
     "company": "Ericsson",
     "first_seen": "2026-12-12",
@@ -260,6 +335,13 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer"
+  },
+  "4496504029": {
+    "company": "Nutanix",
+    "dropped": "asks for 9+ yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "nutanix|seniorsoftwareengineerdistributedsystemsengineering|belgrade",
+    "title": "Senior Software Engineer (Distributed Systems Engineering)"
   },
   "4496994614": {
     "company": "Eames Consulting",
@@ -307,6 +389,15 @@
     "first_seen": "2026-12-09",
     "title": "Technical Staff, Software Engineer - IT"
   },
+  "4499795580": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-18",
+    "key": "autodesk|softwaredeveloperdistributedsystemshybrid|toronto",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Developer, Distributed Systems-Hybrid"
+  },
   "4499931293": {
     "company": "Applied Materials India",
     "first_seen": "2026-12-14",
@@ -323,6 +414,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineering SMTS (Mulesoft)"
+  },
+  "4500135828": {
+    "company": "Nutanix",
+    "first_seen": "2026-12-18",
+    "key": "nutanix|mts2golangdevelopmentlinuxgrpcdistributedsystemsinfrasystemside|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)"
   },
   "4500299715": {
     "company": "Microsoft",
@@ -397,6 +497,58 @@
     "skill_ratio": 0.43,
     "source": "skill search",
     "title": "Senior Software Engineer - C/C++ with Firmware & Networking(Layer2/Layer 3) |8-12 years"
+  },
+  "4500875103": {
+    "company": "NetApp",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "netapp|seniorsoftwareengineerccfilesystem|bengaluru",
+    "title": "Senior Software Engineer (C/C++, File System)"
+  },
+  "4501082501": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-18",
+    "key": "amazonwebser|softwaredevelopmentengineeriiawsidentityiamidentitycenter|toronto",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Development Engineer II, AWS Identity - IAM Identity Center"
+  },
+  "4501175305": {
+    "company": "CareerXperts Consulting",
+    "first_seen": "2026-12-18",
+    "key": "careerxperts|cengineerslowlatencysystemsleadingtradingplatformmumbai|mumbai",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "C++ Engineers | Low Latency Systems | Leading Trading Platform | Mumbai"
+  },
+  "4501344814": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-18",
+    "key": "amazonwebser|softwaredevelopmentengineerawssimplestorageservices3|seattle",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer, AWS Simple Storage Service, S3"
+  },
+  "4502112000": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudplatforms|seattle",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
+  },
+  "4503430827": {
+    "company": "Nutanix",
+    "first_seen": "2026-12-18",
+    "key": "nutanix|seniorsoftwaredevelopernetworking|vancouver",
+    "score": 10,
+    "skill_ratio": 0.57,
+    "source": "watched company",
+    "title": "Senior Software Developer - Networking"
   },
   "amzn-10593557": {
     "company": "Amazon",

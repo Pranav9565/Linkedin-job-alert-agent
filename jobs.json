@@ -35,7 +35,7 @@
     "location": "Budapest, Hungary",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -92,21 +92,32 @@
   "4320959215": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "cloud",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications:\nBachelor’s degree or equivalent practical experience.\n2 years of experience programming in Java, C++, Python, C# or Go.\n2 years of experience programming in JavaScript or TypeScript.\nPreferred qualifications:\nMaster's degree or PhD in Computer Science or related technical field.\n2 years of experience with full stack development, across back-end such as Java, Python, GO, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS, etc.\n2 years of experience with data structures or algorithms in either an academic or industry setting.\nExperience developing accessible technologies.\nAbout The Job\nGoogle's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-17T06:54:03.170117+05:30",
     "id": "4320959215",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer III, Full Stack, Google Cloud",
     "url": "https://www.linkedin.com/jobs/view/4320959215"
   },
@@ -378,7 +389,7 @@
     "location": "Tokyo, Tokyo, Japan",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "skill search",
@@ -420,7 +431,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Go"
@@ -531,7 +542,7 @@
     "location": "Redmond, WA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
+    "score": 6,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -1038,7 +1049,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "skill search",
@@ -1343,29 +1354,6 @@
     "title": "Software Engineer- Embedded Developer- C/C++",
     "url": "https://www.linkedin.com/jobs/view/4458781599"
   },
-  "4458907228": {
-    "company": "NVIDIA",
-    "company_slug": "nvidia",
-    "criteria": {},
-    "domain": "distributed",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-17T01:56:05.488975+05:30",
-    "id": "4458907228",
-    "location": "Santa Clara, CA",
-    "posted": "2026-12-14",
-    "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.07,
-    "skills": [
-      "Go"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-    "url": "https://www.linkedin.com/jobs/view/4458907228"
-  },
   "4459821367": {
     "company": "Motorola Solutions",
     "company_slug": "motorolasolutions",
@@ -1457,6 +1445,27 @@
     "title": "Senior Software Engineer, Backend Full Stack - Emerging Products",
     "url": "https://www.linkedin.com/jobs/view/4460337283"
   },
+  "4460952906": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4460952906",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
+    "url": "https://www.linkedin.com/jobs/view/4460952906"
+  },
   "4461084710": {
     "company": "Rubrik",
     "company_slug": "rubrik-inc",
@@ -1483,11 +1492,18 @@
   "4461124908": {
     "company": "NetApp",
     "company_slug": "netapp",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "cloud",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nOur mission at NetApp Instaclustr (www.instaclustr.com) is to make it easy for customers around the globe to run powerful open-source applications at scale - like Cassandra, Kafka, PostgreSQL, OpenSearch, Cadence, and…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-10T16:27:14.909009+05:30",
     "id": "4461124908",
     "location": "Bengaluru, Karnataka, India",
@@ -1499,7 +1515,7 @@
       "Python"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Engineer (Cloud / Distributed / Java / Python)",
     "url": "https://www.linkedin.com/jobs/view/4461124908"
   },
@@ -2421,29 +2437,6 @@
     "title": "Senior Embedded Software Engineer, RLS",
     "url": "https://www.linkedin.com/jobs/view/4474983492"
   },
-  "4475605682": {
-    "company": "Marvell Technology",
-    "company_slug": "marvell",
-    "criteria": {},
-    "domain": "platform",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-14T21:54:01.707807+05:30",
-    "id": "4475605682",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-13",
-    "region": "India",
-    "score": 7,
-    "skill_ratio": 0.07,
-    "skills": [
-      "Linux"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Network Platform Development Engineer (Switch, SAI, NOS/SDK, Routing/Tunneling/Overlay protocols, L2/L3 Development, C, Linux Kernel, DPDK)",
-    "url": "https://www.linkedin.com/jobs/view/4475605682"
-  },
   "4475617256": {
     "company": "Marvell Technology",
     "company_slug": "marvell",
@@ -2531,6 +2524,27 @@
     "status": "pending",
     "title": "Senior Software Engineer, Backend - Data Streaming",
     "url": "https://www.linkedin.com/jobs/view/4476022947"
+  },
+  "4476095288": {
+    "company": "Hitachi Rail",
+    "company_slug": "hitachirail",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4476095288",
+    "location": "Singapore, Singapore",
+    "posted": "2026-12-17",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "IT/OT Systems Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4476095288"
   },
   "4476121048": {
     "company": "Garmin",
@@ -2663,42 +2677,64 @@
   "4477570675": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "infrastructure",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process.\nIn accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:\nHealth, dental, vision, life, disability insurance\nRetirement Benefits: 401(k) with company match\nPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment\nSick Time: 40 hours/year (statutory, where applicable); 5 days/event (discretionary)\nMaternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks\nBaby Bonding Leave: 18 weeks\nHolidays: 13 paid days per year.\nNote: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Kirkland, WA, USA; New York,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-17T06:54:03.170117+05:30",
     "id": "4477570675",
     "location": "Sunnyvale, CA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer, Infrastructure, Google Cloud AI",
     "url": "https://www.linkedin.com/jobs/view/4477570675"
   },
   "4477570676": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "infrastructure",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process.\nIn accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:\nHealth, dental, vision, life, disability insurance\nRetirement Benefits: 401(k) with company match\nPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment\nSick Time: 40 hours/year (statutory, where applicable); 5 days/event (discretionary)\nMaternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks\nBaby Bonding Leave: 18 weeks\nHolidays: 13 paid days per year.\nNote: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Kirkland, WA, USA; New York,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-17T06:54:03.170117+05:30",
     "id": "4477570676",
     "location": "Kirkland, WA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer, Infrastructure, Google Cloud AI",
     "url": "https://www.linkedin.com/jobs/view/4477570676"
   },
@@ -2761,7 +2797,7 @@
     "location": "Belfast, Northern Ireland, United Kingdom",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -2838,6 +2874,50 @@
     "title": "C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4478995355"
   },
+  "4479255878": {
+    "company": "Jitterbit",
+    "company_slug": "jitterbit",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4479255878",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer C++ - Backend - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4479255878"
+  },
+  "4479791836": {
+    "company": "DDN",
+    "company_slug": "ddn",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4479791836",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4479791836"
+  },
   "4479808939": {
     "company": "Euronext",
     "company_slug": "euronext",
@@ -2879,6 +2959,27 @@
     "status": "pending",
     "title": "Embedded Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4480111893"
+  },
+  "4481208093": {
+    "company": "DDN",
+    "company_slug": "ddn",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4481208093",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4481208093"
   },
   "4481422998": {
     "company": "Riot Games",
@@ -3129,29 +3230,6 @@
     "status": "pending",
     "title": "Software Engineer III - Asset & Wealth Management Tech | Know Your Client",
     "url": "https://www.linkedin.com/jobs/view/4483021959"
-  },
-  "4483447124": {
-    "company": "Marvell Technology",
-    "company_slug": "marvell",
-    "criteria": {},
-    "domain": "platform",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-14T21:54:01.707807+05:30",
-    "id": "4483447124",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-12",
-    "region": "India",
-    "score": 7,
-    "skill_ratio": 0.07,
-    "skills": [
-      "Linux"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Network Platform Development Engineer (PHY, Switch, SAI, NOS/SDK, L1/L2 Development, C, Linux Kernel, MACsec, SerDes)",
-    "url": "https://www.linkedin.com/jobs/view/4483447124"
   },
   "4483537781": {
     "company": "Scalable Capital",
@@ -3721,6 +3799,27 @@
     "status": "pending",
     "title": "Confluent - Distributed Systems Software Engineer - WarpStream",
     "url": "https://www.linkedin.com/jobs/view/4484627494"
+  },
+  "4484704347": {
+    "company": "Atlassian",
+    "company_slug": "atlassian",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4484704347",
+    "location": "Greater Kolkata Area",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer - Trusted Data Platform",
+    "url": "https://www.linkedin.com/jobs/view/4484704347"
   },
   "4484707453": {
     "company": "Hitachi Energy",
@@ -4398,6 +4497,27 @@
     "title": "Senior Software Engineer (Backend) - C&C",
     "url": "https://www.linkedin.com/jobs/view/4486172064"
   },
+  "4486199169": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4486199169",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4486199169"
+  },
   "4486336753": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
@@ -4411,7 +4531,7 @@
     "location": "Pune City, Maharashtra, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -4432,7 +4552,7 @@
     "location": "Santa Clara, CA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -4453,7 +4573,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -4600,7 +4720,7 @@
     "location": "Chile",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
+    "score": 6,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "skill search",
@@ -4621,7 +4741,7 @@
     "location": "Cajamarca, Peru",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
+    "score": 6,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "skill search",
@@ -4665,7 +4785,7 @@
     "location": "Cracow Metropolitan Area",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -5353,7 +5473,7 @@
     "location": "Peru",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Python"
@@ -5450,25 +5570,34 @@
   "4491832337": {
     "company": "Autodesk",
     "company_slug": "autodesk",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Job Requisition ID #\n26WD102191\nPosition Overview\nAutodesk is building an artificial intelligence (AI)-first application platform that delivers connected experiences across its products and helps customers and internal teams work more effectively through agent-driven workflows.\nAs a Software Engineer on our Pune engineering team, you will develop and enhance backend and platform capabilities that support agent-driven applications, workspace experiences, and integrations.\nYou will collaborate with product managers, architects, and fellow engineers to translate technical and business requirements into reliable, scalable, and maintainable software solutions. You will contribute to services used across multiple products and teams while developing your expertise in modern backend technologies, distributed systems, and AI-enabled applications.\nResponsibilities\nDesign, develop, test, and…",
+    "exp": "3–5 yrs",
     "extras": [
-      "Object storage / S3"
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
     ],
     "found_at": "2026-12-12T13:10:19.360013+05:30",
     "id": "4491832337",
     "location": "Pune Division, Maharashtra, India",
     "posted": "2026-12-15",
     "region": "India",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 10,
+    "skill_ratio": 0.29,
     "skills": [
-      "Python"
+      "Python",
+      "REST APIs",
+      "Distributed systems",
+      "Generative AI"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer (Python/Node.JS,AWS)",
     "url": "https://www.linkedin.com/jobs/view/4491832337"
   },
@@ -5565,23 +5694,32 @@
   "4491949187": {
     "company": "NetApp",
     "company_slug": "netapp",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "kubernetes",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nWe at NetApp believe in the transformative power of data – to expand customer touchpoints, to foster greater innovation, and to optimize operations. We are the data authority for hybrid cloud, and we are helping our customers…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-14T14:28:18.916210+05:30",
     "id": "4491949187",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-12",
     "region": "India",
-    "score": 7,
-    "skill_ratio": 0.07,
+    "score": 8,
+    "skill_ratio": 0.14,
     "skills": [
-      "Go"
+      "Go",
+      "Linux"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Engineer (Go / Kubernetes / Cloud)",
     "url": "https://www.linkedin.com/jobs/view/4491949187"
   },
@@ -6376,6 +6514,27 @@
     "title": "Senior C++ Developer (Linux)",
     "url": "https://www.linkedin.com/jobs/view/4492953225"
   },
+  "4493003571": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4493003571",
+    "location": "Trivandrum, Kerala, India",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Platform Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493003571"
+  },
   "4493174013": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
@@ -6506,6 +6665,27 @@
     "status": "pending",
     "title": "Senior Software Engineer - Backend",
     "url": "https://www.linkedin.com/jobs/view/4493276882"
+  },
+  "4493401785": {
+    "company": "NetApp",
+    "company_slug": "netapp",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4493401785",
+    "location": "Morrisville, NC",
+    "posted": "2026-12-17",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4493401785"
   },
   "4493617695": {
     "company": "Swisscom",
@@ -6801,7 +6981,7 @@
     "location": "Chennai, Tamil Nadu, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Go"
@@ -6810,6 +6990,27 @@
     "status": "pending",
     "title": "Software Engineer II-Golang & Kubernetes",
     "url": "https://www.linkedin.com/jobs/view/4494403269"
+  },
+  "4494479869": {
+    "company": "Guidewire Software",
+    "company_slug": "guidewire-software",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4494479869",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer (Java Full Stack)",
+    "url": "https://www.linkedin.com/jobs/view/4494479869"
   },
   "4494614900": {
     "company": "Emerson",
@@ -6834,6 +7035,48 @@
     "title": "Senior Software Engineer - C++",
     "url": "https://www.linkedin.com/jobs/view/4494614900"
   },
+  "4494656314": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4494656314",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4494656314"
+  },
+  "4494662059": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4494662059",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - Agentic AI & Backend",
+    "url": "https://www.linkedin.com/jobs/view/4494662059"
+  },
   "4494663567": {
     "company": "Atarus",
     "company_slug": "atarusgroup",
@@ -6857,6 +7100,27 @@
     "title": "Senior Product Engineer - Golang",
     "url": "https://www.linkedin.com/jobs/view/4494663567"
   },
+  "4494718741": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4494718741",
+    "location": "Durham, NC",
+    "posted": "2026-12-16",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Platforms",
+    "url": "https://www.linkedin.com/jobs/view/4494718741"
+  },
   "4494792183": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
@@ -6870,13 +7134,55 @@
     "location": "Santa Clara, CA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
     "status": "pending",
     "title": "Senior Systems Software Engineer - Chromium Engineering For GeForce Now",
     "url": "https://www.linkedin.com/jobs/view/4494792183"
+  },
+  "4495022169": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4495022169",
+    "location": "New York, United States",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Core",
+    "url": "https://www.linkedin.com/jobs/view/4495022169"
+  },
+  "4495203327": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4495203327",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495203327"
   },
   "4496310883": {
     "company": "e-Merge IT Recruitment",
@@ -6921,29 +7227,6 @@
     "status": "pending",
     "title": "Software Engineer (4-6 years of experience/Distributed Systems)",
     "url": "https://www.linkedin.com/jobs/view/4496502307"
-  },
-  "4496504029": {
-    "company": "Nutanix",
-    "company_slug": "",
-    "criteria": {},
-    "domain": "distributed",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-10T08:47:11.664339+05:30",
-    "id": "4496504029",
-    "location": "Belgrade, Serbia",
-    "posted": "2026-12-09",
-    "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.07,
-    "skills": [
-      "Distributed systems"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Software Engineer (Distributed Systems Engineering)",
-    "url": "https://www.linkedin.com/jobs/view/4496504029"
   },
   "4496963993": {
     "company": "Skyrocket Ventures",
@@ -7489,7 +7772,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 7,
+    "score": 6,
     "skill_ratio": 0.14,
     "skills": [
       "C++",
@@ -9192,23 +9475,34 @@
   "4499795580": {
     "company": "Autodesk",
     "company_slug": "autodesk",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "distributed",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "Job Requisition ID #\n26WD102156\nPosition Overview\nAutodesk is seeking a Software Developer to join our platform engineering team, which builds scalable shared services for storing, managing, and querying structured data. Our services provide a common API-based platform that enables Autodesk applications to efficiently access, and query data associated with files, models, designs, and other entities. As Autodesk expands its data and AI initiatives, our team plays an important role in enabling efficient data access, search, and knowledge retrieval across Autodesk products.\nYou will work with experienced engineers to build and enhance high-performance backend services using Java, distributed systems technologies, and AWS cloud infrastructure. This is an excellent opportunity to grow your skills in large-scale backend development and distributed systems while contributing to a critical…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Unit testing (GTest/Pytest)",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-14T21:54:01.707807+05:30",
     "id": "4499795580",
     "location": "Toronto, Ontario, Canada",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.07,
+    "score": 8,
+    "skill_ratio": 0.14,
     "skills": [
+      "REST APIs",
       "Distributed systems"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Developer, Distributed Systems-Hybrid",
     "url": "https://www.linkedin.com/jobs/view/4499795580"
   },
@@ -9565,25 +9859,31 @@
   "4500135828": {
     "company": "Nutanix",
     "company_slug": "nutanix",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "distributed",
-    "excerpt": "",
-    "exp": "",
+    "excerpt": "Hungry, Humble, Honest, with Heart.\nThe Opportunity\nNutanix is a global leader in cloud software and Hyperconverged infrastructure solutions, making infrastructure invisible so that IT can focus on the applications and services that power their business. Companies around the world use Nutanix Enterprise Cloud OS software to bring one-click application management and mobility across public, private and distributed edge clouds so they can run any application at any scale with a dramatically lower total cost of ownership. The result is organizations that can rapidly deliver a high-performance IT environment on demand, giving application owners a true cloud-like experience.\nAbout The Team\nAt Nutanix, you will be part of the Core Infra team consisting of 15 dedicated individuals based in Bangalore. The team culture emphasizes unity and a shared focus on achieving goals, fostering…",
+    "exp": "5+ yrs",
     "extras": [],
     "found_at": "2026-12-11T20:27:00.258242+05:30",
     "id": "4500135828",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.21,
+    "score": 9,
+    "skill_ratio": 0.36,
     "skills": [
+      "C++",
       "Go",
+      "Python",
       "Linux",
       "Distributed systems"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)",
     "url": "https://www.linkedin.com/jobs/view/4500135828"
   },
@@ -11474,29 +11774,6 @@
     "title": "Java Developer (m/f/d) IAM",
     "url": "https://www.linkedin.com/jobs/view/4500870795"
   },
-  "4500875103": {
-    "company": "NetApp",
-    "company_slug": "netapp",
-    "criteria": {},
-    "domain": "file system",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-11T02:18:56.036895+05:30",
-    "id": "4500875103",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-10",
-    "region": "India",
-    "score": 7,
-    "skill_ratio": 0.07,
-    "skills": [
-      "C++"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Software Engineer (C/C++, File System)",
-    "url": "https://www.linkedin.com/jobs/view/4500875103"
-  },
   "4500876838": {
     "company": "Prime Video & Amazon MGM Studios",
     "company_slug": "primevideoamazonstudios",
@@ -11997,10 +12274,14 @@
   "4501082501": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "amazon-web-services",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "identity",
-    "excerpt": "",
-    "exp": "",
+    "excerpt": "Description\nAmazon Web Services (AWS) is a dynamic and rapidly growing business within Amazon, with millions of active customers in 190 countries around the world. We maintain a rapid pace of innovation by treating each team like its own startup inside AWS, directly accountable for their customers’ satisfaction, service innovations, ambitious growth, and meeting revenue goals.\nAWS has the most services and more features within those services, than any other cloud provider–from infrastructure technologies like compute, storage, and databases–to emerging technologies, such as machine learning and artificial intelligence, data lakes and analytics, and Internet of Things. AWS Platform is the glue that holds the AWS ecosystem together. Whether its Identity features such as access management and sign on, cryptography, console, builder & developer tools, and even projects like automating all…",
+    "exp": "3+ yrs",
     "extras": [
       "Identity & access (RBAC/IAM/SSO)",
       "Object storage / S3"
@@ -12011,10 +12292,12 @@
     "posted": "2026-12-11",
     "region": "Remote",
     "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
     "url": "https://www.linkedin.com/jobs/view/4501082501"
   },
@@ -12073,7 +12356,7 @@
     "location": "Herzliya, Tel Aviv District, Israel",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -12096,7 +12379,7 @@
     "location": "Strasbourg, Grand Est, France",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -12119,7 +12402,7 @@
     "location": "Chennai, Tamil Nadu, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -12155,23 +12438,30 @@
   "4501175305": {
     "company": "CareerXperts Consulting",
     "company_slug": "careerxperts-consulting",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Staffing and Recruiting",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "platform",
-    "excerpt": "",
+    "excerpt": "Markets move in microseconds. We're building the systems that keep pace.\nWe're hiring hands-on C++ engineers to build low-latency software for a high-throughput trading environment. You'll spend most of your time designing and writing performance-critical code, and the rest mentoring developers, reviewing code and driving delivery.\nWhat you'll do\nWrite clean, ultra-fast systems code in Modern C++ (17/20) for market connectivity, market data normalization, pre-trade risk checks and execution routing\nApply low-latency principles: custom memory pools, object pools and placement new, with zero heap allocation on critical paths\nBuild high-speed IPC using shared memory, lock-free queues and ring buffers\nImplement deterministic multi-threading with atomics and CPU thread affinity\nUse template metaprogramming to build zero-overhead, compile-time abstractions\nBuild custom data structures, binary…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-17T01:56:05.488975+05:30",
     "id": "4501175305",
     "location": "Mumbai, Maharashtra, India",
     "posted": "2026-12-16",
     "region": "India",
     "score": 7,
-    "skill_ratio": 0.07,
+    "skill_ratio": 0.14,
     "skills": [
-      "C++"
+      "C++",
+      "REST APIs"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "C++ Engineers | Low Latency Systems | Leading Trading Platform | Mumbai",
     "url": "https://www.linkedin.com/jobs/view/4501175305"
   },
@@ -12188,7 +12478,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Python"
@@ -12505,9 +12795,13 @@
   "4501344814": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "amazon-web-services",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "storage",
-    "excerpt": "",
+    "excerpt": "Description\nAmazon Simple Storage Service (S3) is one of the largest distributed storage systems in the world. Trillions of objects in storage, sub-millisecond retrieval, software deployed across tens of thousands of hosts, billions of transactions per second, and 99.999999999% durability — these numbers hint at the scale of problems you will tackle every day. S3 powers businesses across the globe, and as a Software Development Engineer on the S3 team you will help deliver and evolve the capabilities that millions of customers rely on.\nWe build systems that handle wildly varying access patterns and unprecedented customer load. Keeping things simple for customers while managing that complexity behind the scenes is what puts the \"Simple\" in S3. If you enjoy working on large-scale distributed systems, care deeply about software quality, and want to turn ambitious designs into operational…",
     "exp": "",
     "extras": [
       "Object storage / S3"
@@ -12518,10 +12812,13 @@
     "posted": "2026-12-11",
     "region": "Remote",
     "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "High availability"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Development Engineer, AWS Simple Storage Service, S3",
     "url": "https://www.linkedin.com/jobs/view/4501344814"
   },
@@ -13550,6 +13847,27 @@
     "title": "Senior Full-Stack Software Engineer (Systems)",
     "url": "https://www.linkedin.com/jobs/view/4501817039"
   },
+  "4501829389": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4501829389",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-15",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
+    "url": "https://www.linkedin.com/jobs/view/4501829389"
+  },
   "4501851478": {
     "company": "Google",
     "company_slug": "google",
@@ -13584,7 +13902,7 @@
     "location": "Santa Clara, CA",
     "posted": "2026-12-16",
     "region": "United States",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.07,
     "skills": [
       "Networking"
@@ -13607,7 +13925,7 @@
     "location": "Hillsboro, OR",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -13823,7 +14141,7 @@
     "location": "Hyderabad, Telangana, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -13846,7 +14164,7 @@
     "location": "Ho Chi Minh City, Vietnam",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Go"
@@ -13869,7 +14187,7 @@
     "location": "Gurugram, Haryana, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 7,
+    "score": 6,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "skill search",
@@ -13880,21 +14198,32 @@
   "4502112000": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "infrastructure",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process.\nIn accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:\nHealth, dental, vision, life, disability insurance\nRetirement Benefits: 401(k) with company match\nPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment\nSick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance\nMaternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks\nBaby Bonding Leave: 18 weeks\nHolidays: 13 paid days per year\nNote: By applying to this position you will have an opportunity to share your preferred working location from the following: New York, NY, USA;…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-17T06:54:03.170117+05:30",
     "id": "4502112000",
     "location": "Seattle, WA",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer III, Infrastructure, Google Cloud Platforms",
     "url": "https://www.linkedin.com/jobs/view/4502112000"
   },
@@ -13911,7 +14240,7 @@
     "location": "Karlskrona, Blekinge County, Sweden",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -13932,7 +14261,7 @@
     "location": "San José, San Jose, Costa Rica",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "C++"
@@ -13955,7 +14284,7 @@
     "location": "Austin, TX",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -13976,7 +14305,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Python"
@@ -14159,6 +14488,27 @@
     "title": "Software Engineer III - Python/Java/Django",
     "url": "https://www.linkedin.com/jobs/view/4502299996"
   },
+  "4502325788": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4502325788",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-17",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Storage",
+    "url": "https://www.linkedin.com/jobs/view/4502325788"
+  },
   "4502345828": {
     "company": "Ziya HealthTech Pvt Ltd",
     "company_slug": "ziya-health-tech-pvt-ltd",
@@ -14204,6 +14554,27 @@
     "status": "pending",
     "title": "Senior Software Engineer(Python Django) - Kolkata",
     "url": "https://www.linkedin.com/jobs/view/4502365592"
+  },
+  "4502406992": {
+    "company": "Zoid Technologies Private Limited",
+    "company_slug": "zoid",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4502406992",
+    "location": "Noida, Uttar Pradesh, India",
+    "posted": "2026-12-17",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Sr. Software Engineer | R&D | 6-10 Years",
+    "url": "https://www.linkedin.com/jobs/view/4502406992"
   },
   "4502601920": {
     "company": "JPMorganChase",
@@ -14358,6 +14729,27 @@
     "title": "Software Engineer III - Java, Spring Framework, AWS",
     "url": "https://www.linkedin.com/jobs/view/4502637915"
   },
+  "4502641315": {
+    "company": "Marriott Tech Accelerator",
+    "company_slug": "marriott-tech-accelerator",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4502641315",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer II [T500-31565]",
+    "url": "https://www.linkedin.com/jobs/view/4502641315"
+  },
   "4502641565": {
     "company": "JPMorganChase",
     "company_slug": "jpmorganchase",
@@ -14511,6 +14903,27 @@
     "title": "Software Engineer III - Java React AWS",
     "url": "https://www.linkedin.com/jobs/view/4502655077"
   },
+  "4502660080": {
+    "company": "DDN",
+    "company_slug": "ddn",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4502660080",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-15",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4502660080"
+  },
   "4502683970": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -14531,6 +14944,29 @@
     "status": "pending",
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4502683970"
+  },
+  "4502690837": {
+    "company": "Motorola Solutions",
+    "company_slug": "motorolasolutions",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4502690837",
+    "location": "Schaumburg, IL",
+    "posted": "2026-12-15",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Networking"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior IT Systems Engineer – Cybersecurity & Networking",
+    "url": "https://www.linkedin.com/jobs/view/4502690837"
   },
   "4502711538": {
     "company": "JPMorganChase",
@@ -14591,7 +15027,7 @@
     "location": "Glasgow, Scotland, United Kingdom",
     "posted": "2026-12-16",
     "region": "Remote",
-    "score": 5,
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
@@ -14636,7 +15072,7 @@
     "location": "Pune City, Maharashtra, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Go"
@@ -14645,6 +15081,27 @@
     "status": "pending",
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503048465"
+  },
+  "4503070611": {
+    "company": "Computer Futures",
+    "company_slug": "computerfutures",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4503070611",
+    "location": "Vienna, Vienna, Austria",
+    "posted": "2026-12-16",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "IT System Engineer Network & Security",
+    "url": "https://www.linkedin.com/jobs/view/4503070611"
   },
   "4503077543": {
     "company": "Hitachi Vantara",
@@ -14659,7 +15116,7 @@
     "location": "Pune Division, Maharashtra, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Go"
@@ -14682,7 +15139,7 @@
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-16",
     "region": "India",
-    "score": 6,
+    "score": 5,
     "skill_ratio": 0.07,
     "skills": [
       "Python"
@@ -14691,6 +15148,48 @@
     "status": "pending",
     "title": "Senior Software Engineer - Python",
     "url": "https://www.linkedin.com/jobs/view/4503084070"
+  },
+  "4503222255": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4503222255",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer- Backend & Agentic AI",
+    "url": "https://www.linkedin.com/jobs/view/4503222255"
+  },
+  "4503224073": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4503224073",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-16",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer 2",
+    "url": "https://www.linkedin.com/jobs/view/4503224073"
   },
   "4503236739": {
     "company": "Fortinet",
@@ -14705,13 +15204,70 @@
     "location": "Sunnyvale, CA",
     "posted": "2026-12-16",
     "region": "United States",
-    "score": 4,
+    "score": 3,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503236739"
+  },
+  "4503430827": {
+    "company": "Nutanix",
+    "company_slug": "nutanix",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Hungry, Humble, Honest, with Heart\nThe Opportunity\nNutanix engineers are creating a revolutionary technology, building the software-defined data center. We’re using our love of programming and outstanding backgrounds to change the way companies virtualize their data centers. Nutanix, a leader in enterprise cloud, is looking for an outstanding Software Developer to join our Software Defined Security product team, Nutanix Flow.\nThis is an opportunity to join a small yet impactful team where you will tackle seemingly impossible challenges and help build a business from the ground up. You will work on software-defined networking and security solutions that govern environments independent of physical infrastructure, providing granular control and visibility for enterprise applications.\nAbout The Team\nThe Nutanix Flow team is a high-impact group focused on delivering advanced networking,…",
+    "exp": "7+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4503430827",
+    "location": "Vancouver, British Columbia, Canada",
+    "posted": "2026-12-17",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.57,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Linux",
+      "REST APIs",
+      "Distributed systems",
+      "Networking",
+      "Network security"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Developer - Networking",
+    "url": "https://www.linkedin.com/jobs/view/4503430827"
+  },
+  "4503762669": {
+    "company": "BC Legal Management Association",
+    "company_slug": "bc-legal-management-association",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-18T01:12:18.634151+05:30",
+    "id": "4503762669",
+    "location": "West Vancouver, British Columbia, Canada",
+    "posted": "2026-12-17",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Systems Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503762669"
   },
   "amzn-10593557": {
     "company": "Amazon",

@@ -2,6 +2,50 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-18 01:12 IST — 7 new matches
+
+### New matches
+- **Senior Software Developer - Networking** — Nutanix (Vancouver, British Columbia, Canada) · score 10/10 · skills 8/14 (57%) · via watched company
+  https://www.linkedin.com/jobs/view/4503430827 · posted 13 hours ago
+  Why it fits: C++, Go, Python, Linux, REST APIs, Distributed systems, Networking, Network security, domain: cloud
+- **Software Engineer (Python/Node.JS,AWS)** — Autodesk (Pune Division, Maharashtra, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4491832337 · posted 5 hours ago
+  Why it fits: Python, REST APIs, Distributed systems, Generative AI, domain: platform
+- **MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)** — Nutanix (Bengaluru, Karnataka, India) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4500135828
+  Why it fits: C++, Go, Python, Linux, Distributed systems, domain: distributed
+- **Software Engineer III, Full Stack, Google Cloud** — Google (Bengaluru, Karnataka, India) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4320959215 · posted 12 hours ago
+  Why it fits: C++, Go, Python, Networking, domain: cloud
+- **Senior Software Engineer, Infrastructure, Google Cloud AI** — Google (Sunnyvale, CA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4477570675 · posted 13 hours ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Infrastructure, Google Cloud AI** — Google (Kirkland, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4477570676 · posted 13 hours ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, Infrastructure, Google Cloud Platforms** — Google (Seattle, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502112000 · posted 17 hours ago
+  Why it fits: C++, Go, Distributed systems, Networking, domain: infrastructure
+
+### Below threshold
+- Software Engineer (Go / Kubernetes / Cloud) — NetApp (Bengaluru, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4491949187
+- Software Developer, Distributed Systems-Hybrid — Autodesk (Toronto, Ontario, Canada) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4499795580
+- Software Engineer (Cloud / Distributed / Java / Python) — NetApp (Bengaluru, Karnataka, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4461124908
+- Software Development Engineer II, AWS Identity - IAM Identity Center — Amazon Web Services (AWS) (Toronto, Ontario, Canada) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4501082501
+- Software Development Engineer, AWS Simple Storage Service, S3 — Amazon Web Services (AWS) (Seattle, WA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4501344814
+- C++ Engineers | Low Latency Systems | Leading Trading Platform | Mumbai — CareerXperts Consulting (Mumbai, Maharashtra, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4501175305
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 10 searches (skipped, retried first next run): skill search 'software engineer object storage S3' (India), Dell (Remote), NetApp (United States), Tardis Group (India), Cisco (India), Marvell (India), skill search 'hiring senior software engineer' (India), skill search 'hiring C++ engineer' (Remote), FlexTrade (India), JPMorgan (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 638 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 9 of 96 slots (24 picked this run): DDN, Google, Maersk, Microsoft, NetApp, Nutanix, SentinelOne, skill search · LinkedIn requests: 27 ok, 17 refused · Careers sites read (jobs in look-back): Adobe 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-17 17:07 IST — 2 new matches
 
 ### New matches
