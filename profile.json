@@ -129,6 +129,11 @@
     "follow_up_after_days": 5
   },
 
+  "_tiers_note": "Tiers: Strong = score >= strong_min_score (8) with >= min_skills_strong core skills; Medium = 5-7; Below < 5. Unread jobs get min(estimate_cap, title score + estimate_bonus) and are marked Estimated.",
+  "strong_min_score": 8,
+  "estimate_bonus": 2,
+  "estimate_cap": 7,
+  "search_time_share": 0.5,
   "min_score": 5,
   "min_skills_strong": 3,
   "strong_score": 7,

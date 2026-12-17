@@ -540,14 +540,23 @@ def main():
     problems, candidates = [], {}
     stop = None
 
-    # Jobs found earlier whose description we couldn't read yet; keep them for up to 3 days.
+    # Jobs found earlier whose LinkedIn description we couldn't read yet ("Estimated" on the site).
+    # Kept in the retry queue as long as they're on the site (posted within max_posted_age_days), from
+    # state.json and from jobs.json (so none are stranded), and read best-first further down.
     pending = {}
-    for jid, card in state.get("pending", {}).items():
+    queue_days = profile.get("max_posted_age_days", 15)
+    site_pending = {jid: j for jid, j in load_json(os.path.join(d, "jobs.json"), {}).items()
+                    if j.get("status") == "pending"}
+    for jid, card in list(state.get("pending", {}).items()) + list(site_pending.items()):
+        if jid in seen or jid in pending or not str(jid).isdigit():  # LinkedIn jobs only
+            continue
         try:
             age = (now - datetime.fromisoformat(card["found_at"])).total_seconds()
         except (KeyError, ValueError):
             continue
-        if age < 3 * DAY_SECONDS and jid not in seen:
+        if age < queue_days * DAY_SECONDS and posted_age_days(card, today) <= queue_days:
+            card.setdefault("posted", "")
+            card.setdefault("source", "skill search")
             pending[jid] = card
     candidates.update(pending)
 
@@ -618,8 +627,17 @@ def main():
     random.shuffle(todo)                                     # and a random order within the run
     done, skipped = [], []
 
+    # LinkedIn's time budget starts now (not before the careers feeds), and searches may use at most
+    # `search_time_share` of it, so the rest is left for reading descriptions (which is what scores jobs).
+    client.deadline = time.time() + client.time_budget_s
+    search_until = time.time() + client.time_budget_s * profile.get("search_time_share", 0.5)
+    searches_cut = 0
+
     for t in todo:
         co, kw, region, params = t
+        if time.time() > search_until:
+            searches_cut = len(todo) - todo.index(t)  # these stay overdue and go first next run
+            break
         label = co["name"] if co else "skill search '%s'" % kw
         # Look back to this slot's last successful search (+1 h overlap), never less than 24 h and
         # never more than 7 days: missed or refused runs are caught up instead of losing jobs.
@@ -656,6 +674,8 @@ def main():
             c["found_at"] = now.isoformat()
             candidates.setdefault(c["id"], c)
     searched = sorted({(t[0]["name"] if t[0] else "skill search") for t in done})
+    if searches_cut:
+        problems.append("%d searches left for next run so half of LinkedIn's time goes to reading descriptions." % searches_cut)
     if skipped:
         problems.append("LinkedIn refused %d searches (skipped, retried first next run): %s." % (
             len(skipped), ", ".join(skipped)))
@@ -666,6 +686,13 @@ def main():
     dropped = []
     preferred = profile["preferred_locations"]
     seen_keys = {r["key"] for r in seen.values() if r.get("key")}
+
+    def estimate(job):
+        """Estimated score for a job whose description we couldn't read: the title + location score
+        plus `estimate_bonus` (a description usually adds a couple of skills), capped at
+        `estimate_cap` (7) — so an unread job can be Medium at most, never Strong."""
+        rough, _ = matcher.score(dict(job), "", job["region"], today)
+        return min(profile.get("estimate_cap", 7), rough + profile.get("estimate_bonus", 2))
     max_age = profile.get("max_posted_age_days", 15)
 
     def stale(job):
@@ -688,23 +715,13 @@ def main():
             record["skill_ratio"] = round(job["skill_ratio"], 2)
             record["source"] = job["source"]
             job["excerpt"], job["criteria"] = excerpt, criteria
+            # Tiers by score (every source): Strong 8-10 (and at least min_skills_strong of my core
+            # skills), Medium 5-7, Below < 5. Every scored job is listed; the site shows the tier.
             n_skills = round(job["skill_ratio"] * len(matcher.skills))
-            if job["source"] == "skill search":
-                # Any company: strong if enough of my skills appear in the description, or if it
-                # scores high with a solid handful of them; a near miss goes to "below threshold".
-                strong = (job["skill_ratio"] >= profile.get("skill_match_ratio", 0.4) or
-                          (job["score"] >= profile.get("strong_score", 7) and
-                           n_skills >= profile.get("strong_score_min_skills", 4)))
-                if strong:
-                    new.append(job)
-                    listed = True
-                elif job["skill_ratio"] >= profile.get("skill_below_ratio", 0.25):
-                    low.append(job)
-                    listed = True
-            else:  # watched company, from LinkedIn or its own careers site
-                strong = job["score"] >= profile["min_score"] and n_skills >= profile.get("min_skills_strong", 0)
-                (new if strong else low).append(job)
-                listed = True
+            strong = (job["score"] >= profile.get("strong_min_score", 8) and
+                      n_skills >= profile.get("min_skills_strong", 3))
+            (new if strong else low).append(job)
+            listed = True
         if not listed:
             dropped.append(job["id"])
         seen[job["id"]] = record
@@ -717,20 +734,17 @@ def main():
         judge(job, job["description"], excerpt_of(job["description"]), {})
 
     # 2b) LinkedIn jobs: read each description (LinkedIn may refuse some; those wait for next run).
-    def tier(job):
-        # Read descriptions in this order, since LinkedIn may cut us off part-way:
-        # pending from last run, watched companies, preferred cities/remote, India, the rest.
+    def priority(job):
+        # LinkedIn lets us read only some descriptions per run, so read the most promising first:
+        # estimated score (title + location), +1 for a watched company, +1 for India / Remote /
+        # a preferred city. Ties: newest posting first (sort below is stable).
         loc = job["location"].lower()
-        if job["id"] in pending:
-            return -1
-        if job["source"] == "watched company":
-            return 0
-        if job["region"] == "Remote" or any(c in loc for c in preferred):
-            return 1
-        return 2 if "india" in loc else 3
+        bonus = (1 if job["source"] == "watched company" else 0) + \
+                (1 if job["region"] in ("India", "Remote") or any(c in loc for c in preferred) else 0)
+        return -(estimate(job) + bonus)
 
     ordered = sorted(candidates.values(), key=lambda j: j["posted"], reverse=True)  # newest first...
-    ordered.sort(key=tier)  # ...within each tier (sort is stable)
+    ordered.sort(key=priority)  # ...within the same priority
 
     for job in ordered:
         if job["id"] in seen or stale(job):
@@ -758,11 +772,13 @@ def main():
         excerpt, criteria = extract_description(raw)
         judge(job, strip_tags(raw), excerpt, criteria)
 
-    # Jobs whose description we couldn't read: show them on the site now, scored on title and
-    # location only, so they're not invisible while LinkedIn is refusing requests.
+    # Jobs whose description we couldn't read: shown on the site with an *estimated* score (title +
+    # location, see estimate()), marked "Estimated", in the Medium or Below tier; read in a later run.
     unscored = []
     for job in postponed.values():
+        est = estimate(job)
         job["score"], job["reasons"] = matcher.score(job, "", job["region"], today)
+        job["score"] = est
         unscored.append(job)
 
     # 3) Grow the watch list: companies of strong matches that aren't watched yet.
@@ -837,8 +853,8 @@ def main():
     if stop:
         problems.append(stop)
     if postponed:
-        problems.append("%d matching-title jobs postponed to the next run (description not fetched yet; "
-                        "shown on the website as 'Not yet scored')." % len(postponed))
+        problems.append("%d jobs still waiting for LinkedIn to send their description (shown on the website "
+                        "with an Estimated score; read best-first on later runs)." % len(postponed))
     new.sort(key=lambda j: -j["score"])
     low.sort(key=lambda j: -j["score"])
     footer = "Searched %d of %d slots (%d picked this run): %s · LinkedIn requests: %d ok, %d refused" % (

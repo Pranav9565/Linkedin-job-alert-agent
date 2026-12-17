@@ -301,7 +301,7 @@ footer b { color: var(--muted); font-weight: 600; }
       </div>
     </div>
     <section class="stats" aria-label="Summary">
-      <div class="stat"><div class="label">Strong matches</div><div class="value" id="s-strong">0</div><div class="sub">high score + your skills</div></div>
+      <div class="stat"><div class="label">Strong matches</div><div class="value" id="s-strong">0</div><div class="sub">score 8–10</div></div>
       <div class="stat"><div class="label">Posted today</div><div class="value" id="s-today">0</div><div class="sub">across all jobs</div></div>
       <div class="stat"><div class="label">Referrals asked</div><div class="value" id="s-refs">0</div><div class="sub" id="s-refs-sub">people contacted</div></div>
       <div class="stat"><div class="label">Applied</div><div class="value" id="s-applied">0</div><div class="sub">in this browser</div></div>
@@ -314,9 +314,9 @@ footer b { color: var(--muted); font-weight: 600; }
     <div class="panel">
       <h3>Show</h3>
       <div class="tabs" role="tablist">
-        <button class="tab" role="tab" data-tab="match" aria-selected="true"><span>Strong matches</span><span class="n" id="n-match"></span></button>
-        <button class="tab" role="tab" data-tab="below" aria-selected="false"><span>Below threshold</span><span class="n" id="n-below"></span></button>
-        <button class="tab" role="tab" data-tab="pending" aria-selected="false" title="Title fits, description not read yet"><span>Not yet scored</span><span class="n" id="n-pending"></span></button>
+        <button class="tab" role="tab" data-tab="strong" aria-selected="true" title="Score 8–10"><span>Strong · 8–10</span><span class="n" id="n-strong"></span></button>
+        <button class="tab" role="tab" data-tab="medium" aria-selected="false" title="Score 5–7"><span>Medium · 5–7</span><span class="n" id="n-medium"></span></button>
+        <button class="tab" role="tab" data-tab="below" aria-selected="false" title="Score below 5"><span>Below · &lt;5</span><span class="n" id="n-below"></span></button>
         <button class="tab" role="tab" data-tab="all" aria-selected="false"><span>All jobs</span><span class="n" id="n-all"></span></button>
       </div>
     </div>
@@ -335,6 +335,7 @@ footer b { color: var(--muted); font-weight: 600; }
         <option value="15">Posted in last 15 days</option>
       </select>
       <label class="toggle"><input type="checkbox" id="showDone"> Show applied &amp; hidden</label>
+      <label class="toggle" title="Jobs whose LinkedIn description couldn't be read yet; scored from title and location"><input type="checkbox" id="showEst" checked> Include estimated scores</label>
     </div>
     <div class="panel side-foot">
       Jobs from LinkedIn and companies' careers sites, checked every 5 hours. "Applied", "Not interested" and your referral tracker are saved in this browser.
@@ -490,7 +491,7 @@ footer b { color: var(--muted); font-weight: 600; }
   document.getElementById("nextrun").textContent = "Next refresh ~ " + timeIST(DATA.next_run);
   var cos = {};
   jobs.forEach(function (j) { cos[j.company] = (cos[j.company] || 0) + 1; });
-  document.getElementById("s-strong").textContent = jobs.filter(function (j) { return j.status === "match"; }).length;
+  document.getElementById("s-strong").textContent = jobs.filter(function (j) { return tierOf(j) === "strong"; }).length;
   document.getElementById("s-today").textContent = jobs.filter(function (j) { return daysAgo(j.posted) === 0; }).length;
 
   var sel = document.getElementById("company");
@@ -498,14 +499,22 @@ footer b { color: var(--muted); font-weight: 600; }
     var o = el("option", null, c + " (" + cos[c] + ")"); o.value = c; sel.appendChild(o);
   });
 
-  var tab = "match";
+  var tab = "strong";
+  // Tier from the score: Strong 8-10 (scored with the description), Medium 5-7, Below < 5.
+  // "Estimated" jobs (description not read yet) can be Medium at most.
+  function est(j) { return j.status === "pending"; }
+  function tierOf(j) {
+    if (!est(j) && j.status === "match" && j.score >= 8) return "strong";
+    return j.score >= 5 ? "medium" : "below";
+  }
   var q = document.getElementById("q"), region = document.getElementById("region"),
-      age = document.getElementById("age"), showDone = document.getElementById("showDone");
+      age = document.getElementById("age"), showDone = document.getElementById("showDone"),
+      showEst = document.getElementById("showEst");
 
   function fact(icon, text) { var f = el("span", "fact"); f.appendChild(svg(ICON[icon])); f.appendChild(el("span", null, text)); return f; }
 
   function compactCard(j) {
-    var st = store[j.id] || "", pend = j.status === "pending", lv = pend ? "lo" : level(j.score);
+    var st = store[j.id] || "", pend = est(j), lv = { strong: "hi", medium: "md", below: "lo" }[tierOf(j)];
     var c = el("article", "jcard " + lv + (st ? " done" : "") + (openId === j.id ? " sel" : ""));
     c.tabIndex = 0; c.setAttribute("role", "button");
     c.setAttribute("aria-label", j.title + " at " + j.company + ", score " + j.score + " of 10. Open details.");
@@ -520,7 +529,7 @@ footer b { color: var(--muted); font-weight: 600; }
     co.appendChild(document.createTextNode(" · " + (cityOf(j.location) || j.region || "")));
     main.appendChild(co);
     top.appendChild(main);
-    var sc = el("span", "score " + lv, pend ? "~" + j.score : String(j.score)); sc.title = pend ? "Rough score (not yet scored)" : "Match score out of 10";
+    var sc = el("span", "score " + lv, pend ? "~" + j.score : String(j.score)); sc.title = pend ? "Estimated score (description not read yet)" : "Match score out of 10";
     top.appendChild(sc);
     c.appendChild(top);
 
@@ -529,7 +538,7 @@ footer b { color: var(--muted); font-weight: 600; }
     if (j.exp) meta.appendChild(fact("bag", j.exp));
     if ((Date.now() - new Date(j.found_at).getTime()) < 6 * 3600 * 1000) meta.appendChild(el("span", "badge new", "New"));
     if (j.source === "careers site") meta.appendChild(el("span", "badge career", "Careers site"));
-    if (pend) meta.appendChild(el("span", "badge pend", "Not yet scored"));
+    if (pend) meta.appendChild(el("span", "badge pend", "Estimated"));
     if (st === "applied") meta.appendChild(el("span", "badge applied", "Applied"));
     var mine = refs[j.id] || [];
     if (mine.length) meta.appendChild(el("span", "badge " + (mine.some(followUpDue) ? "due" : "refs"),
@@ -549,7 +558,7 @@ footer b { color: var(--muted); font-weight: 600; }
   }
 
   function detailView(j) {
-    var st = store[j.id] || "", pend = j.status === "pending", lv = pend ? "lo" : level(j.score);
+    var st = store[j.id] || "", pend = est(j), lv = { strong: "hi", medium: "md", below: "lo" }[tierOf(j)];
     var c = el("article", "detail " + lv);
 
     var head = el("div", "head");
@@ -577,7 +586,7 @@ footer b { color: var(--muted); font-weight: 600; }
     var SRC = { "skill search": ["skill", "Skill match"], "careers site": ["career", "Careers site"] };
     var src = SRC[j.source] || ["watch", "Watched company"];
     facts.appendChild(el("span", "badge " + src[0], src[1]));
-    if (pend) facts.appendChild(el("span", "badge pend", "Not yet scored"));
+    if (pend) facts.appendChild(el("span", "badge pend", "Estimated score"));
     if (st) facts.appendChild(el("span", "badge " + (st === "applied" ? "applied" : "pend"), st === "applied" ? "Applied" : "Not interested"));
     var mine = refs[j.id] || [];
     if (mine.length) {
@@ -597,7 +606,7 @@ footer b { color: var(--muted); font-weight: 600; }
     m.appendChild(meter); m.appendChild(el("span", null, pct + "% of your skills (" + j.skills.length + " of 14)"));
     if (pend) {
       m.textContent = "";
-      m.appendChild(el("span", null, "Title and location fit. LinkedIn hasn't let us read the description yet, so the score is a rough estimate; it fills in on a later run."));
+      m.appendChild(el("span", null, "Estimated from the title, company and location: LinkedIn hasn't let the agent read this description yet. It's re-read on later runs (best estimates first) and gets a real score then."));
     }
     c.appendChild(m);
 
@@ -771,7 +780,8 @@ footer b { color: var(--muted); font-weight: 600; }
   };
 
   function passes(j, ignoreTab) {
-    if (!ignoreTab && tab !== "all" && j.status !== tab) return false;
+    if (!ignoreTab && tab !== "all" && tierOf(j) !== tab) return false;
+    if (est(j) && !showEst.checked) return false;
     if (store[j.id] && !showDone.checked) return false;
     if (sel.value && j.company !== sel.value) return false;
     var rg = region.value;
@@ -788,9 +798,9 @@ footer b { color: var(--muted); font-weight: 600; }
 
   function render() {
     var list = document.getElementById("list"); list.textContent = "";
-    var counts = { match: 0, below: 0, pending: 0, all: 0 };
-    jobs.forEach(function (j) { if (passes(j, true)) { counts[j.status] = (counts[j.status] || 0) + 1; counts.all++; } });
-    ["match", "below", "pending", "all"].forEach(function (k) { document.getElementById("n-" + k).textContent = counts[k]; });
+    var counts = { strong: 0, medium: 0, below: 0, all: 0 };
+    jobs.forEach(function (j) { if (passes(j, true)) { counts[tierOf(j)]++; counts.all++; } });
+    ["strong", "medium", "below", "all"].forEach(function (k) { document.getElementById("n-" + k).textContent = counts[k]; });
     var applied = 0; Object.keys(store).forEach(function (k) { if (store[k] === "applied") applied++; });
     document.getElementById("s-applied").textContent = applied;
     var asked = 0, due = 0, referred = 0;
@@ -844,7 +854,7 @@ footer b { color: var(--muted); font-weight: 600; }
       render();
     });
   });
-  [q, sel, region, age, showDone].forEach(function (n) { n.addEventListener("input", render); n.addEventListener("change", render); });
+  [q, sel, region, age, showDone, showEst].forEach(function (n) { n.addEventListener("input", render); n.addEventListener("change", render); });
 
   // ----- details drawer: opened by clicking a card; #job=<id> in the URL so Back closes it -----
   var drawer = document.getElementById("drawer"), scrim = document.getElementById("scrim"),
