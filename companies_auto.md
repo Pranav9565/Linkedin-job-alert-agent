@@ -22,3 +22,5 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Sentry |  |  | active |  | ashby sentry | 2026-12-18 |
 | AMD |  |  | active |  |  | 2026-12-18 |
 | Scality |  |  | active |  | lever scality | 2026-12-18 |
+| Eurofins |  |  | active |  |  | 2026-12-18 |
+| Motorola Solutions |  |  | active |  |  | 2026-12-18 |

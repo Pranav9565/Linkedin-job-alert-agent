@@ -681,6 +681,42 @@
     "source": "watched company",
     "title": "Software Engineer - LLMs, MCPs, APIs, orchestration, telemetry and distributed systems"
   },
+  "4502276862": {
+    "company": "MongoDB",
+    "first_seen": "2026-12-18",
+    "key": "mongodb|seniorsoftwareengineeridentityaccessmanagementfedramp|newyork",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Identity & Access Management (FedRAMP)"
+  },
+  "4502450584": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-18",
+    "key": "epamsystems|seniorpythonsoftwareengineer|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Python Software Engineer"
+  },
+  "4502690837": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-18",
+    "key": "motorolasolu|senioritsystemsengineercybersecuritynetworking|schaumburg",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Senior IT Systems Engineer – Cybersecurity & Networking"
+  },
+  "4503082180": {
+    "company": "Cisco",
+    "first_seen": "2026-12-18",
+    "key": "cisco|softwareengineerpythongoandjavacloudplatforms710years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "watched company",
+    "title": "Software Engineer | Python, Go and Java | cloud platforms :: (7-10 Years)"
+  },
   "4503234146": {
     "company": "simplesurance",
     "first_seen": "2026-12-18",
@@ -699,6 +735,15 @@
     "source": "watched company",
     "title": "Senior Software Developer - Networking"
   },
+  "4503478486": {
+    "company": "Eurofins",
+    "first_seen": "2026-12-18",
+    "key": "eurofins|itinfrastructuresystemengineerstorageandbackup|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "IT Infrastructure System Engineer - Storage and Backup"
+  },
   "4503493135": {
     "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-12-18",
@@ -716,6 +761,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer-Windows Cloud Experiences Team"
+  },
+  "4503909002": {
+    "company": "Cisco",
+    "first_seen": "2026-12-18",
+    "key": "cisco|softwareengineersplunkplatformauthorization|hartford",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer -- Splunk Platform Authorization"
   },
   "amzn-10593557": {
     "company": "Amazon",

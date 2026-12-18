@@ -2,6 +2,38 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-18 10:41 IST — 4 new matches
+
+### New matches
+- **Software Engineer -- Splunk Platform Authorization** — Cisco (Hartford, CT) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4503909002 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, High availability, domain: platform
+- **Software Engineer | Python, Go and Java | cloud platforms :: (7-10 Years)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4503082180 · posted 1 day ago
+  Why it fits: Go, Python, REST APIs, Distributed systems, Networking, Certificate management, Generative AI, domain: cloud
+- **IT Infrastructure System Engineer - Storage and Backup** — Eurofins (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4503478486 · posted 17 hours ago
+  Why it fits: Linux, High availability, Disaster recovery, Networking, Active Directory / LDAP, domain: infrastructure
+- **Senior IT Systems Engineer – Cybersecurity & Networking** — Motorola Solutions (Schaumburg, IL) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4502690837 · posted 2 days ago
+  Why it fits: Python, Linux, REST APIs, Networking, Network security, domain: security
+
+### Below threshold
+- Senior Software Engineer, Identity & Access Management (FedRAMP) — MongoDB (New York, NY) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4502276862
+- Senior Python Software Engineer — EPAM Systems (Bengaluru, Karnataka, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4502450584
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 8 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 8 searches (skipped, retried first next run): EPAM Systems (Remote), AMD (Remote), skill search 'systems engineer network security' (India), Maersk (United States), Fortinet (India), Marvell (India), ICE (India), Microsoft (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 693 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 10 of 101 slots (26 picked this run): Adobe, Cisco, Commvault, EPAM Systems, Hitachi Vantara, skill search · LinkedIn requests: 16 ok, 18 refused · Careers sites read (jobs in look-back): Sentry 0, Scality 0 · Watch list: added Eurofins (LinkedIn, India + Remote); added Motorola Solutions (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-18 05:06 IST — 15 new matches
 
 ### New matches
