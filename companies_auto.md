@@ -27,3 +27,5 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | SumUp |  |  | active |  | greenhouse sumup | 2026-12-18 |
 | Crusoe |  |  | active |  | ashby crusoe | 2026-12-18 |
 | IBM |  |  | active |  |  | 2026-12-18 |
+| HuntingCube |  |  | active |  |  | 2026-12-18 |
+| Everpure |  |  | active |  |  | 2026-12-18 |

@@ -211,6 +211,15 @@
     "source": "skill search",
     "title": "Senior C++ Software Engineer – Trading Platforms"
   },
+  "4467934226": {
+    "company": "MongoDB",
+    "first_seen": "2026-12-18",
+    "key": "mongodb|seniorsoftwareengineeridentityaccessmanagementfedramp|austin",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Identity & Access Management (FedRamp)"
+  },
   "4471820271": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -258,6 +267,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Platform Software Engineer"
+  },
+  "4476823305": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|seniorsoftwareengineerfullstackgooglecloud|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Full Stack, Google Cloud"
   },
   "4477570675": {
     "company": "Google",
@@ -309,6 +327,13 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer II"
+  },
+  "4482530581": {
+    "company": "NetApp",
+    "dropped": "asks for 8–8 yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "netapp|softwareengineercsystemsprogrammingunix|bengaluru",
+    "title": "Software Engineer (C++ / Systems Programming / Unix)"
   },
   "4483447124": {
     "company": "Marvell Technology",
@@ -370,6 +395,24 @@
     "source": "skill search",
     "title": "Software Engineer C++ - Trading Platform"
   },
+  "4484834464": {
+    "company": "Everpure",
+    "first_seen": "2026-12-18",
+    "key": "everpure|memberoftechnicalstaffportworxbackendgokubernetes|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Member of Technical Staff, Portworx - Backend (Go, Kubernetes)"
+  },
+  "4486844928": {
+    "company": "Datadog",
+    "first_seen": "2026-12-18",
+    "key": "datadog|seniorsoftwareengineerdistributedsystems|paris",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Distributed Systems"
+  },
   "4486846534": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-18",
@@ -404,6 +447,24 @@
     "source": "watched company",
     "title": "Senior Software Engineer (Python/Node.JS , AWS)"
   },
+  "4491620753": {
+    "company": "SumUp",
+    "first_seen": "2026-12-18",
+    "key": "sumup|seniorbackendengineeridentity|berlin",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Backend Engineer - Identity"
+  },
+  "4491693120": {
+    "company": "Vanta",
+    "first_seen": "2026-12-18",
+    "key": "vanta|seniorsoftwareengineeridentity|toronto",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Identity"
+  },
   "4491719063": {
     "company": "BairesDev",
     "first_seen": "2026-12-18",
@@ -421,6 +482,13 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer (Python/Node.JS,AWS)"
+  },
+  "4491946253": {
+    "company": "NetApp",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-18",
+    "key": "netapp|seniorsoftwareengineergolangdistributedkubernetescloud|bengaluru",
+    "title": "Senior Software Engineer (Golang / Distributed / Kubernetes / Cloud)"
   },
   "4491949187": {
     "company": "NetApp",
@@ -449,6 +517,24 @@
     "source": "skill search",
     "title": "Senior Software Developer - Backend"
   },
+  "4492553441": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-18",
+    "key": "nvidia|seniorsystemsoftwareengineeravplatform|punecity",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior System Software Engineer - AV Platform"
+  },
+  "4492553442": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-18",
+    "key": "nvidia|seniorsystemsoftwareengineeravplatform|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior System Software Engineer - AV Platform"
+  },
   "4492923348": {
     "company": "ICEYE",
     "first_seen": "2026-12-12",
@@ -457,6 +543,24 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer"
+  },
+  "4493274444": {
+    "company": "Cisco",
+    "first_seen": "2026-12-18",
+    "key": "cisco|embeddedsoftwareengineerclinuxnetworking5yrs|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Embedded Software Engineer - C, Linux, Networking (5+ yrs)"
+  },
+  "4494367757": {
+    "company": "Google",
+    "first_seen": "2026-12-18",
+    "key": "google|softwareengineerspannerdataprotectioninfraspanner|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer, Spanner Data Protection, Infra Spanner"
   },
   "4496502307": {
     "company": "Nutanix",
@@ -744,6 +848,24 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management (FedRAMP)"
   },
+  "4502362729": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-18",
+    "key": "epamsystems|seniorgolangdeveloper|sofia",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Golang Developer"
+  },
+  "4502367525": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-18",
+    "key": "epamsystems|golangdeveloper|sofia",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Golang Developer"
+  },
   "4502450584": {
     "company": "EPAM Systems",
     "first_seen": "2026-12-18",
@@ -815,6 +937,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer-Windows Cloud Experiences Team"
+  },
+  "4503762248": {
+    "company": "HuntingCube",
+    "first_seen": "2026-12-18",
+    "key": "huntingcube|distributedsystemsengineer|bengalurueast",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Distributed Systems Engineer"
   },
   "4503909002": {
     "company": "Cisco",

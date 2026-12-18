@@ -2,6 +2,51 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-18 22:26 IST — 7 new matches
+
+### New matches
+- **Senior Software Engineer - Distributed Systems** — Datadog (Paris, Île-de-France, France) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4486844928 · posted 2 days ago
+  Why it fits: C++, Go, Distributed systems, High availability, Networking, domain: distributed
+- **Software Engineer, Spanner Data Protection, Infra Spanner** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4494367757 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: data protection
+- **Senior Golang Developer** — EPAM Systems (Sofia, Sofia City, Bulgaria) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502362729 · posted 1 day ago
+  Why it fits: Go, REST APIs, Distributed systems, domain: kubernetes
+- **Golang Developer** — EPAM Systems (Sofia, Sofia City, Bulgaria) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502367525 · posted 1 day ago
+  Why it fits: Go, REST APIs, Distributed systems, domain: kubernetes
+- **Distributed Systems Engineer** — HuntingCube (Bengaluru East, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4503762248 · posted 10 hours ago
+  Why it fits: Go, Python, Distributed systems, High availability, Networking, domain: distributed
+- **Embedded Software Engineer - C, Linux, Networking (5+ yrs)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4493274444 · posted 2 days ago
+  Why it fits: C++, Python, Linux, Networking, Certificate management, domain: infrastructure
+- **Member of Technical Staff, Portworx - Backend (Go, Kubernetes)** — Everpure (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4484834464
+  Why it fits: C++, Go, Distributed systems, domain: kubernetes
+
+### Below threshold
+- Senior Software Engineer, Identity & Access Management (FedRamp) — MongoDB (Austin, TX) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4467934226
+- Senior Software Engineer, Full Stack, Google Cloud — Google (Hyderabad, Telangana, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4476823305
+- Senior System Software Engineer - AV Platform — NVIDIA (Pune City, Maharashtra, India) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4492553441
+- Senior System Software Engineer - AV Platform — NVIDIA (Bengaluru, Karnataka, India) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4492553442
+- Senior Backend Engineer - Identity — SumUp (Berlin, Berlin, Germany) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4491620753
+- Senior Software Engineer, Identity — Vanta (Toronto, Ontario, Canada) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4491693120
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 9 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 9 searches (skipped, retried first next run): Ericsson (India), skill search 'software engineer python REST API' (Remote), EPAM Systems (Remote), Marvell (United States), Marvell (India), AMD (Remote), IBM (Remote), DDN (United States), IBM (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 726 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 9 of 107 slots (27 picked this run): Adobe, Fortinet, Maersk, skill search · LinkedIn requests: 24 ok, 16 refused · Careers sites read (jobs in look-back): SumUp 0, Crusoe 0, Sentry 0, Scality 0 · Watch list: added HuntingCube (LinkedIn, India + Remote); added Everpure (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-18 16:44 IST — 5 new matches
 
 ### New matches
