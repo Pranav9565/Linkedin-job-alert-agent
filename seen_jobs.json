@@ -118,6 +118,13 @@
     "source": "skill search",
     "title": "Senior Backend Software Engineer - Consumer Growth"
   },
+  "4441381073": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsystemsoftwareengineeravplatform|santaclara",
+    "title": "Senior System Software Engineer - AV Platform"
+  },
   "4455775841": {
     "company": "Amazon",
     "first_seen": "2026-12-11",
@@ -177,6 +184,13 @@
     "source": "watched company",
     "title": "Software Engineer (Cloud / Distributed / Java / Python)"
   },
+  "4461343987": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|santaclara",
+    "title": "Senior Systems Software Engineer, Containers and Kubernetes"
+  },
   "4462823377": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -219,6 +233,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management (FedRamp)"
+  },
+  "4468179285": {
+    "company": "Oracle",
+    "first_seen": "2026-12-19",
+    "key": "oracle|seniorsoftwareengineercoreinfrastructurec|seattle",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Core Infrastructure (C++)"
   },
   "4471820271": {
     "company": "Amazon",
@@ -267,6 +290,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Platform Software Engineer"
+  },
+  "4476680732": {
+    "company": "Oracle",
+    "first_seen": "2026-12-19",
+    "key": "oracle|seniorsoftwareengineercoreinfrastructure|nashville",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Core Infrastructure"
   },
   "4476823305": {
     "company": "Google",
@@ -335,12 +367,51 @@
     "key": "netapp|softwareengineercsystemsprogrammingunix|bengaluru",
     "title": "Software Engineer (C++ / Systems Programming / Unix)"
   },
+  "4482536454": {
+    "company": "NetApp",
+    "first_seen": "2026-12-19",
+    "key": "netapp|softwareengineercoresystemsandstoragerolesmultipleindividualcontributorlevels|sanjose",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)"
+  },
   "4483447124": {
     "company": "Marvell Technology",
     "dropped": "asks for 8–18 yrs (I have ~6)",
     "first_seen": "2026-12-18",
     "key": "marvelltechn|networkplatformdevelopmentengineerphyswitchsainossdkl1l2developmentclinuxkernelmacsecserdes|bengaluru",
     "title": "Network Platform Development Engineer (PHY, Switch, SAI, NOS/SDK, L1/L2 Development, C, Linux Kernel, MACsec, SerDes)"
+  },
+  "4483624725": {
+    "company": "Teradata",
+    "first_seen": "2026-12-19",
+    "key": "teradata|aiinfrastructureengineergenerativeaimodelservinggorustgpu|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "skill search",
+    "title": "AI Infrastructure Engineer – Generative AI Model Serving (Go / Rust / GPU)"
+  },
+  "4483824234": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsoftwareengineeraerialplatform|austin",
+    "title": "Senior Software Engineer Aerial Platform"
+  },
+  "4483827151": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsoftwareengineeraerialplatform|redmond",
+    "title": "Senior Software Engineer Aerial Platform"
+  },
+  "4483829123": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsoftwareengineeraerialplatform|hillsboro",
+    "title": "Senior Software Engineer Aerial Platform"
   },
   "4484086355": {
     "company": "Microsoft",
@@ -363,6 +434,15 @@
     "company": "IBM",
     "first_seen": "2026-12-18",
     "key": "ibm|confluentdistributedsystemssoftwareengineerwarpstream|rochester",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Confluent - Distributed Systems Software Engineer - WarpStream"
+  },
+  "4484628520": {
+    "company": "IBM",
+    "first_seen": "2026-12-19",
+    "key": "ibm|confluentdistributedsystemssoftwareengineerwarpstream|armonk",
     "score": 9,
     "skill_ratio": 0.29,
     "source": "skill search",
@@ -430,6 +510,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management"
+  },
+  "4487241924": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|softwareengineerplatformservices|london",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer - Platform Services"
   },
   "4491156397": {
     "company": "Hitachi Vantara",
@@ -507,6 +596,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Engineer, IAM Platform Engineering"
+  },
+  "4492018262": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|embeddedlinuxsoftwareengineernetworkingdevicedriverswithcc58years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Embedded Linux Software Engineer – Networking & Device Drivers with C/C++ |5-8 Years"
   },
   "4492156055": {
     "company": "Ericsson",
@@ -659,6 +757,15 @@
     "source": "watched company",
     "title": "Software Engineering SMTS (Mulesoft)"
   },
+  "4500100656": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-19",
+    "key": "jobgether|seniorsoftwareengineerkongidentity|canada",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Kong Identity"
+  },
   "4500135828": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -667,6 +774,24 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)"
+  },
+  "4500143553": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineersecurityprivacy|hyderabad",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer, Security/Privacy"
+  },
+  "4500144585": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudnetinfra|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud NetInfra"
   },
   "4500299715": {
     "company": "Microsoft",
@@ -749,6 +874,15 @@
     "key": "netapp|seniorsoftwareengineerccfilesystem|bengaluru",
     "title": "Senior Software Engineer (C/C++, File System)"
   },
+  "4501079424": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineerusadcsecurity|herndon",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Development Engineer, US ADC Security"
+  },
   "4501082501": {
     "company": "Amazon Web Services (AWS)",
     "first_seen": "2026-12-18",
@@ -784,6 +918,24 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Development Engineer, AWS Simple Storage Service, S3"
+  },
+  "4501355156": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|softwareengineernetworkingprotocolsbroadbandnetworkgatewaybnglinuxpipelinedebugging49yearsbangalore|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging | 4-9 years | Bangalore)"
+  },
+  "4501372736": {
+    "company": "STACKIT",
+    "first_seen": "2026-12-19",
+    "key": "stackit|seniorsoftwareengineergodataplatformstackitmwd|badfriedrichshall",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "(Senior) Software Engineer - Go / Data Platform - STACKIT (m/w/d)"
   },
   "4501633184": {
     "company": "Oracle",
@@ -848,6 +1000,20 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management (FedRAMP)"
   },
+  "4502328879": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|softwareengineerplatformengineering|santaclara",
+    "title": "Software Engineer, Platform Engineering"
+  },
+  "4502338496": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsoftwareengineeragentinfrastructure|california",
+    "title": "Senior Software Engineer, Agent Infrastructure"
+  },
   "4502362729": {
     "company": "EPAM Systems",
     "first_seen": "2026-12-18",
@@ -875,6 +1041,15 @@
     "source": "watched company",
     "title": "Senior Python Software Engineer"
   },
+  "4502549142": {
+    "company": "Hunter Bond",
+    "first_seen": "2026-12-19",
+    "key": "hunterbond|seniorsoftwareengineerquanttradingcpythonrust|singapore",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer – Quant Trading : C++, Python, Rust"
+  },
   "4502690837": {
     "company": "Motorola Solutions",
     "first_seen": "2026-12-18",
@@ -892,6 +1067,15 @@
     "skill_ratio": 0.5,
     "source": "watched company",
     "title": "Software Engineer | Python, Go and Java | cloud platforms :: (7-10 Years)"
+  },
+  "4503218905": {
+    "company": "simplesurance",
+    "first_seen": "2026-12-19",
+    "key": "simplesuranc|softwareengineeridentityaccessmanagementallgenders|berlin",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer - Identity & Access Management (all genders)"
   },
   "4503234146": {
     "company": "simplesurance",
@@ -2311,6 +2495,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, Alexa Personal Agents"
   },
+  "amzn-10631489": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeramazonknowledgegrapweatherpartnerintegrations|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations"
+  },
   "amzn-10631516": {
     "company": "Amazon",
     "first_seen": "2026-12-17",
@@ -2482,6 +2675,87 @@
     "source": "careers site",
     "title": "Senior Software Dev Engineer, Leo Telemetry Platform"
   },
+  "amzn-10633321": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|seniorsoftwaredevelopmentengineerdeploymentservicesupport|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Deployment Service & Support"
+  },
+  "amzn-10633341": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwareengineeraimlamazonneurontraining|us",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineer- AI/ML, Amazon Neuron Training"
+  },
+  "amzn-10633369": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|seniorsoftwareengineerworldwideamazonstoresfinancetechnology|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Worldwide Amazon Stores Finance Technology"
+  },
+  "amzn-10633411": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|seniorsdeopensearchawsopensearch|us",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior SDE, OpenSearch, AWS OpenSearch"
+  },
+  "amzn-10633418": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeralexaendpointexperiences|in",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer, Alexa Endpoint Experiences"
+  },
+  "amzn-10633428": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeriiswatnt|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer II, SWA-TNT"
+  },
+  "amzn-10633461": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeriibusinessdatatechnologieshuron|us",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Business Data Technologies - Huron"
+  },
+  "amzn-10633736": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevengineeriiaza|us",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Dev Engineer - II, AZA"
+  },
+  "amzn-10633785": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevengineerproductknowledgestore|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer, Product Knowledge Store"
+  },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
     "first_seen": "2026-12-16",
@@ -2508,6 +2782,15 @@
     "skill_ratio": 0.43,
     "source": "careers site",
     "title": "Member of Technical Staff, Flash Blade (File Protocols)"
+  },
+  "gh-purestorage-8440467": {
+    "company": "Pure Storage",
+    "first_seen": "2026-12-19",
+    "key": "purestorage|senioranalyticsplatformengineerreact|bangalore",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "careers site",
+    "title": "Senior Analytics Platform Engineer (React)"
   },
   "gh-purestorage-8461835": {
     "company": "Pure Storage",
@@ -2626,6 +2909,15 @@
     "first_seen": "2026-12-17",
     "key": "salesforce|softwareengineersmts|newyorknewyork",
     "title": "Software Engineer SMTS"
+  },
+  "wd-salesforce-JR368439": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-19",
+    "key": "salesforce|machinelearningengineermts|californiasanfrancisco",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Machine Learning Engineer - MTS"
   },
   "wd-salesforce-JR368588": {
     "company": "Salesforce",

@@ -29,3 +29,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | IBM |  |  | active |  |  | 2026-12-18 |
 | HuntingCube |  |  | active |  |  | 2026-12-18 |
 | Everpure |  |  | active |  |  | 2026-12-18 |
+| Hunter Bond |  |  | active |  |  | 2026-12-19 |
+| Oracle |  |  | active |  |  | 2026-12-19 |
+| Jobgether |  |  | active |  | lever jobgether | 2026-12-19 |

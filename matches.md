@@ -2,6 +2,79 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-19 05:09 IST — 14 new matches
+
+### New matches
+- **Senior Analytics Platform Engineer (React)** — Pure Storage (Bangalore, India) · score 10/10 · skills 5/14 (36%) · via careers site
+  https://job-boards.greenhouse.io/purestorage/jobs/8440467
+  Why it fits: Linux, Disaster recovery, Networking, Network security, Generative AI, domain: platform
+- **Senior Software Engineer – Quant Trading : C++, Python, Rust** — Hunter Bond (Singapore, Singapore) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4502549142 · posted 7 hours ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: distributed
+- **Senior Software Engineer, Core Infrastructure (C++)** — Oracle (Seattle, WA) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4468179285 · posted 1 day ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Kong Identity** — Jobgether (Canada) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4500100656 · posted 3 days ago
+  Why it fits: Go, REST APIs, Distributed systems, High availability, Network security, Certificate management, domain: identity
+- **Software Engineer III, Infrastructure, Google Cloud NetInfra** — Google (Sunnyvale, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4500144585
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging | 4-9 years | Bangalore)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4501355156
+  Why it fits: C++, Python, Linux, Networking, Certificate management, Generative AI, domain: platform
+- **Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)** — NetApp (San Jose, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4482536454
+  Why it fits: C++, Linux, Distributed systems, High availability, Networking, domain: storage
+- **AI Infrastructure Engineer – Generative AI Model Serving (Go / Rust / GPU)** — Teradata (Hyderabad, Telangana, India) · score 10/10 · skills 7/14 (50%) · via skill search
+  https://www.linkedin.com/jobs/view/4483624725
+  Why it fits: C++, Go, Python, REST APIs, Distributed systems, Networking, Generative AI, domain: infrastructure
+- **Embedded Linux Software Engineer – Networking & Device Drivers with C/C++ |5-8 Years** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4492018262
+  Why it fits: C++, Linux, Networking, Certificate management, domain: security
+- **Software Engineer- AI/ML, Amazon Neuron Training** — Amazon (US, WA, Seattle) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training
+  Why it fits: C++, Distributed systems, Generative AI, domain: distributed
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Armonk, NY) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4484628520 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Software Engineer - Platform Services** — Cisco (London, England, United Kingdom) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4487241924 · posted 1 day ago
+  Why it fits: Go, Python, Networking, domain: platform
+- **Software Engineer - Identity & Access Management (all genders)** — simplesurance (Berlin, Germany) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503218905 · posted 1 day ago
+  Why it fits: Go, Distributed systems, Certificate management, domain: identity
+- **Software Engineer, Security/Privacy** — Google (Hyderabad, Telangana, India) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4500143553
+  Why it fits: C++, Go, Python, Networking, domain: security
+
+### Below threshold
+- Senior Software Engineer, Core Infrastructure — Oracle (Nashville, TN) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4476680732
+- Software Development Engineer II, SWA-TNT — Amazon (US, TN, Nashville) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10633428/software-development-engineer-ii-swa-tnt
+- Software Development Engineer II, Business Data Technologies - Huron — Amazon (US, MI, Detroit) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10633461/software-development-engineer-ii-business-data-technologies-huron
+- Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations — Amazon (US, CA, Sunnyvale) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10631489/software-development-engineer-amazon-knowledge-grap-weather-partner-integrations
+- Software Dev Engineer - II, AZA — Amazon (US, WA, Bellevue) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10633736/software-dev-engineer-ii-aza
+- Software Development Engineer, US ADC Security — Amazon (Herndon, VA) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4501079424
+- Machine Learning Engineer - MTS — Salesforce (California - San Francisco; California - Palo Alto; Washington - Bellevue) · score 6/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439
+- Senior SDE, OpenSearch, AWS OpenSearch — Amazon (US, CA, Santa Clara) · score 6/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10633411/senior-sde-opensearch-aws-opensearch
+- Software Dev Engineer, Product Knowledge Store — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store
+- Senior Software Engineer, Worldwide Amazon Stores Finance Technology — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10633369/senior-software-engineer-worldwide-amazon-stores-finance-technology
+- (Senior) Software Engineer - Go / Data Platform - STACKIT (m/w/d) — STACKIT (Bad Friedrichshall, Baden-Württemberg, Germany) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4501372736
+- Software Development Engineer, Alexa Endpoint Experiences — Amazon (IN, MH, Pune) · score 5/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences
+- Senior Software Development Engineer, Deployment Service & Support — Amazon (US, MA, Wilmington) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10633321/senior-software-development-engineer-deployment-service-support
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 2 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 6 searches (skipped, retried first next run): Marvell (India), Everpure (India), IBM (Remote), AMD (Remote), ICE (Remote), Ericsson (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 734 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 20 of 111 slots (28 picked this run): Autodesk, DDN, Dell, EPAM Systems, Ericsson, Eurofins, Everpure, HuntingCube, Maersk, Marvell, NVIDIA, Nutanix, SonicWall, skill search · LinkedIn requests: 42 ok, 11 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 5, Salesforce 7, Amazon 88, Datadog 0, Cloudflare 0, Atto Trading 0 · Watch list: added Hunter Bond (LinkedIn, India + Remote); added Oracle (LinkedIn, India + Remote); added Jobgether (lever jobgether) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-18 22:26 IST — 7 new matches
 
 ### New matches
