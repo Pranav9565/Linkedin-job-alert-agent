@@ -40,6 +40,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer - Distributed Systems"
   },
+  "4403227842": {
+    "company": "SumUp",
+    "first_seen": "2026-12-18",
+    "key": "sumup|seniormidsoftwareengineergolangpaymentsplatform|sofia",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "(Senior/Mid) Software Engineer, Golang - Payments Platform"
+  },
   "4424477468": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -241,6 +250,15 @@
     "key": "marvelltechn|networkplatformdevelopmentengineerswitchsainossdkroutingtunnelingoverlayprotocolsl2l3developmentclinuxkerneldpdk|hyderabad",
     "title": "Network Platform Development Engineer (Switch, SAI, NOS/SDK, Routing/Tunneling/Overlay protocols, L2/L3 Development, C, Linux Kernel, DPDK)"
   },
+  "4476492789": {
+    "company": "Oracle",
+    "first_seen": "2026-12-18",
+    "key": "oracle|seniorplatformsoftwareengineer|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Platform Software Engineer"
+  },
   "4477570675": {
     "company": "Google",
     "first_seen": "2026-12-18",
@@ -325,6 +343,15 @@
     "source": "skill search",
     "title": "Confluent - Distributed Systems Software Engineer - WarpStream"
   },
+  "4484642001": {
+    "company": "IBM",
+    "first_seen": "2026-12-18",
+    "key": "ibm|confluentdistributedsystemssoftwareengineerwarpstream|boston",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Confluent - Distributed Systems Software Engineer - WarpStream"
+  },
   "4484672543": {
     "company": "Instructure",
     "first_seen": "2026-12-18",
@@ -342,6 +369,24 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Software Engineer C++ - Trading Platform"
+  },
+  "4486846534": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-18",
+    "key": "jpmorganchas|pythonsoftwareengineeriii|glasgow",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Python Software Engineer III"
+  },
+  "4487067898": {
+    "company": "Crusoe",
+    "first_seen": "2026-12-18",
+    "key": "crusoe|seniorsoftwareengineeridentityaccessmanagement|sanfrancisco",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Identity & Access Management"
   },
   "4491156397": {
     "company": "Hitachi Vantara",
@@ -608,6 +653,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Development Engineer II, AWS Identity - IAM Identity Center"
+  },
+  "4501174096": {
+    "company": "Oracle",
+    "first_seen": "2026-12-18",
+    "key": "oracle|seniorplatformsoftwareengineercclanguage|noida",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Platform Software Engineer (C/C++ Language)"
   },
   "4501175305": {
     "company": "CareerXperts Consulting",
@@ -1597,6 +1651,15 @@
     "source": "careers site",
     "title": "Software Development Engineer, ACE RTX"
   },
+  "amzn-10628367": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "key": "amazon|seniorsoftwaredevelopmentengineerprimevideooffersexpansion|in",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Prime Video Offers Expansion"
+  },
   "amzn-10628397": {
     "company": "Amazon",
     "first_seen": "2026-12-15",
@@ -1891,6 +1954,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Senior Software Engineer, Interfaces and Contracts, Amazon LEO, D2D Software"
+  },
+  "amzn-10630472": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "key": "amazon|seniorsoftwareengineerrequirementsamazonleod2dsoftware|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Requirements, Amazon LEO, D2D Software"
   },
   "amzn-10630477": {
     "company": "Amazon",
@@ -2260,6 +2332,24 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Software Development Engineer II, Alexa Excellence"
+  },
+  "amzn-10632736": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "key": "amazon|softwaredevelopmentengineeramazoncloudmanagementfoundations|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, Amazon Cloud Management Foundations"
+  },
+  "amzn-10632744": {
+    "company": "Amazon",
+    "first_seen": "2026-12-18",
+    "key": "amazon|seniorsoftwaredevengineerleotelemetryplatform|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Dev Engineer, Leo Telemetry Platform"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",

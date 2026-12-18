@@ -2,6 +2,44 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-18 16:44 IST — 5 new matches
+
+### New matches
+- **(Senior/Mid) Software Engineer, Golang - Payments Platform** — SumUp (Sofia, Sofia City, Bulgaria) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4403227842 · posted 23 hours ago
+  Why it fits: Go, Python, Distributed systems, High availability, domain: platform
+- **Senior Software Engineer, Identity & Access Management** — Crusoe (San Francisco, CA) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4487067898 · posted 1 day ago
+  Why it fits: Go, REST APIs, Distributed systems, Network security, domain: identity
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Boston, KY) · score 9/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4484642001 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Senior Software Development Engineer, Prime Video Offers Expansion** — Amazon (IN, KA, Bengaluru) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion
+  Why it fits: Distributed systems, High availability, Generative AI, domain: distributed
+- **Software Development Engineer, Amazon Cloud Management Foundations** — Amazon (US, WA, Seattle) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations
+  Why it fits: C++, REST APIs, Distributed systems, domain: cloud
+
+### Below threshold
+- Senior Platform Software Engineer — Oracle (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4476492789
+- Python Software Engineer III — JPMorganChase (Glasgow, Scotland, United Kingdom) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4486846534
+- Senior Platform Software Engineer (C/C++ Language) — Oracle (Noida, Uttar Pradesh, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4501174096
+- Senior Software Dev Engineer, Leo Telemetry Platform — Amazon (US, WA, Redmond) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10632744/senior-software-dev-engineer-leo-telemetry-platform
+- Senior Software Engineer, Requirements, Amazon LEO, D2D Software — Amazon (US, WA, Redmond) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10630472/senior-software-engineer-requirements-amazon-leo-d2d-software
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 4 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 7 searches (skipped, retried first next run): skill search 'senior C++ engineer' (India), Eurofins (Remote), Dell (Remote), Marvell (United States), Adobe (Remote), Maersk (United States), Fortinet (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 729 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 16 of 105 slots (27 picked this run): AMD, Autodesk, Ciena, Eurofins, Fortinet, Google, ICE, JPMorgan, Microsoft, Motorola Solutions, NetApp, skill search · LinkedIn requests: 22 ok, 17 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 4, Salesforce 5, Amazon 81, Datadog 0, Cloudflare 0, Atto Trading 0 · Watch list: added SumUp (greenhouse sumup); added Crusoe (ashby crusoe); added IBM (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-18 10:41 IST — 4 new matches
 
 ### New matches

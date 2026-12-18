@@ -24,3 +24,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Scality |  |  | active |  | lever scality | 2026-12-18 |
 | Eurofins |  |  | active |  |  | 2026-12-18 |
 | Motorola Solutions |  |  | active |  |  | 2026-12-18 |
+| SumUp |  |  | active |  | greenhouse sumup | 2026-12-18 |
+| Crusoe |  |  | active |  | ashby crusoe | 2026-12-18 |
+| IBM |  |  | active |  |  | 2026-12-18 |
