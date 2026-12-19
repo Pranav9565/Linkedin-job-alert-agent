@@ -2,6 +2,142 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-19 10:30 IST — 7 new matches
+
+### New matches
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Tucson, AZ) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502579047 · posted 5 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Lowell, MA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502577059 · posted 5 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Senior Software Engineer - Confluent, Product Security Access Management** — IBM (Research Park, CA) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502578192 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: security
+- **Sr. IAM Platform Engineer-P3 (OKTA & SailPoint)** — OP (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4502527930 · posted 13 hours ago
+  Why it fits: Python, REST APIs, Network security, Active Directory / LDAP, domain: platform
+- **Senior Software Developer, Revit (AWS)** — Autodesk (Montreal, Quebec, Canada) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4503314085 · posted 5 hours ago
+  Why it fits: C++, Python, REST APIs, Distributed systems, Disaster recovery, Networking, domain: platform
+- **Software Engineer III, Infrastructure, Geo** — Google (Mountain View, CA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4492119278
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Networking Software Engineer** — Jobgether (New Zealand (Remote)) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://jobs.lever.co/jobgether/47152cf9-32f3-44f5-884a-d751f3bc1079
+  Why it fits: Linux, Distributed systems, Networking, domain: distributed
+
+### Below threshold
+- Backend Software Engineer — Jobgether (India (Remote)) · score 8/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/e1c0bc61-8d3d-45f8-9b1f-5eaae45540dd
+- Cloud / Infrastructure Engineer (Azure / AWS) — Jobgether (Poland (Remote)) · score 8/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/90dd80c6-e631-445e-9dc7-ed8656488fda
+- Senior Software Engineer, Identity & Access Management (FedRamp) — MongoDB (Palo Alto, CA) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4467923282
+- Member of Technical Staff, Security — Jobgether (Canada (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/1ced3060-45d2-4c23-be05-82f2feb9fc66
+- Mid Level Golang Developer — Jobgether (Brazil (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/03c19873-88d3-4d11-b2d3-0fede8a70db8
+- SaS Developer — Jobgether (US (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/8300b9b8-bec4-4978-84f9-01fb5ee9d66d
+- Senior AI Platform Developer — Jobgether (Canada (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/be545900-b8fc-4423-9503-ded5c9b82167
+- Senior Backend Developer (Java/Spring) — Jobgether (Brazil (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/130acab5-d45b-49b2-a9be-477c1aa3a971
+- Senior Backend Developer (Java/Spring) — Jobgether (Mexico (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/6c8242e3-7b46-4122-b1ab-12f733533708
+- Senior Backend Engineer (Python) - US Public Sector — Jobgether (US (Remote)) · score 7/10 · skills 2/14 (14%) · https://jobs.lever.co/jobgether/13c23462-b2ec-4828-a510-b1be02aeeca4
+- Senior Java Software Engineer — Jobgether (Spain (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/9f6d10fc-3c8c-4dfa-ba75-16e200684acf
+- Senior Platform Engineer — Jobgether (Australia (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/6b86db50-0a38-4aaf-ae1c-44f473df0ca0
+- Senior Platform Engineer (Crossplane) — Jobgether (Brazil (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/06885142-da47-4aed-82a0-9b21efd9ca99
+- Senior Software Engineer – ML Distributed Training Platform — Jobgether (Mexico (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/ba32a566-902a-4147-b091-d86540482d0f
+- Senior Software Engineer — AI-Native Product Builder — Jobgether (Brazil (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/63d2c724-c89c-4a32-9d6f-306d165d2da3
+- Application Developer-Cloud FullStack — IBM (Bengaluru, Karnataka, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4485802997
+- Senior Platform Software Engineer — Oracle (Austin, TX) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4502074742
+- Senior Platform Software Engineer — Oracle (Bengaluru, Karnataka, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4502570812
+- Senior Software Engineer, Developer Tools for Cloud — NVIDIA (Seattle, WA) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4492404105
+- BI Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/dd18bb49-d129-472f-a26b-963e91a9f2d8
+- C/Linux Programmer Analyst — Jobgether (US (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/c32a9e4c-e4f6-44b0-bc32-c2d7fbe2cdb7
+- Chief Java Software Engineer (Security Engineering) — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d
+- Data Platform Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff
+- Desenvolvedor Backend Pleno - NodeJS/Java/Python — Jobgether (Brazil (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/56a3bf98-e0aa-4d04-91de-4e1a46020843
+- Looker Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/d49bf191-0ca3-4aad-a50f-be83eb694ea9
+- OpenStack Developer — Jobgether (Canada (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/309e1918-4800-4360-8f62-bd2f568c46da
+- PESSOA DESENVOLVEDORA SÊNIOR (BACK-END) — Jobgether (Brazil (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/c8fa83db-5c1c-4271-932d-b9aa8546ce7e
+- Platform Engineer — Jobgether (India (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bb31269f-67c9-4964-bedc-edf9c96dc47b
+- Power BI Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0807b87e-21f6-41bd-8c42-f9dc2826705b
+- Senior .NET Backend Developer (Lost) — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/7e2b20d3-a92b-4523-8d79-22eb70f32619
+- Senior .NET Developer — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/9ce0e959-3d6b-4435-9d42-1dc650153635
+- Senior Agentic Software Engineer — Jobgether (Canada (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/6e84ab9b-62da-4de6-af0e-5fc6e20646c9
+- Senior Backend Engineer (.NET / SQL Server) — Jobgether (Mexico (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/cd0a2996-6500-464b-b186-047336e14777
+- Senior Backend Software Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0a104bec-b402-4352-9cac-eac25a41d9b5
+- Senior Backend, Data & ML Developer — Jobgether (India (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/640433b0-a2ae-40ca-b282-812d86f42b86
+- Senior C/Unix Developer — Jobgether (US (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/a7671aea-1414-4c19-88c5-6ee0983f7791
+- Senior Developer/Analyst, Data Governance — Jobgether (Canada (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/61d1e934-40ba-463c-9619-dbb8bc64fa9e
+- Senior Full Stack Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/6d426cb7-dca3-45f6-917a-4c3790d4ce0e
+- Senior Full Stack Software Engineer (C#/.NET and Angular) — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/14969bfb-b42b-44bd-8524-9c3a3b76831a
+- Senior IT Systems Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/fc5f1087-2c44-495e-8bd2-2cbdf0dd5c7d
+- Senior Java Backend Engineer — Jobgether (India (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/fb4c6d54-3434-4d42-aa4b-1d7c68eeb266
+- Senior Java Software Engineer (Security Engineering) — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa
+- Senior Platform Engineer (Azure) — Jobgether (Netherlands (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/8ddbbc86-4f3e-4d8f-8ad7-4f5cbb5d94a2
+- Senior Power BI Developer / Senior Data Analytics Specialist — Jobgether (Ireland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/b3d9c393-4a6e-4d71-9569-0a3ee4ffb581
+- Senior SAP ATTP Developer — Jobgether (India (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/5e439104-686b-48c7-bb7c-6b88398ccaf6
+- Senior ServiceNow Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/264b8679-feb6-489a-a07d-94e9958243ed
+- Senior Software Developer | Integration — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/440fbe5d-1271-42eb-b65a-fd59b067808c
+- Senior Software Developer, Search — Jobgether (Canada (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bd1ea402-2142-4481-936a-bf535ff5128a
+- Senior Software Engineer — Jobgether (Poland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/1025a962-88e7-42a6-8a64-adf964207dd6
+- Senior Software Engineer — Jobgether (India (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/30fd5b47-3c59-4cf5-b043-888478c6224e
+- Senior Software Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/66f92edd-eda3-47f7-9f42-f7b1e6a6189b
+- Senior Software Engineer - Full Stack development — Jobgether (Canada (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/42fe5836-d01b-4cf8-a1d4-a26836f908f8
+- Senior Software Engineer - Rust - Consumer Growth — Jobgether (South Africa (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/20c51cd8-6fc2-41a5-ab47-fa5dd9b1f66c
+- Senior Software Engineer, AI — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/21d044ad-e90c-4c9d-b1ad-eeb5f158b6d7
+- Senior Software Engineer, Core Platform — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0d833fdf-78c8-4666-a8ab-9c75fb8513fe
+- Senior Systems Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ff8e852a-a009-49f1-923b-f22ba61d5c23
+- Senior Web Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/55e7212d-5e18-4d26-977b-d1b86ca7ec18
+- Software Engineer – Integrations — Jobgether (US (Remote)) · score 6/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/487193fc-669e-4acd-a40d-2b4152d4cb54
+- Software Engineer II - IntelliScript — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/03f55b9a-3e08-44a7-bda1-61e8ebf9dd32
+- Sr Backend Data Engineer — Jobgether (Mexico (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/8f6d2895-ad19-4330-85d8-eae2f221ed4f
+- Systems Engineer, Mid-Market, Commercial — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/a72139f7-4d5d-42b9-b618-8d94cd5f54f9
+- (Senior) Software Engineer - Go / Data Platform - STACKIT (m/w/d) — Schwarz Digits (Bad Friedrichshall, Baden-Württemberg, Germany) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4500159630
+- Software Engineer, Identity Platform — OpenAI (San Francisco, CA) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4492103471
+- Software Engineer, Agent Identity — OpenAI (Mountain View, CA) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4492117074
+- AEM Backend Developer (cockpit) — Jobgether (Brazil (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f1662ecb-aa69-484d-9c24-e524981ec244
+- Appian Developer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/a3e45443-6d57-4af7-962f-4c5d9b126779
+- Application Developer (Java, C, SQL) — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/219cfa2f-204e-4ae8-bb0e-ca875bd7e36d
+- C# .Net Application Developer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/4b0a7e5a-129a-46dc-87ad-4d8b63bbbc28
+- Developer Advocate, AI Enablement — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/8202d80f-79af-4bab-b281-42557a950a40
+- Microsoft Dynamics 365: Business Central (BC) Developer — Jobgether (Canada (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f781ab56-df60-447f-b3e7-d18dd6575c73
+- Safety Engineer (Backend Leaning) — Jobgether (Ireland (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/86c86306-2a12-4ea2-820c-bd3883fc2929
+- SAP Analytics Cloud Developer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/28a7e52c-458d-409a-9dbb-ac883b9cd91a
+- Senior Analyst, HRIS - ServiceNow HRSD Developer/Administrator — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/46a970e7-c109-44c6-98a5-902d0e24c273
+- Senior Backend Engineer, Payroll Core & Experience — Jobgether (Canada (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ac07ded7-cdf6-4685-a5cc-68e316ca4163
+- Senior Backend Engineer, Payroll Core & Experience (GMT-4 GMT-5, GMT-6 preferred) — Jobgether (Mexico (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/abb75600-405b-4cde-bebf-68d69c506a52
+- Senior Consultant / Software Engineer Java m/w/d — Jobgether (Germany (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bc75bf08-ab5e-4354-b0b1-60bba8f98ff9
+- Senior CRM Developer — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/1149e6b6-659a-4c1d-8d5d-7a11b3562356
+- Senior Java Backend Developer — Jobgether (Austria (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/482db472-33e9-49dd-9a0b-02111e095bcd
+- Senior Platform Engineer (Azure) | NDA — Jobgether (Germany (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/5a63ada3-3dca-40ec-ae76-f78e2c9b0de4
+- Senior React Native / React Developer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0b01d057-4314-4de2-8993-d243e55aab53
+- Senior Software developer — Jobgether (Canada (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/191d0d74-2c40-4130-bab2-4408a7ddb40e
+- Senior Software Engineer, Backend (Analytics Engineering EU) — Jobgether (Poland (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/9dfb335d-099c-47e3-938a-1ff7e30f6cb7
+- Senior Software Engineer, Integration & Scheduling — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/b97c456f-8a63-4513-bfc3-ac0ac838284c
+- Senior Software Engineer, Marketing Systems — Jobgether (Czechia (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/38eba909-27ea-4e28-be46-2bf721961aa5
+- Senior Software Engineer, Marketing Systems — Jobgether (Finland (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/67ac6776-798d-4efc-a276-ef6e9ca2e55b
+- Senior Software Engineer, Marketing Systems — Jobgether (Norway (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/8e60e7b4-5878-493d-92d9-1d00ac742a08
+- Senior Software Engineer, Product Engineering (Full Stack) — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ba22a322-c387-40ef-9e32-5f28d026b69c
+- Senior Specialist, Application Developer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/7a69aaad-d6fe-4bd6-94b1-c0956ac9ac56
+- Software Engineer — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/3a1f77e3-d9bd-4d45-adc1-a5eda4ce331b
+- Software Engineer — Jobgether (US (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/a88913bf-938d-4c90-8c8a-32bf6c986a43
+- Software Engineer (SDE 3) — Jobgether (Portugal (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/889f8da6-96b8-4895-ae93-cede05b3630a
+- Software Engineer II — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/e476260c-f14f-4948-bfa0-353c0525e4c4
+- Software Engineer II (ServiceNow Developer) — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/5ec7c5df-edd0-468a-badc-f51d86a893c8
+- Software Engineer III Java/Kotlin — Jobgether (Canada (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f26071d9-d6f0-4244-9052-4c8df04a41d9
+- Software Engineer- Delphi — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/75aee500-d8fe-4bfd-84a5-9174d48ceb22
+- Sr. SDE (Forward Deployment Engineer) — Jobgether (India (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/dc5ed77f-d92a-44ef-b33f-01794e529e36
+- Systems Engineer (L1.5–L2 - Microsoft 365) — Jobgether (South Africa (Remote)) · score 5/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/5105c285-3346-476d-b938-b223cb7a12c0
+- Application Developer-Azure Cloud FullStack — IBM (Bengaluru, Karnataka, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4485814414
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- 1 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): JPMorgan (India), Hunter Bond (Remote), ICE (Remote), Marvell (India), Google (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 754 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 22 of 112 slots (28 picked this run): AMD, Autodesk, Ciena, Commvault, EPAM Systems, Ericsson, Everpure, Hitachi Vantara, Hunter Bond, IBM, NVIDIA, Nutanix, Oracle, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 38 ok, 12 refused · Careers sites read (jobs in look-back): Jobgether 94, Adobe 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-19 05:09 IST — 14 new matches
 
 ### New matches
