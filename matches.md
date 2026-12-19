@@ -2,6 +2,79 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-19 21:33 IST — 17 new matches
+
+### New matches
+- **Software Engineer – Identity & Access Management** — Lambda (Bellevue Office; San Jose Office (First St); San Francisco Office (Fremont St) (Remote)) · score 10/10 · skills 3/14 (21%) · via careers site
+  https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a
+  Why it fits: Go, Python, Certificate management, domain: identity
+- **Software Engineer (IAM Platform)** — Autodesk (Singapore, Singapore) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4495092459 · posted 55 minutes ago
+  Why it fits: Go, Python, REST APIs, Distributed systems, High availability, domain: platform
+- **Software Engineer (Backend| Python| Docker| Kubernetes| 3-6 Years)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4495806402 · posted 23 hours ago
+  Why it fits: Python, REST APIs, Networking, Certificate management, Generative AI, domain: kubernetes
+- **Software Engineer- C/C++, Python, Networking** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4495812222 · posted 21 hours ago
+  Why it fits: C++, Python, Linux, Networking, Certificate management, Generative AI, domain: security
+- **Software Engineer (Backend| Python| Docker| Kubernetes| 6-8 Years)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 8/14 (57%) · via watched company
+  https://www.linkedin.com/jobs/view/4495814189 · posted 22 hours ago
+  Why it fits: Go, Python, REST APIs, Distributed systems, High availability, Networking, Certificate management, Generative AI, domain: kubernetes
+- **Software Engineer – Identity & Access Management** — Lambda (Bellevue, WA) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504312848 · posted 5 hours ago
+  Why it fits: Go, Python, Certificate management, domain: identity
+- **Senior Systems Software Engineer, Accelerated Kubernetes Performance and Scale - DGX Cloud** — NVIDIA (Santa Clara, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4500655821
+  Why it fits: Go, Python, Distributed systems, Networking, domain: kubernetes
+- **Senior Software Engineer, Kong Identity** — Kong (Toronto, Ontario, Canada) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4501039715
+  Why it fits: Go, REST APIs, Distributed systems, High availability, Certificate management, Generative AI, domain: identity
+- **Senior Software Engineer, Infrastructure, AI and Infrastructure** — Google (Kirkland, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4464519322
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, Infrastructure, Google Cloud Security and Privacy** — Google (Sunnyvale, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4490873150
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer, Finance and Growth Platform, Payments** — Google (Singapore) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4491193364
+  Why it fits: C++, Go, Python, Distributed systems, High availability, Networking, Generative AI, domain: platform
+- **Software Engineer III, Infrastructure, Google Cloud Security and Privacy** — Google (San Francisco, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4499337648
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Google Cloud Business Platform** — Google (Hyderabad, Telangana, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4499370796
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: cloud
+- **Senior Software Engineer** — Lambda (San Francisco Office (Fremont St); Bellevue Office (Remote)) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://jobs.ashbyhq.com/Lambda/56d8d1f1-d247-41b3-93e0-359160ef2ed2
+  Why it fits: Go, Python, Distributed systems, domain: cloud
+- **Storage - Software Engineer - Block** — Scaleway (Paris, Île-de-France, France) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4494214170 · posted 2 hours ago
+  Why it fits: Go, Linux, Networking, domain: storage
+- **Software Engineer III, Infrastructure, Google Cloud Platforms** — Google (Sunnyvale, CA) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4491822674
+  Why it fits: C++, Distributed systems, Networking, domain: infrastructure
+- **Infrastructure Engineer (Network Firewall Engineer)** — NatWest Group (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4500804275
+  Why it fits: Python, Networking, Network security, domain: infrastructure
+
+### Below threshold
+- Software Engineer, Streaming Platform — Autodesk (Singapore, Singapore) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4503936449
+- AI Infrastructure (MLOps) Software Engineer : Python : New York : $400k+ — Hunter Bond (New York, United States) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4502548226
+- SDE II, Identity-IAM, AWS IAM Distributed Database System — Amazon Web Services (AWS) (Seattle, WA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4455931376
+- Software Development Engineer, Last Mile Platform Services, SDE — Amazon (Bengaluru, Karnataka, India) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4494402059
+- Software Engineer – Identity Management — eBay (Austin, TX) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4498334142
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 4 searches (skipped, retried first next run): Commvault (United States), skill search 'hiring senior software engineer' (India), skill search 'software engineer distributed systems' (India), FlexTrade (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 803 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 25 of 115 slots (29 picked this run): Adobe, Ciena, Cisco, EPAM Systems, FlexTrade, Hitachi Vantara, JPMorgan, Marvell, Microsoft, NVIDIA, Nutanix, SentinelOne, skill search · LinkedIn requests: 46 ok, 9 refused · Careers sites read (jobs in look-back): Lambda 2, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 76 · Watch list: added Kong (ashby kong); added Scaleway (lever scaleway); added NatWest Group (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-19 16:13 IST — 21 new matches
 
 ### New matches

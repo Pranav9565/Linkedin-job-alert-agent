@@ -33,3 +33,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Oracle |  |  | active |  |  | 2026-12-19 |
 | Jobgether |  |  | active |  | lever jobgether | 2026-12-19 |
 | Lambda |  |  | active |  | ashby lambda | 2026-12-19 |
+| Kong |  |  | active |  | ashby kong | 2026-12-19 |
+| Scaleway |  |  | active |  | lever scaleway | 2026-12-19 |
+| NatWest Group |  |  | active |  |  | 2026-12-19 |

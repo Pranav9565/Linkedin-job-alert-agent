@@ -169,6 +169,15 @@
     "source": "watched company",
     "title": "Software Development Engineer, AWS IAM Distributed Database System"
   },
+  "4455931376": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-19",
+    "key": "amazonwebser|sdeiiidentityiamawsiamdistributeddatabasesystem|seattle",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "SDE II, Identity-IAM, AWS IAM Distributed Database System"
+  },
   "4458907228": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -221,6 +230,15 @@
     "company": "Google",
     "first_seen": "2026-12-10",
     "key": "google|seniorsoftwareengineerinfrastructureaiandinfrastructure|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, AI and Infrastructure"
+  },
+  "4464519322": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructureaiandinfrastructure|kirkland",
     "score": 10,
     "skill_ratio": 0.36,
     "source": "watched company",
@@ -599,6 +617,15 @@
     "source": "watched company",
     "title": "Software Engineer - Platform Services"
   },
+  "4490873150": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudsecurityandprivacy|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Security and Privacy"
+  },
   "4491156397": {
     "company": "Hitachi Vantara",
     "first_seen": "2026-12-10",
@@ -606,6 +633,15 @@
     "skill_ratio": 0.36,
     "source": "skill search",
     "title": "Senior Software Development Engineer - C++"
+  },
+  "4491193364": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineerfinanceandgrowthplatformpayments|singapore",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "watched company",
+    "title": "Software Engineer, Finance and Growth Platform, Payments"
   },
   "4491199360": {
     "company": "Autodesk",
@@ -641,6 +677,15 @@
     "skill_ratio": 0.0,
     "source": "skill search",
     "title": "Senior Backend Engineer – Identity Platform - Remote Work | REF#303830"
+  },
+  "4491822674": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudplatforms|sunnyvale",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
   },
   "4491832337": {
     "company": "Autodesk",
@@ -775,6 +820,15 @@
     "source": "watched company",
     "title": "Embedded Software Engineer - C, Linux, Networking (5+ yrs)"
   },
+  "4494214170": {
+    "company": "Scaleway",
+    "first_seen": "2026-12-19",
+    "key": "scaleway|storagesoftwareengineerblock|paris",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Storage - Software Engineer - Block"
+  },
   "4494367757": {
     "company": "Google",
     "first_seen": "2026-12-18",
@@ -783,6 +837,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer, Spanner Data Protection, Infra Spanner"
+  },
+  "4494402059": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineerlastmileplatformservicessde|bengaluru",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Development Engineer, Last Mile Platform Services, SDE"
   },
   "4495013426": {
     "company": "Google",
@@ -801,6 +864,42 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
+  },
+  "4495092459": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-19",
+    "key": "autodesk|softwareengineeriamplatform|singapore",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer (IAM Platform)"
+  },
+  "4495806402": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|softwareengineerbackendpythondockerkubernetes36years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer (Backend| Python| Docker| Kubernetes| 3-6 Years)"
+  },
+  "4495812222": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|softwareengineerccpythonnetworking|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Software Engineer- C/C++, Python, Networking"
+  },
+  "4495814189": {
+    "company": "Cisco",
+    "first_seen": "2026-12-19",
+    "key": "cisco|softwareengineerbackendpythondockerkubernetes68years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.57,
+    "source": "watched company",
+    "title": "Software Engineer (Backend| Python| Docker| Kubernetes| 6-8 Years)"
   },
   "4496502307": {
     "company": "Nutanix",
@@ -849,6 +948,15 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Medior Software Engineer on Hybrid Cloud DataStore"
+  },
+  "4498334142": {
+    "company": "eBay",
+    "first_seen": "2026-12-19",
+    "key": "ebay|softwareengineeridentitymanagement|austin",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "skill search",
+    "title": "Software Engineer – Identity Management"
   },
   "4498336315": {
     "company": "Oracle",
@@ -917,6 +1025,31 @@
     "dropped": "asks for 15+ years",
     "first_seen": "2026-12-09",
     "title": "Technical Staff, Software Engineer - IT"
+  },
+  "4499326398": {
+    "company": "Google",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwaredevelopergooglecloud|waterloo",
+    "title": "Senior Software Developer, Google Cloud"
+  },
+  "4499337648": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudsecurityandprivacy|sanfrancisco",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Security and Privacy"
+  },
+  "4499370796": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineergooglecloudbusinessplatform|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Google Cloud Business Platform"
   },
   "4499640073": {
     "company": "Roblox",
@@ -1099,12 +1232,39 @@
     "source": "skill search",
     "title": "Senior Software Engineer - C/C++ with Firmware & Networking(Layer2/Layer 3) |8-12 years"
   },
+  "4500655821": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsystemssoftwareengineeracceleratedkubernetesperformanceandscaledgxcloud|santaclara",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Systems Software Engineer, Accelerated Kubernetes Performance and Scale - DGX Cloud"
+  },
+  "4500804275": {
+    "company": "NatWest Group",
+    "first_seen": "2026-12-19",
+    "key": "natwestgroup|infrastructureengineernetworkfirewallengineer|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Infrastructure Engineer (Network Firewall Engineer)"
+  },
   "4500875103": {
     "company": "NetApp",
     "dropped": "asks for 8–12 yrs (I have ~6)",
     "first_seen": "2026-12-18",
     "key": "netapp|seniorsoftwareengineerccfilesystem|bengaluru",
     "title": "Senior Software Engineer (C/C++, File System)"
+  },
+  "4501039715": {
+    "company": "Kong",
+    "first_seen": "2026-12-19",
+    "key": "kong|seniorsoftwareengineerkongidentity|toronto",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Kong Identity"
   },
   "4501079424": {
     "company": "Amazon",
@@ -1318,6 +1478,15 @@
     "source": "watched company",
     "title": "C++ Senior Software Developer – London, Hybrid : up to £225k base + bonus"
   },
+  "4502548226": {
+    "company": "Hunter Bond",
+    "first_seen": "2026-12-19",
+    "key": "hunterbond|aiinfrastructuremlopssoftwareengineerpythonnewyork400k|newyork",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "AI Infrastructure (MLOps) Software Engineer : Python : New York : $400k+"
+  },
   "4502549142": {
     "company": "Hunter Bond",
     "first_seen": "2026-12-19",
@@ -1506,6 +1675,24 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer -- Splunk Platform Authorization"
+  },
+  "4503936449": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-19",
+    "key": "autodesk|softwareengineerstreamingplatform|singapore",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer, Streaming Platform"
+  },
+  "4504312848": {
+    "company": "Lambda",
+    "first_seen": "2026-12-19",
+    "key": "lambda|softwareengineeridentityaccessmanagement|bellevue",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer – Identity & Access Management"
   },
   "4504317403": {
     "company": "Lambda",
@@ -3158,6 +3345,24 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Software Development Engineer, AmazonAPI"
+  },
+  "ashby-lambda-56d8d1f1-d247-41b3-93e0-359160ef2ed2": {
+    "company": "Lambda",
+    "first_seen": "2026-12-19",
+    "key": "lambda|seniorsoftwareengineer|sanfranciscoofficefremontst",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Senior Software Engineer"
+  },
+  "ashby-lambda-9f67b0c1-e5ff-4478-943a-f9d640bd0e1a": {
+    "company": "Lambda",
+    "first_seen": "2026-12-19",
+    "key": "lambda|softwareengineeridentityaccessmanagement|bellevueoffice",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Engineer – Identity & Access Management"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
