@@ -2,6 +2,66 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-20 04:28 IST — 11 new matches
+
+### New matches
+- **Senior Software Engineer - Kubernetes Platform** — Cloudflare (Seattle, WA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4485887770 · posted 12 hours ago
+  Why it fits: Go, Linux, Networking, Network security, domain: kubernetes
+- **Senior Software Engineer - Kubernetes Platform** — Cloudflare (San Francisco, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4485882964 · posted 12 hours ago
+  Why it fits: Go, Linux, Networking, Network security, domain: kubernetes
+- **Senior Software Engineer - Kubernetes Platform** — Cloudflare (Atlanta, GA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4486204064 · posted 12 hours ago
+  Why it fits: Go, Linux, Networking, Network security, domain: kubernetes
+- **Senior Core Infrastructure Engineer** — Oracle (Noida, Uttar Pradesh, India) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4477349683 · posted 4 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: infrastructure
+- **Software Engineer 3, Kubernetes Platform** — MongoDB (Dublin, County Dublin, Ireland) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4488408723 · posted 57 minutes ago
+  Why it fits: Go, Distributed systems, Networking, domain: kubernetes
+- **Senior Software Developer, AI Networking** — NVIDIA (Santa Clara, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4486949956 · posted 4 hours ago
+  Why it fits: C++, Python, Linux, Networking, Generative AI, domain: infrastructure
+- **Senior Software Engineer - Cluster Networking** — NVIDIA (Westford, MA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4466808379 · posted 6 hours ago
+  Why it fits: Go, Python, Linux, Networking, Generative AI, domain: infrastructure
+- **Software Engineer, PhD, Google Cloud Platform** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4442647974 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: cloud
+- **Senior Software Development Engineer- (Rust/C++/Go) + Networking** — Zscaler (Bengaluru East, Karnataka, India) · score 10/10 · skills 7/14 (50%) · via skill search
+  https://www.linkedin.com/jobs/view/4492001689
+  Why it fits: C++, Go, Python, Distributed systems, Networking, Network security, Generative AI, domain: platform
+- **Senior Software Engineer, Google Cloud Business Platform** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4499382441
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: cloud
+- **Linux Software Engineer, Staff** — Qualcomm (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4469016010 · posted 7 hours ago
+  Why it fits: C++, Python, Linux, REST APIs, Distributed systems, Generative AI, domain: infrastructure
+
+### Below threshold
+- Software Engineer III - Java, Spring Framework, AWS, Python, Kafka — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504374114
+- Software Engineer III - Java / Python (Full Stack or Back End) — JPMorganChase (São Paulo, São Paulo, Brazil) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4496007746
+- Software Engineer III - Java Backend, Kafka, Cassandra, Cloud — JPMorganChase (Hyderabad, Telangana, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4504373062
+- Software Engineer III Java Springboot AWS — JPMorganChase (Bengaluru, Karnataka, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4504362439
+- Software Engineer II - AWS — JPMorganChase (Mumbai, Maharashtra, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4504364432
+- Software Engineer, Cisco — Cisco (Annapolis Junction, MD) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4503346332
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Atto Trading careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- LinkedIn refused 2 searches (skipped, retried first next run): skill search 'golang developer' (Remote), Atto Trading (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 837 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 30 of 126 slots (32 picked this run): Amazon, Atto Trading, Autodesk, Cloudflare, DDN, Datadog, EPAM Systems, Ericsson, Eurofins, Fortinet, Google, HuntingCube, JPMorgan, Maersk, Motorola Solutions, NVIDIA, Nutanix, skill search · LinkedIn requests: 49 ok, 9 refused · Careers sites read (jobs in look-back): Cerebras 0, MongoDB 0, Canonical 0, Rubrik 0, Pure Storage 4, Salesforce 7 · Watch list: added Zscaler (greenhouse zscaler); added Qualcomm (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-20 00:35 IST — 12 new matches
 
 ### New matches

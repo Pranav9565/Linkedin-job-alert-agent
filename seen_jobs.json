@@ -143,6 +143,15 @@
     "key": "nvidia|seniorsystemsoftwareengineeravplatform|santaclara",
     "title": "Senior System Software Engineer - AV Platform"
   },
+  "4442647974": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|softwareengineerphdgooglecloudplatform|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer, PhD, Google Cloud Platform"
+  },
   "4451143242": {
     "company": "Google",
     "first_seen": "2026-12-19",
@@ -245,6 +254,13 @@
     "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|santaclara",
     "title": "Senior Systems Software Engineer, Containers and Kubernetes"
   },
+  "4461345918": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|seattle",
+    "title": "Senior Systems Software Engineer, Containers and Kubernetes"
+  },
   "4462823377": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -278,6 +294,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Backend Engineer — Korea"
+  },
+  "4466808379": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwareengineerclusternetworking|westford",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Cluster Networking"
   },
   "4467575010": {
     "company": "Wolverine Trading",
@@ -314,6 +339,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer, Core Infrastructure (C++)"
+  },
+  "4469016010": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-20",
+    "key": "qualcomm|linuxsoftwareengineerstaff|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Linux Software Engineer, Staff"
   },
   "4469440620": {
     "company": "Google",
@@ -365,6 +399,13 @@
     "skill_ratio": 0.0,
     "source": "watched company",
     "title": "Software Development Engineer, Amazon Time & Pay Innovation"
+  },
+  "4471898546": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "microsoft|seniorsoftwareengineer|bengaluru",
+    "title": "Senior Software Engineer"
   },
   "4473234674": {
     "company": "Amazon",
@@ -441,6 +482,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer, Full Stack, Google Cloud"
+  },
+  "4477349683": {
+    "company": "Oracle",
+    "first_seen": "2026-12-20",
+    "key": "oracle|seniorcoreinfrastructureengineer|noida",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Core Infrastructure Engineer"
   },
   "4477570675": {
     "company": "Google",
@@ -669,6 +719,33 @@
     "key": "candescent|softwareengineerivcc|greaterhyderabad",
     "title": "Software Engineer IV - (C/C++)"
   },
+  "4485882964": {
+    "company": "Cloudflare",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineerkubernetesplatform|sanfrancisco",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Kubernetes Platform"
+  },
+  "4485887770": {
+    "company": "Cloudflare",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineerkubernetesplatform|seattle",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Kubernetes Platform"
+  },
+  "4486204064": {
+    "company": "Cloudflare",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineerkubernetesplatform|atlanta",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Kubernetes Platform"
+  },
   "4486844928": {
     "company": "Datadog",
     "first_seen": "2026-12-18",
@@ -686,6 +763,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Python Software Engineer III"
+  },
+  "4486949956": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwaredeveloperainetworking|santaclara",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Developer, AI Networking"
   },
   "4486963779": {
     "company": "Everpure",
@@ -727,6 +813,15 @@
     "first_seen": "2026-12-20",
     "key": "microsoft|seniorsoftwareengineercloudplatform|redmond",
     "title": "Senior Software Engineer, Cloud Platform"
+  },
+  "4488408723": {
+    "company": "MongoDB",
+    "first_seen": "2026-12-20",
+    "key": "mongodb|softwareengineer3kubernetesplatform|dublin",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer 3, Kubernetes Platform"
   },
   "4488417283": {
     "company": "MongoDB",
@@ -849,6 +944,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Engineer, IAM Platform Engineering"
+  },
+  "4492001689": {
+    "company": "Zscaler",
+    "first_seen": "2026-12-20",
+    "key": "zscaler|seniorsoftwaredevelopmentengineerrustcgonetworking|bengalurueast",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "skill search",
+    "title": "Senior Software Development Engineer- (Rust/C++/Go) + Networking"
   },
   "4492018262": {
     "company": "Cisco",
@@ -1048,6 +1152,15 @@
     "source": "watched company",
     "title": "Software Engineer (Backend| Python| Docker| Kubernetes| 6-8 Years)"
   },
+  "4496007746": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiijavapythonfullstackorbackend|sopaulo",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java / Python (Full Stack or Back End)"
+  },
   "4496502307": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -1206,6 +1319,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027"
+  },
+  "4499382441": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|seniorsoftwareengineergooglecloudbusinessplatform|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Google Cloud Business Platform"
   },
   "4499640073": {
     "company": "Roblox",
@@ -1819,6 +1941,15 @@
     "source": "skill search",
     "title": "Software Engineer, vForce - C/C++ (New York City)"
   },
+  "4503346332": {
+    "company": "Cisco",
+    "first_seen": "2026-12-20",
+    "key": "cisco|softwareengineercisco|annapolisjunction",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer, Cisco"
+  },
   "4503430827": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -1899,6 +2030,42 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Software Engineer – Identity & Access Management"
+  },
+  "4504362439": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiijavaspringbootaws|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer III Java Springboot AWS"
+  },
+  "4504364432": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiaws|mumbai",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer II - AWS"
+  },
+  "4504373062": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiijavabackendkafkacassandracloud|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud"
+  },
+  "4504374114": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiijavaspringframeworkawspythonkafka|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka"
   },
   "amzn-10593557": {
     "company": "Amazon",
