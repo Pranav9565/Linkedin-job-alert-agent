@@ -2,6 +2,67 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-20 00:35 IST — 12 new matches
+
+### New matches
+- **Software Engineer 2, Managed Gateways** — Kong (Bangalore, India) · score 10/10 · skills 5/14 (36%) · via careers site
+  https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e
+  Why it fits: Go, Distributed systems, High availability, Networking, Network security, domain: cloud
+- **Software Engineer, Inference Platform** — Cerebras (Toronto, Ontario, Canada) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4470993397 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, Networking, Network security, Certificate management, domain: platform
+- **Software Engineer 3, Kubernetes Platform** — MongoDB (Cork, County Cork, Ireland) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4488417283 · posted 3 hours ago
+  Why it fits: Go, Distributed systems, Networking, domain: kubernetes
+- **Software Engineer, Ceph & Distributed Storage** — Canonical (Mexico) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4434718520 · posted 3 hours ago
+  Why it fits: Go, Python, Linux, Distributed systems, Network security, domain: distributed
+- **Embedded Software Engineer | C, Device Driver, Linux ,Multithreading - 6+ years** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4478775716 · posted 22 hours ago
+  Why it fits: C++, Python, Linux, Networking, Certificate management, domain: infrastructure
+- **Software Engineer- C/C++, Networking, Datapath, L2/L3, Forwarding - 4 to 8 yrs | BLR** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4495584421 · posted 21 hours ago
+  Why it fits: C++, Python, Networking, Certificate management, Generative AI, domain: infrastructure
+- **Software Engineer, ML Infrastructure, PhD, Early Career, 2027** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4499375690
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Member of Technical Staff - Flash Array (Files)** — Everpure (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4494925448 · posted 2 hours ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: storage
+- **Software Engineer, vForce - C/C++ (New York City)** — VAST Data (New York, NY) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4503325262 · posted 14 hours ago
+  Why it fits: C++, Linux, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer (Full Stack Developer, Cloud, AI)** — NetApp (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4500490619
+  Why it fits: Go, Python, Distributed systems, domain: cloud
+- **Senior Storage Infrastructure Software Engineer - EDA Infrastructure** — NVIDIA (Washington, United States) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4479306048 · posted 3 hours ago
+  Why it fits: Python, Linux, Distributed systems, domain: storage
+- **C++, C - Senior Developer** — Valtech (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4488130550 · posted 1 hour ago
+  Why it fits: C++, Python, Linux
+
+### Below threshold
+- Senior Software Engineer (Go) — Xsolla (Baku, Baku Ekonomic Zone, Azerbaijan) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4281788388
+- Senior Backend Engineer - Run & Grow — SumUp (Cologne, North Rhine-Westphalia, Germany) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4469736875
+- Senior Backend Engineer - Run & Grow — SumUp (Berlin, Berlin, Germany) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4469740671
+- Software Engineer II - Java/Kafka/Cloud — JPMorganChase (Tampa, FL) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4490847372
+- Senior System Software Engineer - Local AI — NVIDIA (Pune City, Maharashtra, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4460678407
+- Senior Software Engineer - Cloud & Security — Microsoft (Hyderabad, Telangana, India) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4474191322
+- Software Engineer II Payments Platform — JPMorganChase (Tampa, FL) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4500266367
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 7 searches (skipped, retried first next run): JPMorgan (Remote), Fortinet (Remote), skill search 'C++ engineer' (India), Motorola Solutions (India), skill search 'golang developer' (India), Google (India), skill search 'software engineer distributed systems' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 796 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 18 of 117 slots (30 picked this run): AMD, Commvault, Dell, Eurofins, FlexTrade, Fortinet, ICE, Maersk, Marvell, Motorola Solutions, NatWest Group, NetApp, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Kong 1, Scaleway 0 · Watch list: added Cerebras (ashby cerebras); added MongoDB (greenhouse mongodb); added Canonical (greenhouse canonical) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-19 21:33 IST — 17 new matches
 
 ### New matches

@@ -36,3 +36,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Kong |  |  | active |  | ashby kong | 2026-12-19 |
 | Scaleway |  |  | active |  | lever scaleway | 2026-12-19 |
 | NatWest Group |  |  | active |  |  | 2026-12-19 |
+| Cerebras |  |  | active |  | ashby cerebras | 2026-12-20 |
+| MongoDB |  |  | active |  | greenhouse mongodb | 2026-12-20 |
+| Canonical |  |  | active |  | greenhouse canonical | 2026-12-20 |

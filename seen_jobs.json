@@ -1,4 +1,13 @@
 {
+  "4281788388": {
+    "company": "Xsolla",
+    "first_seen": "2026-12-20",
+    "key": "xsolla|seniorsoftwareengineergo|baku",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer (Go)"
+  },
   "4320959215": {
     "company": "Google",
     "first_seen": "2026-12-18",
@@ -91,6 +100,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Software Engineer, Storage"
+  },
+  "4434718520": {
+    "company": "Canonical",
+    "first_seen": "2026-12-20",
+    "key": "canonical|softwareengineercephdistributedstorage|mexico",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Software Engineer, Ceph & Distributed Storage"
   },
   "4435668254": {
     "company": "Xsolla",
@@ -192,6 +210,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Software Engineer, R2 Gateway"
+  },
+  "4460678407": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsystemsoftwareengineerlocalai|punecity",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior System Software Engineer - Local AI"
   },
   "4461122910": {
     "company": "NetApp",
@@ -304,6 +331,33 @@
     "key": "rakuten|seniorsoftwareengineercommunicationplatformgroupmarketingcloudplatformdepartmentmcpd|tokyo",
     "title": "Senior Software Engineer, Communication Platform Group - Marketing Cloud Platform Department (MCPD)"
   },
+  "4469736875": {
+    "company": "SumUp",
+    "first_seen": "2026-12-20",
+    "key": "sumup|seniorbackendengineerrungrow|cologne",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Backend Engineer - Run & Grow"
+  },
+  "4469740671": {
+    "company": "SumUp",
+    "first_seen": "2026-12-20",
+    "key": "sumup|seniorbackendengineerrungrow|berlin",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Backend Engineer - Run & Grow"
+  },
+  "4470993397": {
+    "company": "Cerebras",
+    "first_seen": "2026-12-20",
+    "key": "cerebras|softwareengineerinferenceplatform|toronto",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Software Engineer, Inference Platform"
+  },
   "4471820271": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -319,6 +373,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Development Engineer 2"
+  },
+  "4474191322": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-20",
+    "key": "microsoft|seniorsoftwareengineercloudsecurity|hyderabad",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Cloud & Security"
   },
   "4474983492": {
     "company": "Ciena",
@@ -413,6 +476,15 @@
     "source": "skill search",
     "title": "Senior Developer - Python"
   },
+  "4478775716": {
+    "company": "Cisco",
+    "first_seen": "2026-12-20",
+    "key": "cisco|embeddedsoftwareengineercdevicedriverlinuxmultithreading6years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Embedded Software Engineer | C, Device Driver, Linux ,Multithreading - 6+ years"
+  },
   "4479220666": {
     "company": "Sentry",
     "first_seen": "2026-12-18",
@@ -421,6 +493,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer, Foundational Storage"
+  },
+  "4479306048": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorstorageinfrastructuresoftwareengineeredainfrastructure|washington",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Storage Infrastructure Software Engineer - EDA Infrastructure"
   },
   "4479741966": {
     "company": "JPMorganChase",
@@ -581,6 +662,13 @@
     "source": "watched company",
     "title": "Application Developer-Azure Cloud FullStack"
   },
+  "4485854989": {
+    "company": "Candescent",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "candescent|softwareengineerivcc|greaterhyderabad",
+    "title": "Software Engineer IV - (C/C++)"
+  },
   "4486844928": {
     "company": "Datadog",
     "first_seen": "2026-12-18",
@@ -599,6 +687,13 @@
     "source": "watched company",
     "title": "Python Software Engineer III"
   },
+  "4486963779": {
+    "company": "Everpure",
+    "dropped": "asks for 8–14 yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "everpure|memberoftechnicalstaff|bengaluru",
+    "title": "Member of Technical Staff"
+  },
   "4487067898": {
     "company": "Crusoe",
     "first_seen": "2026-12-18",
@@ -616,6 +711,40 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer - Platform Services"
+  },
+  "4488130550": {
+    "company": "Valtech",
+    "first_seen": "2026-12-20",
+    "key": "valtech|ccseniordeveloper|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "C++, C - Senior Developer"
+  },
+  "4488163866": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "microsoft|seniorsoftwareengineercloudplatform|redmond",
+    "title": "Senior Software Engineer, Cloud Platform"
+  },
+  "4488417283": {
+    "company": "MongoDB",
+    "first_seen": "2026-12-20",
+    "key": "mongodb|softwareengineer3kubernetesplatform|cork",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer 3, Kubernetes Platform"
+  },
+  "4490847372": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriijavakafkacloud|tampa",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer II - Java/Kafka/Cloud"
   },
   "4490873150": {
     "company": "Google",
@@ -847,6 +976,15 @@
     "source": "watched company",
     "title": "Software Development Engineer, Last Mile Platform Services, SDE"
   },
+  "4494925448": {
+    "company": "Everpure",
+    "first_seen": "2026-12-20",
+    "key": "everpure|memberoftechnicalstaffflasharrayfiles|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Member of Technical Staff - Flash Array (Files)"
+  },
   "4495013426": {
     "company": "Google",
     "first_seen": "2026-12-19",
@@ -873,6 +1011,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer (IAM Platform)"
+  },
+  "4495584421": {
+    "company": "Cisco",
+    "first_seen": "2026-12-20",
+    "key": "cisco|softwareengineerccnetworkingdatapathl2l3forwarding4to8yrsblr|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer- C/C++, Networking, Datapath, L2/L3, Forwarding - 4 to 8 yrs | BLR"
   },
   "4495806402": {
     "company": "Cisco",
@@ -1051,6 +1198,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Google Cloud Business Platform"
   },
+  "4499375690": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|softwareengineermlinfrastructurephdearlycareer2027|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027"
+  },
   "4499640073": {
     "company": "Roblox",
     "first_seen": "2026-12-19",
@@ -1149,6 +1305,15 @@
     "source": "skill search",
     "title": "(Senior) Software Engineer - Go / Data Platform - STACKIT (m/w/d)"
   },
+  "4500266367": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriipaymentsplatform|tampa",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer II Payments Platform"
+  },
   "4500299715": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -1188,6 +1353,22 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer- CTJ - POLY"
+  },
+  "4500490619": {
+    "company": "NetApp",
+    "first_seen": "2026-12-20",
+    "key": "netapp|softwareengineerfullstackdevelopercloudai|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer (Full Stack Developer, Cloud, AI)"
+  },
+  "4500491394": {
+    "company": "NetApp",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "netapp|seniorsoftwareengineerfullstackdevelopercloudai|bengaluru",
+    "title": "Senior Software Engineer (Full Stack Developer, Cloud, AI)"
   },
   "4500499854": {
     "company": "ICE",
@@ -1559,6 +1740,13 @@
     "source": "watched company",
     "title": "Confluent - Distributed Systems Software Engineer - WarpStream"
   },
+  "4502582874": {
+    "company": "TalentRabbit",
+    "dropped": "asks for only 1–3 yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "talentrabbit|pythondeveloper|hyderabad",
+    "title": "Python Developer"
+  },
   "4502690837": {
     "company": "Motorola Solutions",
     "first_seen": "2026-12-18",
@@ -1621,6 +1809,15 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Senior Software Developer, Revit (AWS)"
+  },
+  "4503325262": {
+    "company": "VAST Data",
+    "first_seen": "2026-12-20",
+    "key": "vastdata|softwareengineervforceccnewyorkcity|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Software Engineer, vForce - C/C++ (New York City)"
   },
   "4503430827": {
     "company": "Nutanix",
@@ -3345,6 +3542,15 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Software Development Engineer, AmazonAPI"
+  },
+  "ashby-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e": {
+    "company": "Kong",
+    "first_seen": "2026-12-20",
+    "key": "kong|softwareengineer2managedgateways|bangalore",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "careers site",
+    "title": "Software Engineer 2, Managed Gateways"
   },
   "ashby-lambda-56d8d1f1-d247-41b3-93e0-359160ef2ed2": {
     "company": "Lambda",
