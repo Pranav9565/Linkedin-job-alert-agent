@@ -125,6 +125,15 @@
     "key": "nvidia|seniorsystemsoftwareengineeravplatform|santaclara",
     "title": "Senior System Software Engineer - AV Platform"
   },
+  "4451143242": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructurecore|sanjose",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Core"
+  },
   "4455775841": {
     "company": "Amazon",
     "first_seen": "2026-12-11",
@@ -174,6 +183,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Software Engineer, R2 Gateway"
+  },
+  "4461122910": {
+    "company": "NetApp",
+    "first_seen": "2026-12-19",
+    "key": "netapp|softwareengineercloudengineeringc|morrisville",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer - Cloud Engineering (C++)"
   },
   "4461124908": {
     "company": "NetApp",
@@ -252,6 +270,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Core Infrastructure (C++)"
   },
+  "4469440620": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructurecore|sanfrancisco",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Core"
+  },
   "4469714149": {
     "company": "Rakuten",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -325,6 +352,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Full Stack, Google Cloud"
   },
+  "4476826238": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerfullstackgooglecloud|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Full Stack, Google Cloud"
+  },
   "4477570675": {
     "company": "Google",
     "first_seen": "2026-12-18",
@@ -367,6 +403,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer, Foundational Storage"
+  },
+  "4479741966": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-19",
+    "key": "jpmorganchas|softwareengineeriiijavapythonreactgenai|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III - Java + Python + React + Gen AI"
   },
   "4482465941": {
     "company": "Microsoft",
@@ -685,6 +730,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Developer Tools for Cloud"
   },
+  "4492405055": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-19",
+    "key": "nvidia|seniorsoftwareengineerdevelopertoolsforcloud|illinois",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Developer Tools for Cloud"
+  },
   "4492553441": {
     "company": "NVIDIA",
     "first_seen": "2026-12-18",
@@ -730,6 +784,24 @@
     "source": "watched company",
     "title": "Software Engineer, Spanner Data Protection, Infra Spanner"
   },
+  "4495013426": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudglobalnetworking|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Global Networking"
+  },
+  "4495015311": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudplatforms|cambridge",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
+  },
   "4496502307": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -769,6 +841,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer"
   },
+  "4498142888": {
+    "company": "Nutanix",
+    "first_seen": "2026-12-19",
+    "key": "nutanix|mediorsoftwareengineeronhybridclouddatastore|belgrade",
+    "score": 9,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Medior Software Engineer on Hybrid Cloud DataStore"
+  },
   "4498336315": {
     "company": "Oracle",
     "first_seen": "2026-12-10",
@@ -787,6 +868,42 @@
     "source": "watched company",
     "title": "Software Engineer III - Java, AWS, Kafka"
   },
+  "4498704135": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregoogleworkspace|kirkland",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Workspace"
+  },
+  "4498704136": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregoogleworkspace|seattle",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Workspace"
+  },
+  "4498705108": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|softwareengineeriiiinfrastructuregoogledistributedcloud|kirkland",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Distributed Cloud"
+  },
+  "4498770189": {
+    "company": "IBM",
+    "first_seen": "2026-12-19",
+    "key": "ibm|seniorsoftwareengineerconfluentproductsecurityaccessmanagement|armonk",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Confluent, Product Security Access Management"
+  },
   "4499313947": {
     "company": "Dell Technologies",
     "first_seen": "2026-12-09",
@@ -800,6 +917,33 @@
     "dropped": "asks for 15+ years",
     "first_seen": "2026-12-09",
     "title": "Technical Staff, Software Engineer - IT"
+  },
+  "4499640073": {
+    "company": "Roblox",
+    "first_seen": "2026-12-19",
+    "key": "roblox|seniorsecuritysoftwareengineerenterpriseiam|sanmateo",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Security Software Engineer, Enterprise IAM"
+  },
+  "4499753440": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructuregooglecloudbusinessplatforms|kirkland",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms"
+  },
+  "4499771358": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-19",
+    "key": "autodesk|seniorsoftwareengineeragenticplatform|toronto",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Agentic Platform"
   },
   "4499795580": {
     "company": "Autodesk",
@@ -928,6 +1072,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Senior Distributed Systems Engineer (Rust / Go)"
+  },
+  "4500640789": {
+    "company": "SonicWall",
+    "first_seen": "2026-12-19",
+    "key": "sonicwall|seniorsoftwareengineercloudnetworkmanagement|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Senior Software Engineer – Cloud Network Management"
   },
   "4500642076": {
     "company": "Tardis Group",
@@ -1138,6 +1291,33 @@
     "source": "skill search",
     "title": "Sr. IAM Platform Engineer-P3 (OKTA & SailPoint)"
   },
+  "4502529769": {
+    "company": "Hadrian",
+    "first_seen": "2026-12-19",
+    "key": "hadrian|softwareengineeridentity|losangeles",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "skill search",
+    "title": "Software Engineer, Identity"
+  },
+  "4502539232": {
+    "company": "Hunter Bond",
+    "first_seen": "2026-12-19",
+    "key": "hunterbond|seniorsoftwareengineerjavacloudagenticailondonupto130k|london",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer – Java, Cloud & Agentic AI - London - up to £130k"
+  },
+  "4502541006": {
+    "company": "Hunter Bond",
+    "first_seen": "2026-12-19",
+    "key": "hunterbond|cseniorsoftwaredeveloperlondonhybridupto225kbasebonus|london",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "C++ Senior Software Developer – London, Hybrid : up to £225k base + bonus"
+  },
   "4502549142": {
     "company": "Hunter Bond",
     "first_seen": "2026-12-19",
@@ -1146,6 +1326,33 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer – Quant Trading : C++, Python, Rust"
+  },
+  "4502561912": {
+    "company": "IBM",
+    "first_seen": "2026-12-19",
+    "key": "ibm|seniorsoftwareengineerconfluentproductsecurityaccessmanagement|tucson",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Confluent, Product Security Access Management"
+  },
+  "4502564790": {
+    "company": "IBM",
+    "first_seen": "2026-12-19",
+    "key": "ibm|seniorsoftwareengineerconfluentproductsecurityaccessmanagement|rochester",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Confluent, Product Security Access Management"
+  },
+  "4502567660": {
+    "company": "IBM",
+    "first_seen": "2026-12-19",
+    "key": "ibm|confluentdistributedsystemssoftwareengineerwarpstream|researchpark",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Confluent - Distributed Systems Software Engineer - WarpStream"
   },
   "4502570812": {
     "company": "Oracle",
@@ -1191,6 +1398,24 @@
     "skill_ratio": 0.36,
     "source": "skill search",
     "title": "Senior IT Systems Engineer – Cybersecurity & Networking"
+  },
+  "4502928180": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructuregoogleclouddatamanagement|seattle",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Data Management"
+  },
+  "4502928182": {
+    "company": "Google",
+    "first_seen": "2026-12-19",
+    "key": "google|seniorsoftwareengineerinfrastructuregoogleclouddatamanagement|kirkland",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Data Management"
   },
   "4503082180": {
     "company": "Cisco",
@@ -1281,6 +1506,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer -- Splunk Platform Authorization"
+  },
+  "4504317403": {
+    "company": "Lambda",
+    "first_seen": "2026-12-19",
+    "key": "lambda|softwareengineeridentityaccessmanagement|sanfrancisco",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer – Identity & Access Management"
   },
   "amzn-10593557": {
     "company": "Amazon",
@@ -2261,6 +2495,15 @@
     "source": "careers site",
     "title": "Sr. Software Development Engineer (Amazon Neptune Graph Database)"
   },
+  "amzn-10629040": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineerleosoftwareandnetworkinglab|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Leo Software and Networking Lab"
+  },
   "amzn-10629323": {
     "company": "Amazon",
     "first_seen": "2026-12-16",
@@ -2897,6 +3140,24 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Dev Engineer, Product Knowledge Store"
+  },
+  "amzn-10633909": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeramazonapiinfrastructure|us",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, AmazonAPI Infrastructure "
+  },
+  "amzn-10633914": {
+    "company": "Amazon",
+    "first_seen": "2026-12-19",
+    "key": "amazon|softwaredevelopmentengineeramazonapi|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer, AmazonAPI"
   },
   "gh-purestorage-8392207": {
     "company": "Pure Storage",
@@ -4006,5 +4267,14 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Engineer"
+  },
+  "wd-salesforce-JR373283": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-19",
+    "key": "salesforce|systemsengineeringengineer|californiasanfrancisco",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Systems Engineering Engineer"
   }
 }

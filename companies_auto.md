@@ -32,3 +32,4 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Hunter Bond |  |  | active |  |  | 2026-12-19 |
 | Oracle |  |  | active |  |  | 2026-12-19 |
 | Jobgether |  |  | active |  | lever jobgether | 2026-12-19 |
+| Lambda |  |  | active |  | ashby lambda | 2026-12-19 |

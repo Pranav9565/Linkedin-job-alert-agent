@@ -2,6 +2,94 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-19 16:13 IST — 21 new matches
+
+### New matches
+- **Senior Software Engineer - Confluent, Product Security Access Management** — IBM (Tucson, AZ) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502561912 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: security
+- **Senior Software Engineer - Confluent, Product Security Access Management** — IBM (Rochester, MN) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502564790 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: security
+- **Confluent - Distributed Systems Software Engineer - WarpStream** — IBM (Research Park, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502567660 · posted 5 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: distributed
+- **Senior Software Engineer – Java, Cloud & Agentic AI - London - up to £130k** — Hunter Bond (London Area, United Kingdom) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502539232 · posted 20 hours ago
+  Why it fits: Python, REST APIs, Distributed systems, domain: cloud
+- **Senior Software Engineer, Infrastructure, Google Cloud Data Management** — Google (Seattle, WA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502928180 · posted 23 hours ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Infrastructure, Google Cloud Data Management** — Google (Kirkland, WA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4502928182 · posted 23 hours ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, Infrastructure, Google Cloud Global Networking** — Google (Sunnyvale, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4495013426 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer – Identity & Access Management** — Lambda (San Francisco, CA) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504317403 · posted 5 hours ago
+  Why it fits: Go, Python, Certificate management, domain: identity
+- **Software Engineer III - Java + Python + React + Gen AI** — JPMorganChase (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4479741966 · posted 1 day ago
+  Why it fits: Python, REST APIs, High availability, Generative AI, domain: cloud
+- **Software Engineer III, Infrastructure, Google Workspace** — Google (Kirkland, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4498704135
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, Infrastructure, Google Workspace** — Google (Seattle, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4498704136
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer – Cloud Network Management** — SonicWall (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4500640789
+  Why it fits: Go, Python, REST APIs, Distributed systems, Networking, Network security, domain: cloud
+- **C++ Senior Software Developer – London, Hybrid : up to £225k base + bonus** — Hunter Bond (London Area, United Kingdom) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502541006 · posted 21 hours ago
+  Why it fits: C++, Linux, Distributed systems, domain: infrastructure
+- **Software Engineer III, Infrastructure, Google Cloud Platforms** — Google (Cambridge, MA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4495015311 · posted 1 day ago
+  Why it fits: C++, Go, Distributed systems, Networking, domain: infrastructure
+- **Medior Software Engineer on Hybrid Cloud DataStore** — Nutanix (Belgrade, Serbia) · score 9/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4498142888 · posted 21 hours ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: cloud
+- **Software Engineer III, Infrastructure, Google Distributed Cloud** — Google (Kirkland, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4498705108
+  Why it fits: C++, Go, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer - Confluent, Product Security Access Management** — IBM (Armonk, NY) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4498770189
+  Why it fits: C++, Go, Distributed systems, domain: security
+- **Senior Software Engineer, Infrastructure, Google Cloud Business Platforms** — Google (Kirkland, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4499753440
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Development Engineer, AmazonAPI** — Amazon (US, WA, Seattle) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi
+  Why it fits: C++, REST APIs, Networking, domain: platform
+- **Senior Software Engineer, Infrastructure, Core** — Google (San Francisco, CA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4469440620 · posted 1 day ago
+  Why it fits: C++, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Infrastructure, Core** — Google (San Jose, CA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4451143242 · posted 1 day ago
+  Why it fits: C++, Distributed systems, Networking, domain: infrastructure
+
+### Below threshold
+- Software Engineer - Cloud Engineering (C++) — NetApp (Morrisville, NC) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4461122910
+- Software Development Engineer, Leo Software and Networking Lab — Amazon (US, WA, Redmond) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab
+- Senior Software Engineer, Agentic Platform — Autodesk (Toronto, Ontario, Canada) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4499771358
+- Systems Engineering Engineer — Salesforce (California - San Francisco) · score 7/10 · skills 1/14 (7%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283
+- Software Engineer, Identity — Hadrian (Los Angeles, CA) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4502529769
+- Senior Software Engineer, Full Stack, Google Cloud — Google (Bengaluru, Karnataka, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4476826238
+- Senior Software Engineer, Developer Tools for Cloud — NVIDIA (Illinois, United States) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4492405055
+- Senior Security Software Engineer, Enterprise IAM — Roblox (San Mateo, CA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4499640073
+- Software Development Engineer, AmazonAPI Infrastructure  — Amazon (US, WA, Seattle) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- LinkedIn refused 5 searches (skipped, retried first next run): skill search 'hiring C++ engineer' (India), Marvell (India), JPMorgan (United States), skill search 'software engineer python REST API' (India), skill search 'software engineer storage backup disaster recovery' (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 767 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 23 of 112 slots (28 picked this run): DDN, Dell, FlexTrade, Google, Hunter Bond, ICE, JPMorgan, Maersk, Microsoft, NetApp, Nutanix, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 49 ok, 9 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 5, Salesforce 7, Amazon 76, Datadog 0, Cloudflare 0, Atto Trading 0 · Watch list: added Lambda (ashby lambda) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-19 10:30 IST — 7 new matches
 
 ### New matches
