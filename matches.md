@@ -2,6 +2,60 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-20 16:16 IST — 10 new matches
+
+### New matches
+- **Senior Software Engineer - Confluent, Product Security Access Management** — IBM (Lowell, MA) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502807744 · posted 5 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: security
+- **Senior Software Engineer - Identity, Data Security and Trust** — Snowflake (Bellevue, WA) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4440876048 · posted 35 minutes ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: identity
+- **Senior Software Engineer - Identity, Data Security and Trust** — Snowflake (Menlo Park, CA) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4440856852 · posted 35 minutes ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: identity
+- **#Software Engineer** — Qualcomm (San Diego, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4469677542 · posted 17 hours ago
+  Why it fits: C++, Python, Linux, REST APIs, domain: platform
+- **Senior Software Engineer - ZTC** — Cloudflare (Austin, TX) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4485845059 · posted 12 hours ago
+  Why it fits: Linux, Distributed systems, Networking, Network security, domain: cloud
+- **C++ Software Engineer** — Coforge (Campinas, São Paulo, Brazil) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504315452 · posted 6 hours ago
+  Why it fits: C++, Linux, Distributed systems, domain: distributed
+- **Golang Developer** — Runmap Infotech Private Ltd. (Bengaluru, Karnataka, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504321821 · posted 9 hours ago
+  Why it fits: Go, Distributed systems, Networking, domain: cloud
+- **Embedded C++ Software Engineer** — Booz Allen Hamilton (King George, VA) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4488429858 · posted 1 hour ago
+  Why it fits: C++, Python, Linux, domain: security
+- **Senior Software Engineer - Camera** — Qualcomm (San Diego, CA) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4479128126 · posted 17 hours ago
+  Why it fits: C++, Linux, REST APIs, domain: platform
+- **Python Developer (Vaga Exclusiva para Pessoa com Deficiência)** — Coforge (Campinas, São Paulo, Brazil) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504310838 · posted 18 hours ago
+  Why it fits: Python, REST APIs, Distributed systems, domain: cloud
+
+### Below threshold
+- Senior Full Stack Developer - IAM — Autodesk (Toronto, Ontario, Canada) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4493588789
+- Software Dev Engineer II, Amazon Leo — Amazon (Austin, TX) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504336967
+- Senior Software Engineer - Search Infrastructure — Algolia (Paris, Île-de-France, France) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4241103034
+- Application Developer-Experience Fullstack — IBM (Mumbai Metropolitan Region) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4493876952
+- Entry Level: Erlang Software Developer — Ericsson (Gothenburg, Västra Götaland County, Sweden) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4494967553
+- Software Development Engineer II, MADS Data Signals — Amazon (Toronto, Ontario, Canada) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504305182
+- Senior Software Development Engineer, Amazon MSK — Amazon Web Services (AWS) (Seattle, WA) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4504336963
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- 6 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 7 searches (skipped, retried first next run): Tardis Group (India), BAH Partners (Remote), NetApp (India), Microsoft (India), IBM (Remote), SentinelOne (Remote), SonicWall (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 836 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 18 of 122 slots (31 picked this run): AMD, DDN, FlexTrade, Google, Hunter Bond, ICE, Invision AI, LSEG, Maersk, Nutanix, Oracle, Qualcomm, skill search · LinkedIn requests: 38 ok, 12 refused · Careers sites read (jobs in look-back): Adobe 0, Rubrik 0, Pure Storage 3, Salesforce 6, Cerebras 0, MongoDB 0, Canonical 0 · Watch list: added Snowflake (ashby snowflake); added Coforge (LinkedIn, India + Remote); added Runmap Infotech Private Ltd. (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-20 10:21 IST — 7 new matches
 
 ### New matches

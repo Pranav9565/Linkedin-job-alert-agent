@@ -44,3 +44,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | BAH Partners |  |  | active |  |  | 2026-12-20 |
 | LSEG |  |  | active |  |  | 2026-12-20 |
 | Invision AI |  |  | active |  |  | 2026-12-20 |
+| Snowflake |  |  | active |  | ashby snowflake | 2026-12-20 |
+| Coforge |  |  | active |  |  | 2026-12-20 |
+| Runmap Infotech Private Ltd. |  |  | active |  |  | 2026-12-20 |

@@ -1,4 +1,13 @@
 {
+  "4241103034": {
+    "company": "Algolia",
+    "first_seen": "2026-12-20",
+    "key": "algolia|seniorsoftwareengineersearchinfrastructure|paris",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Search Infrastructure"
+  },
   "4281788388": {
     "company": "Xsolla",
     "first_seen": "2026-12-20",
@@ -152,12 +161,37 @@
     "source": "skill search",
     "title": "Senior Backend Software Engineer - Consumer Growth"
   },
+  "4440856852": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-20",
+    "key": "snowflake|seniorsoftwareengineeridentitydatasecurityandtrust|menlopark",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Identity, Data Security and Trust"
+  },
+  "4440876048": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-20",
+    "key": "snowflake|seniorsoftwareengineeridentitydatasecurityandtrust|bellevue",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Identity, Data Security and Trust"
+  },
   "4441381073": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
     "first_seen": "2026-12-19",
     "key": "nvidia|seniorsystemsoftwareengineeravplatform|santaclara",
     "title": "Senior System Software Engineer - AV Platform"
+  },
+  "4442632894": {
+    "company": "Qualcomm",
+    "dropped": "asks for 9+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "qualcomm|cpusoftwareengineerstaff|bengaluru",
+    "title": "CPU Software Engineer staff"
   },
   "4442647974": {
     "company": "Google",
@@ -293,6 +327,13 @@
     "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|seattle",
     "title": "Senior Systems Software Engineer, Containers and Kubernetes"
   },
+  "4461354357": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|austin",
+    "title": "Senior Systems Software Engineer, Containers and Kubernetes"
+  },
   "4461796527": {
     "company": "Esri",
     "first_seen": "2026-12-20",
@@ -405,6 +446,15 @@
     "first_seen": "2026-12-20",
     "key": "nvidia|seniorsystemsoftwareengineergpusw|santaclara",
     "title": "Senior System Software Engineer - GPU SW"
+  },
+  "4469677542": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-20",
+    "key": "qualcomm|softwareengineer|sandiego",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "#Software Engineer"
   },
   "4469714149": {
     "company": "Rakuten",
@@ -617,6 +667,15 @@
     "source": "skill search",
     "title": "Sr Firmware Engineer, C++"
   },
+  "4479128126": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-20",
+    "key": "qualcomm|seniorsoftwareengineercamera|sandiego",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Camera"
+  },
   "4479220666": {
     "company": "Sentry",
     "first_seen": "2026-12-18",
@@ -803,6 +862,15 @@
     "source": "watched company",
     "title": "Application Developer-Azure Cloud FullStack"
   },
+  "4485845059": {
+    "company": "Cloudflare",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineerztc|austin",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - ZTC"
+  },
   "4485854989": {
     "company": "Candescent",
     "dropped": "asks for 10+ yrs (I have ~6)",
@@ -947,6 +1015,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Software Engineer 3, Kubernetes Platform"
+  },
+  "4488429858": {
+    "company": "Booz Allen Hamilton",
+    "first_seen": "2026-12-20",
+    "key": "boozallenham|embeddedcsoftwareengineer|kinggeorge",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Embedded C++ Software Engineer"
   },
   "4490847372": {
     "company": "JPMorganChase",
@@ -1169,6 +1246,24 @@
     "source": "watched company",
     "title": "Embedded Software Engineer - C, Linux, Networking (5+ yrs)"
   },
+  "4493588789": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-20",
+    "key": "autodesk|seniorfullstackdeveloperiam|toronto",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Full Stack Developer - IAM"
+  },
+  "4493876952": {
+    "company": "IBM",
+    "first_seen": "2026-12-20",
+    "key": "ibm|applicationdeveloperexperiencefullstack|mumbairegion",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Application Developer-Experience Fullstack"
+  },
   "4494214170": {
     "company": "Scaleway",
     "first_seen": "2026-12-19",
@@ -1205,6 +1300,15 @@
     "source": "watched company",
     "title": "Member of Technical Staff - Flash Array (Files)"
   },
+  "4494967553": {
+    "company": "Ericsson",
+    "first_seen": "2026-12-20",
+    "key": "ericsson|entrylevelerlangsoftwaredeveloper|gothenburg",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Entry Level: Erlang Software Developer"
+  },
   "4495013426": {
     "company": "Google",
     "first_seen": "2026-12-19",
@@ -1231,6 +1335,13 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer (IAM Platform)"
+  },
+  "4495371066": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwareengineerparkingforautonomousvehicles|hamburg",
+    "title": "Senior Software Engineer — Parking for Autonomous Vehicles"
   },
   "4495584421": {
     "company": "Cisco",
@@ -2010,6 +2121,15 @@
     "source": "skill search",
     "title": "Senior IT Systems Engineer – Cybersecurity & Networking"
   },
+  "4502807744": {
+    "company": "IBM",
+    "first_seen": "2026-12-20",
+    "key": "ibm|seniorsoftwareengineerconfluentproductsecurityaccessmanagement|lowell",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Confluent, Product Security Access Management"
+  },
   "4502928180": {
     "company": "Google",
     "first_seen": "2026-12-19",
@@ -2190,6 +2310,24 @@
     "source": "watched company",
     "title": "Software Development Engineer – Amazon Transportation"
   },
+  "4504305182": {
+    "company": "Amazon",
+    "first_seen": "2026-12-20",
+    "key": "amazon|softwaredevelopmentengineeriimadsdatasignals|toronto",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Development Engineer II, MADS Data Signals"
+  },
+  "4504310838": {
+    "company": "Coforge",
+    "first_seen": "2026-12-20",
+    "key": "coforge|pythondevelopervagaexclusivaparapessoacomdeficincia|campinas",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Python Developer (Vaga Exclusiva para Pessoa com Deficiência)"
+  },
   "4504312848": {
     "company": "Lambda",
     "first_seen": "2026-12-19",
@@ -2198,6 +2336,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Software Engineer – Identity & Access Management"
+  },
+  "4504315452": {
+    "company": "Coforge",
+    "first_seen": "2026-12-20",
+    "key": "coforge|csoftwareengineer|campinas",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "C++ Software Engineer"
   },
   "4504317403": {
     "company": "Lambda",
@@ -2216,6 +2363,33 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Core Infrastructure Engineer 2"
+  },
+  "4504321821": {
+    "company": "Runmap Infotech Private Ltd.",
+    "first_seen": "2026-12-20",
+    "key": "runmapinfote|golangdeveloper|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Golang Developer"
+  },
+  "4504336963": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-20",
+    "key": "amazonwebser|seniorsoftwaredevelopmentengineeramazonmsk|seattle",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Senior Software Development Engineer, Amazon MSK"
+  },
+  "4504336967": {
+    "company": "Amazon",
+    "first_seen": "2026-12-20",
+    "key": "amazon|softwaredevengineeriiamazonleo|austin",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Dev Engineer II, Amazon Leo"
   },
   "4504362439": {
     "company": "JPMorganChase",

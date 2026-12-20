@@ -48,21 +48,30 @@
   "4241103034": {
     "company": "Algolia",
     "company_slug": "algolia",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "infrastructure",
-    "excerpt": "",
+    "excerpt": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact.\nAlgolia was built to help users deliver an intuitive search-as-you-type experience on their websites and mobile apps. We provide a search API used by thousands of customers in more than 100 countries. Billions of search queries are answered every month thanks to the code we push into production every day.\nWe are looking for a Senior…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-20T10:21:51.181871+05:30",
     "id": "4241103034",
     "location": "Paris, Île-de-France, France",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Go",
+      "Distributed systems"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "Senior Software Engineer - Search Infrastructure",
     "url": "https://www.linkedin.com/jobs/view/4241103034"
   },
@@ -418,6 +427,27 @@
     "title": "(Senior/Mid) Software Engineer, Golang - Payments Platform",
     "url": "https://www.linkedin.com/jobs/view/4403227842"
   },
+  "4403383119": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4403383119",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Infrastructure, Platforms Infrastructure Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4403383119"
+  },
   "4404076885": {
     "company": "Cisco",
     "company_slug": "cisco",
@@ -636,6 +666,27 @@
     "title": "Backend Golang Developer",
     "url": "https://www.linkedin.com/jobs/view/4414945851"
   },
+  "4415659751": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4415659751",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Embedded Systems/Firmware, AI and Infrastructure",
+    "url": "https://www.linkedin.com/jobs/view/4415659751"
+  },
   "4416247487": {
     "company": "Light & Wonder",
     "company_slug": "lightnwonder",
@@ -844,6 +895,69 @@
     "status": "pending",
     "title": "Senior Software Engineer, DGX Cloud AI Infrastructure",
     "url": "https://www.linkedin.com/jobs/view/4424480478"
+  },
+  "4425092838": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4425092838",
+    "location": "Zurich, Zurich, Switzerland",
+    "posted": "2026-12-19",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, AI/ML, DSP/HTP Optimisation",
+    "url": "https://www.linkedin.com/jobs/view/4425092838"
+  },
+  "4425224956": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4425224956",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, AI/ML, Google Cloud AI",
+    "url": "https://www.linkedin.com/jobs/view/4425224956"
+  },
+  "4425236873": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4425236873",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, AI/ML, Google Cloud AI",
+    "url": "https://www.linkedin.com/jobs/view/4425236873"
   },
   "4430615360": {
     "company": "Platform Science",
@@ -1299,6 +1413,72 @@
     "title": "Software Engineer III, Infrastructure, Google Cloud Platforms",
     "url": "https://www.linkedin.com/jobs/view/4440695245"
   },
+  "4440856852": {
+    "company": "Snowflake",
+    "company_slug": "snowflake-computing",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "identity",
+    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\nWe are hiring a Senior Software Engineer across our Identity, Data Security and Trust organization. These teams builds the security backbone of Snowflake — enabling customers to confidently…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4440856852",
+    "location": "Menlo Park, CA",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Software Engineer - Identity, Data Security and Trust",
+    "url": "https://www.linkedin.com/jobs/view/4440856852"
+  },
+  "4440876048": {
+    "company": "Snowflake",
+    "company_slug": "snowflake-computing",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "identity",
+    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\nWe are hiring a Senior Software Engineer across our Identity, Data Security and Trust organization. These teams builds the security backbone of Snowflake — enabling customers to confidently…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4440876048",
+    "location": "Bellevue, WA",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Software Engineer - Identity, Data Security and Trust",
+    "url": "https://www.linkedin.com/jobs/view/4440876048"
+  },
   "4441471581": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -1441,6 +1621,27 @@
     "status": "pending",
     "title": "Senior Backend Engineer, IAM",
     "url": "https://www.linkedin.com/jobs/view/4442743276"
+  },
+  "4443774675": {
+    "company": "Qualys",
+    "company_slug": "qualys",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4443774675",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-20",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4443774675"
   },
   "4446061214": {
     "company": "Millennium",
@@ -1592,6 +1793,27 @@
     "status": "pending",
     "title": "Senior Full Stack Developer (Go + React.js)",
     "url": "https://www.linkedin.com/jobs/view/4449924422"
+  },
+  "4450470158": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4450470158",
+    "location": "Nashville, TN",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Platform Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4450470158"
   },
   "4450503298": {
     "company": "NVIDIA",
@@ -2527,27 +2749,6 @@
     "status": "pending",
     "title": "Sr. Open Source Software Engineer (Kafka)",
     "url": "https://www.linkedin.com/jobs/view/4461127873"
-  },
-  "4461354357": {
-    "company": "NVIDIA",
-    "company_slug": "nvidia",
-    "criteria": {},
-    "domain": "kubernetes",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-20T10:21:51.181871+05:30",
-    "id": "4461354357",
-    "location": "Austin, TX",
-    "posted": "2026-12-19",
-    "region": "United States",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Systems Software Engineer, Containers and Kubernetes",
-    "url": "https://www.linkedin.com/jobs/view/4461354357"
   },
   "4461548891": {
     "company": "Cisco",
@@ -3777,24 +3978,56 @@
     "title": "Senior System Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4469629169"
   },
-  "4469677542": {
-    "company": "Qualcomm",
-    "company_slug": "qualcomm",
+  "4469669606": {
+    "company": "Google",
+    "company_slug": "google",
     "criteria": {},
-    "domain": "",
+    "domain": "infrastructure",
     "excerpt": "",
     "exp": "",
     "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4469669606",
+    "location": "Mountain View, CA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Ads",
+    "url": "https://www.linkedin.com/jobs/view/4469669606"
+  },
+  "4469677542": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company\nQualcomm Innovation Center, Inc.\nJob Area\nEngineering Group, Engineering Group > Software Engineering\nGeneral Summary\nThis position is not eligible for Qualcomm immigration sponsorship. **\nAs a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation experiences and drives digital transformation to help create a smarter, connected future for all. We provide the Core OS and Platform for original equipment manufacturers (OEMs) and developers to build compelling mobile computing devices (smartphones, tablets etc.) that run the best apps/services for everyone in the world.\nFor this role we are seeking a talented and motivated Software Engineer with expertise in operating systems, android frameworks and linux kernel. The candidate will have opportunities to work on wide range of features across the Android Stack and Linux…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-20T10:21:51.181871+05:30",
     "id": "4469677542",
     "location": "San Diego, CA",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "REST APIs"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "#Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4469677542"
   },
@@ -3818,6 +4051,27 @@
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4469686690"
+  },
+  "4469686720": {
+    "company": "Qualys",
+    "company_slug": "qualys",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4469686720",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4469686720"
   },
   "4469736875": {
     "company": "SumUp",
@@ -4014,6 +4268,27 @@
     "status": "below",
     "title": "Software Development Engineer, Amazon Time & Pay Innovation",
     "url": "https://www.linkedin.com/jobs/view/4471820271"
+  },
+  "4472234387": {
+    "company": "Akamai Technologies",
+    "company_slug": "akamai-technologies",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4472234387",
+    "location": "Ottawa, Ontario, Canada",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior II Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4472234387"
   },
   "4473234674": {
     "company": "Amazon",
@@ -4956,21 +5231,31 @@
   "4479128126": {
     "company": "Qualcomm",
     "company_slug": "qualcomm",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company\nQualcomm Technologies, Inc.\nJob Area\nEngineering Group, Engineering Group > Camera Software Engineering\nGeneral Summary\nThe candidate will be responsible for the design, development, integration, optimization, and commercialization of Windows camera drivers and imaging solutions on Qualcomm Snapdragon platforms. The role involves working across the Windows camera stack, including kernel-mode and user-mode drivers, camera frameworks, image signal processing (ISP), AI-enhanced camera features, and sensor bring-up. The engineer will collaborate with OEMs, camera hardware teams, system architects, silicon teams, and Microsoft to deliver high-quality camera experiences for Windows devices.\nRequired Technical Qualifications\nStrong proficiency in C/C++ software development.\n3+ years of experience developing Windows device drivers.\nExtensive experience with Windows kernel-mode and…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-20T10:21:51.181871+05:30",
     "id": "4479128126",
     "location": "San Diego, CA",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Linux",
+      "REST APIs"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer - Camera",
     "url": "https://www.linkedin.com/jobs/view/4479128126"
   },
@@ -5289,6 +5574,29 @@
     "status": "pending",
     "title": "Software Engineer III- Java Full Stack",
     "url": "https://www.linkedin.com/jobs/view/4480198858"
+  },
+  "4480304611": {
+    "company": "SAIC",
+    "company_slug": "saicinc",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4480304611",
+    "location": "District of Columbia, United States",
+    "posted": "2026-12-19",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4480304611"
   },
   "4480513486": {
     "company": "Netspend",
@@ -7036,21 +7344,32 @@
   "4485845059": {
     "company": "Cloudflare",
     "company_slug": "cloudflare",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting, Technology, Information and Internet, and Computer and Network Security",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "About Us\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap;…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4485845059",
     "location": "Austin, TX",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Linux",
+      "Distributed systems",
+      "Networking",
+      "Network security"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer - ZTC",
     "url": "https://www.linkedin.com/jobs/view/4485845059"
   },
@@ -7273,6 +7592,29 @@
     "status": "match",
     "title": "Senior Software Engineer - Kubernetes Platform",
     "url": "https://www.linkedin.com/jobs/view/4486204065"
+  },
+  "4486253543": {
+    "company": "EA SPORTS",
+    "company_slug": "easports",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4486253543",
+    "location": "Bucharest, Bucharest, Romania",
+    "posted": "2026-12-19",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer, C++ - EA SPORTS FC",
+    "url": "https://www.linkedin.com/jobs/view/4486253543"
   },
   "4486305246": {
     "company": "Google",
@@ -8265,6 +8607,37 @@
     "status": "match",
     "title": "Software Engineer 3, Kubernetes Platform",
     "url": "https://www.linkedin.com/jobs/view/4488417283"
+  },
+  "4488429858": {
+    "company": "Booz Allen Hamilton",
+    "company_slug": "booz-allen-hamilton",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "Job Number: R0253100\nEmbedded C++ Software Engineer\nThe Opportunity:\nAs a software engineer, you understand the workings behind complex systems. That knowledge is key when it comes to advancing technological status for weapons and combat systems. We’re looking for an engineer who can use their skills to research and develop software for an embedded controls project.\nAt Booz Allen, you’ll use your engineering skills to transform the Navy. Our team designs and develops advanced weapon systems for use in complex environments. That’s why we need an engineer like you, who specializes in software development, to help us research, design, and develop embedded control systems. You’ll impact the DoW by advancing future state-of-the-art personnel and shipboard defense capabilities. This is a chance to use your engineering skills while gaining experience in directed energy, embedded control…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4488429858",
+    "location": "King George, VA",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Embedded C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4488429858"
   },
   "4488517924": {
     "company": "Kake",
@@ -10335,23 +10708,32 @@
   "4493588789": {
     "company": "Autodesk",
     "company_slug": "autodesk",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Job Requisition ID #\n26WD102460\nSenior Full Stack Developer – IAM\nL’affichage de poste en français suivra! / The French job posting follows\nEnglish posting follows!\nPosition Overview\nMaintainX is part of Autodesk and a key component of Autodesk Operations Solutions, the organization bringing together Autodesk’s capabilities across the full asset lifecycle. Its mobile-first work execution platform helps industrial and frontline teams manage maintenance, assets, and day-to-day operations. Together, these solutions advance Autodesk’s strategy to connect design, make, and operate in one continuous lifecycle.\nWe are looking for Full Stack Developers to join our IAM (Identity and Access Management) team in the Engineering Organization.\nThe Identity team builds the systems that power secure and seamless access across platforms. We design and operate authentication, authorization, and…",
+    "exp": "5+ yrs",
     "extras": [
-      "Identity & access (RBAC/IAM/SSO)"
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
     ],
     "found_at": "2026-12-20T10:21:51.181871+05:30",
     "id": "4493588789",
     "location": "Toronto, Ontario, Canada",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "REST APIs",
+      "Network security"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Senior Full Stack Developer - IAM",
     "url": "https://www.linkedin.com/jobs/view/4493588789"
   },
@@ -10443,6 +10825,27 @@
     "title": "Senior Full Stack Developer - IAM",
     "url": "https://www.linkedin.com/jobs/view/4493705141"
   },
+  "4493721515": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4493721515",
+    "location": "Seattle, WA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
+    "url": "https://www.linkedin.com/jobs/view/4493721515"
+  },
   "4493721516": {
     "company": "Google",
     "company_slug": "google",
@@ -10484,6 +10887,27 @@
     "status": "pending",
     "title": "Senior Software Engineer, Infrastructure, Google Cloud AI",
     "url": "https://www.linkedin.com/jobs/view/4493725389"
+  },
+  "4493733020": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4493733020",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-19",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
+    "url": "https://www.linkedin.com/jobs/view/4493733020"
   },
   "4493789594": {
     "company": "Google",
@@ -10555,21 +10979,30 @@
   "4493876952": {
     "company": "IBM",
     "company_slug": "ibm",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Introduction\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences.\nYour Role And Responsibilities\nAs an Application Developer with Fullstack experience, you will be responsible for creating and maintaining the server-side core functionality of interactive web and mobile applications.…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Shell scripting"
+    ],
     "found_at": "2026-12-20T10:21:51.181871+05:30",
     "id": "4493876952",
     "location": "Mumbai Metropolitan Region",
     "posted": "2026-12-19",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Application Developer-Experience Fullstack",
     "url": "https://www.linkedin.com/jobs/view/4493876952"
   },
@@ -11240,21 +11673,30 @@
   "4494967553": {
     "company": "Ericsson",
     "company_slug": "ericsson",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Join our Team\nWe are at the forefront of agile software development, using Lean, Scrum, and Continuous Integration to build high-quality products. Early feedback from customers and stakeholders is an important part of how we develop and improve our software.\nOur product, tools, and infrastructure place high technical demands on the team, including high-performance application development, low latency, embedded systems, troubleshooting, and large-scale data handling. AI-assisted development is also becoming an important way to improve productivity, quality, and learning.\nAs a Erlang Software Developer, you will join a small, cross-functional team and work closely with your Product Owner, stakeholders, and fellow developers. Together, you will contribute to feature development and share responsibility for delivering according to the team’s backlog and priorities. This is an entry-level…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4494967553",
     "location": "Gothenburg, Västra Götaland County, Sweden",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Linux",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Entry Level: Erlang Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4494967553"
   },
@@ -11530,6 +11972,27 @@
     "title": "Software Engineer (IAM Platform)",
     "url": "https://www.linkedin.com/jobs/view/4495092459"
   },
+  "4495098752": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4495098752",
+    "location": "Zurich, Zurich, Switzerland",
+    "posted": "2026-12-19",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer III, XLA GPU, AI/ML",
+    "url": "https://www.linkedin.com/jobs/view/4495098752"
+  },
   "4495203327": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -11637,6 +12100,27 @@
     "title": "Software Development Engineer 3",
     "url": "https://www.linkedin.com/jobs/view/4495301252"
   },
+  "4495309874": {
+    "company": "UBS",
+    "company_slug": "ubs",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4495309874",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-19",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Sr Software Engineer- Java Backend OR Fullstack (React)",
+    "url": "https://www.linkedin.com/jobs/view/4495309874"
+  },
   "4495310570": {
     "company": "Affirm",
     "company_slug": "affirm",
@@ -11678,27 +12162,6 @@
     "status": "pending",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4495350125"
-  },
-  "4495371066": {
-    "company": "NVIDIA",
-    "company_slug": "nvidia",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-20T04:28:44.383249+05:30",
-    "id": "4495371066",
-    "location": "Hamburg, Hamburg, Germany",
-    "posted": "2026-12-19",
-    "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Software Engineer — Parking for Autonomous Vehicles",
-    "url": "https://www.linkedin.com/jobs/view/4495371066"
   },
   "4495583086": {
     "company": "Traveloka",
@@ -21427,6 +21890,27 @@
     "title": "Confluent - Distributed Systems Software Engineer - WarpStream",
     "url": "https://www.linkedin.com/jobs/view/4502579047"
   },
+  "4502579913": {
+    "company": "Accompany Health",
+    "company_slug": "accompanyhealth",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4502579913",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-19",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Backend Engineer (Java)",
+    "url": "https://www.linkedin.com/jobs/view/4502579913"
+  },
   "4502585888": {
     "company": "Applied Materials Korea",
     "company_slug": "applied-materials-korea",
@@ -21988,6 +22472,38 @@
     "status": "pending",
     "title": "Senior Software Engineer, Backend | Go, DevOps, Healthcare, Startup",
     "url": "https://www.linkedin.com/jobs/view/4502730750"
+  },
+  "4502807744": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "security",
+    "excerpt": "Introduction\nAt IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that power digital transformation. With a culture that values innovation, growth, and continuous learning, IBM Software places you at the heart of IBM's product and technology landscape. Here, you'l have the tools and opportunities to advance your career while creating software that changes the world.\nYour Role And Responsibilities\nAs a core member of the Product Security Access Management team, you…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4502807744",
+    "location": "Lowell, MA",
+    "posted": "2026-12-20",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Go",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer - Confluent, Product Security Access Management",
+    "url": "https://www.linkedin.com/jobs/view/4502807744"
   },
   "4502913790": {
     "company": "Google",
@@ -23551,6 +24067,27 @@
     "title": "Senior Systems/Software Engineer – Storage with C++ Expertise",
     "url": "https://www.linkedin.com/jobs/view/4503493135"
   },
+  "4503601456": {
+    "company": "EduRun Group",
+    "company_slug": "edurun-virtuoso-pvt-ltd",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-20T16:16:13.960536+05:30",
+    "id": "4503601456",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-20",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Java Developer - Spring Boot, Microservices, SQL",
+    "url": "https://www.linkedin.com/jobs/view/4503601456"
+  },
   "4503705940": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -24487,44 +25024,60 @@
   "4504305182": {
     "company": "Amazon",
     "company_slug": "amazon",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Description\nAmazon Ads helps advertisers understand how their campaigns perform, where their budgets go, and how to reach the right audiences. We build the datasets and data pipelines that power those insights, processing billions of signals daily. Right now, we're investing in agent-based automation to onboard data faster and at higher volumes, and we need engineers who want to help us get there.\nIn this role, you'll design and optimize the data frameworks, ETL workloads, and reporting infrastructure that advertisers rely on. You'll write production code in Scala and Kotlin, work with Spark and AWS services like Athena and Iceberg, and use generative AI tools to accelerate your workflow. If you enjoy making complex data systems simpler, more reliable, and easier to scale, we'd like to talk to you.\nKey job responsibilities\nDesign and build common data frameworks that streamline how…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4504305182",
     "location": "Toronto, Ontario, Canada",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Generative AI"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Development Engineer II, MADS Data Signals",
     "url": "https://www.linkedin.com/jobs/view/4504305182"
   },
   "4504310838": {
     "company": "Coforge",
     "company_slug": "coforge-tech",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Job Title: Python Developer (Vaga Exclusiva para Pessoa com Deficiência)\nKey Skills: Python, Django, APIs, AWS, SQL\nLocation: Brazil\nMode: Remote\nWe at Coforge are hiring Python Developer with the following skill set.\nKey Responsibilities\nDigest requirement from product team and work on solutions with performance and scalability features for cloud systems;\nImplement solution from coding to testing to production deployment support;\nFollow agile processes and participate actively in all development phases.\nRequired Skills & Qualifications\nProficiency with development in Python;\nExperience with Django framework;\nDevelopment of cloud-based large data applications (preferably in AWS);\nExperience with modeling, producing and consuming web services based APIs (RESTful);\nExperience with SQL and NoSQL databases.\nPreferred Skills\nKnowledge on agile development (e.g. using Scrum, Kanban, Lean, XP,…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4504310838",
     "location": "Campinas, São Paulo, Brazil",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 9,
+    "skill_ratio": 0.21,
     "skills": [
-      "Python"
+      "Python",
+      "REST APIs",
+      "Distributed systems"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Python Developer (Vaga Exclusiva para Pessoa com Deficiência)",
     "url": "https://www.linkedin.com/jobs/view/4504310838"
   },
@@ -24584,23 +25137,32 @@
   "4504315452": {
     "company": "Coforge",
     "company_slug": "coforge-tech",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "distributed",
+    "excerpt": "Job Title: C++ Software Engineer\nKey Skills: C++, CI/CD Pipelines, Agile, Architecture Principles & Design\nLocation: Brazil\nMode: Remote\nWe at Coforge are hiring C++ Software Engineer with the following skill set.\nKey Responsibilities\nDesign, develop, and maintain high-performance C++ SDKs that enable applications and services to create, read, and process complex 2D/3D visualization data.\nEnhance SDK capabilities to support both legacy and next-generation visualization formats, ensuring backward compatibility.\nDevelop and execute comprehensive testing strategies, including Non-Functional Testing.\nImprove and maintain CI/CD Pipelines and backend data processing services to support the new visualization toolkit.\nAuthor clear, high-quality Technical Specifications, including integration guides and performance analysis reports.\nParticipate in an Agile Methodology, contributing to a culture…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-19T16:13:00.347075+05:30",
     "id": "4504315452",
     "location": "Campinas, São Paulo, Brazil",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 10,
+    "skill_ratio": 0.21,
     "skills": [
-      "C++"
+      "C++",
+      "Linux",
+      "Distributed systems"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504315452"
   },
@@ -24714,65 +25276,90 @@
   "4504321821": {
     "company": "Runmap Infotech Private Ltd.",
     "company_slug": "runmapglobal",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Hiring: Golang Developer\nExperience: 6+ Years\nLocation: Bangalore (Onsite / Hybrid)\nEmployment Type: Full-Time\nJoining: Immediate Joiners Only\nJob Summary\nWe are looking for an experienced Golang Developer with strong expertise in backend development, microservices architecture, and cloud technologies. The ideal candidate should have hands-on experience building scalable, high-performance applications using Go and deploying cloud-based solutions on AWS or Azure.\nMandatory Skills\n6+ years of experience in backend software development.\nStrong hands-on experience with Golang (Go) .\nGood understanding of Microservices Architecture .\nHands-on experience with cloud platforms – AWS or Azure .\nExperience with AWS services such as AWS IoT, AWS Lambda, and EKS, or equivalent Azure services.\nStrong understanding of IAM (Identity and Access Management) .\nExperience in API development, integration,…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-19T21:33:54.564015+05:30",
     "id": "4504321821",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-19",
     "region": "India",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 10,
+    "skill_ratio": 0.21,
     "skills": [
-      "Go"
+      "Go",
+      "Distributed systems",
+      "Networking"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Golang Developer",
     "url": "https://www.linkedin.com/jobs/view/4504321821"
   },
   "4504336963": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "amazon-web-services",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nCome build the future of data streaming with the Amazon Managed Streaming for Kafka (MSK) team!\nWe are seeking builders for our Amazon MSK service, a fully managed service that makes it easy for customers to build and run applications that use Apache Kafka to process streaming data. We are looking for engineers who are enthusiastic about data streaming, and are as passionate about contributing to open source as they are about solving real customers' business needs, at AWS scale.\nAs a member of the Amazon MSK team, you will be making contributions to the entire stack - the APIs and the workflows that make up the MSK service, the core Kafka platform, and stand-alone tools that make it easier for Kafka community to operate Kafka better. Upstream compatibility is a core tenet of MSK. Your code changes to the Kafka platform will be released back to open source. As a member of an…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4504336963",
     "location": "Seattle, WA",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
+    "score": 6,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Senior Software Development Engineer, Amazon MSK",
     "url": "https://www.linkedin.com/jobs/view/4504336963"
   },
   "4504336967": {
     "company": "Amazon",
     "company_slug": "amazon",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nAmazon Leo is Amazon’s low Earth orbit satellite network. Our mission is to deliver fast, reliable internet connectivity to customers beyond the reach of existing networks. From individual households to schools, hospitals, businesses, and government agencies, Amazon Leo will serve people and organizations operating in locations without reliable connectivity.\nDeveloper Experience organization owns the entire path from commit to satellite. This is a unique opportunity to offer this scope to platform engineers.\nWe're building the continuous integration self-service platform that powers software across our satellites and ground systems. In short, we're reinventing how satellite software is built, tested, and released — moving the industry away from slow, traditional processes toward something far faster and more reliable. It also includes the intelligence layer, to empower…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-20T04:28:44.383249+05:30",
     "id": "4504336967",
     "location": "Austin, TX",
     "posted": "2026-12-19",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Distributed systems"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Software Dev Engineer II, Amazon Leo",
     "url": "https://www.linkedin.com/jobs/view/4504336967"
   },
