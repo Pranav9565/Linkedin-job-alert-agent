@@ -41,3 +41,6 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Canonical |  |  | active |  | greenhouse canonical | 2026-12-20 |
 | Zscaler |  |  | active |  | greenhouse zscaler | 2026-12-20 |
 | Qualcomm |  |  | active |  |  | 2026-12-20 |
+| BAH Partners |  |  | active |  |  | 2026-12-20 |
+| LSEG |  |  | active |  |  | 2026-12-20 |
+| Invision AI |  |  | active |  |  | 2026-12-20 |

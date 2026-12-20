@@ -58,6 +58,22 @@
     "source": "skill search",
     "title": "(Senior/Mid) Software Engineer, Golang - Payments Platform"
   },
+  "4418870315": {
+    "company": "NVIDIA",
+    "dropped": "asks for 12+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwareengineerainetworking|austin",
+    "title": "Senior Software Engineer, AI Networking"
+  },
+  "4419144999": {
+    "company": "BAH Partners",
+    "first_seen": "2026-12-20",
+    "key": "bahpartners|cengineersglobalquantitativetradingfirmapac|singapore",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "C++ Engineers | Global quantitative trading firm | APAC"
+  },
   "4424477468": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -161,6 +177,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Infrastructure, Core"
   },
+  "4452916708": {
+    "company": "Manychat",
+    "first_seen": "2026-12-20",
+    "key": "manychat|seniorpythonengineer|barcelona",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Python Engineer"
+  },
   "4455775841": {
     "company": "Amazon",
     "first_seen": "2026-12-11",
@@ -229,6 +254,13 @@
     "source": "watched company",
     "title": "Senior System Software Engineer - Local AI"
   },
+  "4460689374": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsystemssoftwareengineeredainfrastructure|westford",
+    "title": "Senior Systems Software Engineer- EDA Infrastructure"
+  },
   "4461122910": {
     "company": "NetApp",
     "first_seen": "2026-12-19",
@@ -260,6 +292,15 @@
     "first_seen": "2026-12-20",
     "key": "nvidia|seniorsystemssoftwareengineercontainersandkubernetes|seattle",
     "title": "Senior Systems Software Engineer, Containers and Kubernetes"
+  },
+  "4461796527": {
+    "company": "Esri",
+    "first_seen": "2026-12-20",
+    "key": "esri|srsoftwaredevelopmentengineercfor3dcomputervisionmfd|stuttgart",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Sr. Software Development Engineer - C++ for 3D/Computer Vision (m/f/d)"
   },
   "4462823377": {
     "company": "Microsoft",
@@ -358,6 +399,13 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Infrastructure, Core"
   },
+  "4469633023": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsystemsoftwareengineergpusw|santaclara",
+    "title": "Senior System Software Engineer - GPU SW"
+  },
   "4469714149": {
     "company": "Rakuten",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -382,6 +430,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Backend Engineer - Run & Grow"
+  },
+  "4469743102": {
+    "company": "LSEG",
+    "first_seen": "2026-12-20",
+    "key": "lseg|seniorsoftwareengineerc|clujnapoca",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer C++"
   },
   "4470993397": {
     "company": "Cerebras",
@@ -492,6 +549,22 @@
     "source": "watched company",
     "title": "Senior Core Infrastructure Engineer"
   },
+  "4477361212": {
+    "company": "Oracle",
+    "first_seen": "2026-12-20",
+    "key": "oracle|seniorcoreinfrastructureengineer|ahmedabad",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Core Infrastructure Engineer"
+  },
+  "4477388801": {
+    "company": "Cloudflare",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineeregressgorust|austin",
+    "title": "Senior Software Engineer - Egress (Go/Rust)"
+  },
   "4477570675": {
     "company": "Google",
     "first_seen": "2026-12-18",
@@ -535,6 +608,15 @@
     "source": "watched company",
     "title": "Embedded Software Engineer | C, Device Driver, Linux ,Multithreading - 6+ years"
   },
+  "4478803675": {
+    "company": "Advanced Energy",
+    "first_seen": "2026-12-20",
+    "key": "advancedener|srfirmwareengineerc|edenprairie",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Sr Firmware Engineer, C++"
+  },
   "4479220666": {
     "company": "Sentry",
     "first_seen": "2026-12-18",
@@ -552,6 +634,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Storage Infrastructure Software Engineer - EDA Infrastructure"
+  },
+  "4479358154": {
+    "company": "Ericsson",
+    "first_seen": "2026-12-20",
+    "key": "ericsson|softwaredeveloperearlycareerprogram|seoul",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Developer | Early Career Program"
   },
   "4479741966": {
     "company": "JPMorganChase",
@@ -746,6 +837,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - Kubernetes Platform"
   },
+  "4486204065": {
+    "company": "Cloudflare",
+    "first_seen": "2026-12-20",
+    "key": "cloudflare|seniorsoftwareengineerkubernetesplatform|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Kubernetes Platform"
+  },
   "4486844928": {
     "company": "Datadog",
     "first_seen": "2026-12-18",
@@ -780,6 +880,15 @@
     "key": "everpure|memberoftechnicalstaff|bengaluru",
     "title": "Member of Technical Staff"
   },
+  "4486968133": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwareengineeraiinfrastructuresolutions|punecity",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, AI Infrastructure Solutions"
+  },
   "4487067898": {
     "company": "Crusoe",
     "first_seen": "2026-12-18",
@@ -797,6 +906,13 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer - Platform Services"
+  },
+  "4487382935": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|seniorsoftwareengineerdoca|telavivdistrict",
+    "title": "Senior Software Engineer, DOCA"
   },
   "4488130550": {
     "company": "Valtech",
@@ -1152,6 +1268,15 @@
     "source": "watched company",
     "title": "Software Engineer (Backend| Python| Docker| Kubernetes| 6-8 Years)"
   },
+  "4495848523": {
+    "company": "BAE Systems",
+    "first_seen": "2026-12-20",
+    "key": "baesystems|seniorcsoftwareengineer|manchester",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior C++ Software Engineer"
+  },
   "4496007746": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-20",
@@ -1475,6 +1600,13 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer- CTJ - POLY"
+  },
+  "4500486800": {
+    "company": "NetApp",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "netapp|seniorsoftwareengineergopythonal|bengaluru",
+    "title": "Senior Software Engineer (Go & Python, Al)"
   },
   "4500490619": {
     "company": "NetApp",
@@ -1896,6 +2028,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Infrastructure, Google Cloud Data Management"
   },
+  "4502971125": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|seniorsoftwareengineeryoutubecommerceplatform|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, YouTube Commerce Platform"
+  },
   "4503082180": {
     "company": "Cisco",
     "first_seen": "2026-12-18",
@@ -1949,6 +2090,33 @@
     "skill_ratio": 0.0,
     "source": "watched company",
     "title": "Software Engineer, Cisco"
+  },
+  "4503361544": {
+    "company": "Info Services",
+    "first_seen": "2026-12-20",
+    "key": "infoservices|seniorjavasecuritydeveloper|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Java Security Developer"
+  },
+  "4503381303": {
+    "company": "Grupo EYSA",
+    "first_seen": "2026-12-20",
+    "key": "grupoeysa|desarrolladorabackendseniorpythondjango|madrid",
+    "score": 6,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Desarrollador/a Backend Senior (Python / Django)"
+  },
+  "4503389273": {
+    "company": "Invision AI",
+    "first_seen": "2026-12-20",
+    "key": "invisionai|seniorcsoftwareengineeredgedevicesperception|toronto",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Senior C++ Software Engineer - Edge Devices & Perception"
   },
   "4503430827": {
     "company": "Nutanix",
@@ -2013,6 +2181,15 @@
     "source": "watched company",
     "title": "Software Engineer, Streaming Platform"
   },
+  "4504192596": {
+    "company": "Amazon",
+    "first_seen": "2026-12-20",
+    "key": "amazon|softwaredevelopmentengineeramazontransportation|nashville",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer – Amazon Transportation"
+  },
   "4504312848": {
     "company": "Lambda",
     "first_seen": "2026-12-19",
@@ -2030,6 +2207,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Software Engineer – Identity & Access Management"
+  },
+  "4504319604": {
+    "company": "Oracle",
+    "first_seen": "2026-12-20",
+    "key": "oracle|coreinfrastructureengineer2|hyderabad",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Core Infrastructure Engineer 2"
   },
   "4504362439": {
     "company": "JPMorganChase",

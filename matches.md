@@ -2,6 +2,54 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-20 10:21 IST — 7 new matches
+
+### New matches
+- **Senior Software Engineer - Kubernetes Platform** — Cloudflare (New York, NY) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4486204065 · posted 12 hours ago
+  Why it fits: Go, Linux, Networking, Network security, domain: kubernetes
+- **C++ Engineers | Global quantitative trading firm | APAC** — BAH Partners (Singapore, Singapore) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4419144999 · posted 8 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, Networking, domain: platform
+- **Senior Software Engineer C++** — LSEG (Cluj-Napoca, Cluj, Romania) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4469743102 · posted 6 hours ago
+  Why it fits: C++, Go, Linux, Networking, domain: infrastructure
+- **Senior C++ Software Engineer - Edge Devices & Perception** — Invision AI (Toronto, Ontario, Canada) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4503389273 · posted 3 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior Software Engineer, AI Infrastructure Solutions** — NVIDIA (Pune City, Maharashtra, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4486968133 · posted 6 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: infrastructure
+- **Senior Software Engineer, YouTube Commerce Platform** — Google (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4502971125 · posted 1 day ago
+  Why it fits: C++, Distributed systems, Networking, domain: platform
+- **Senior Core Infrastructure Engineer** — Oracle (Ahmedabad, Gujarat, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4477361212 · posted 7 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: infrastructure
+
+### Below threshold
+- Core Infrastructure Engineer 2 — Oracle (Hyderabad, Telangana, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504319604
+- Senior C++ Software Engineer — BAE Systems (Manchester, England, United Kingdom) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4495848523
+- Senior Java Security Developer — Info Services (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4503361544
+- Senior Python Engineer — Manychat (Barcelona, Catalonia, Spain) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4452916708
+- Sr Firmware Engineer, C++ — Advanced Energy (Eden Prairie, MN) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4478803675
+- Software Development Engineer – Amazon Transportation — Amazon (Nashville, TN) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504192596
+- Sr. Software Development Engineer - C++ for 3D/Computer Vision (m/f/d) — Esri (Stuttgart, Baden-Württemberg, Germany) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4461796527
+- Software Developer | Early Career Program — Ericsson (Seoul, Seoul, South Korea) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4479358154
+- Desarrollador/a Backend Senior (Python / Django) — Grupo EYSA (Madrid, Community of Madrid, Spain) · score 6/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4503381303
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 1 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 3 searches (skipped, retried first next run): Oracle (Remote), Nutanix (India), AMD (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 838 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 26 of 119 slots (30 picked this run): Autodesk, Ciena, Commvault, Dell, EPAM Systems, Ericsson, Everpure, Hitachi Vantara, Hunter Bond, IBM, Marvell, NVIDIA, Nutanix, Oracle, Qualcomm, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 48 ok, 8 refused · Careers sites read (jobs in look-back): Zscaler 0, Amazon 55, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 62, Lambda 1, Kong 1, Scaleway 0 · Watch list: added BAH Partners (LinkedIn, India + Remote); added LSEG (LinkedIn, India + Remote); added Invision AI (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-20 04:28 IST — 11 new matches
 
 ### New matches
