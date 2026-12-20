@@ -2,6 +2,84 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-21 04:58 IST — 17 new matches
+
+### New matches
+- **Member of Technical Staff (Detection & Response Engineer)** — Perplexity (Remote (United States); London; Remote; Belgrade; Dublin) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938
+  Why it fits: Go, Python, Linux, Generative AI, domain: security
+- **Senior Platform Engineer** — MongoDB (Gurugram, Haryana, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4443912156 · posted 3 hours ago
+  Why it fits: Go, Linux, Distributed systems, Networking, domain: platform
+- **Software Engineer – Linux Systems & Cloud Platform** — Allot (Madrid, Community of Madrid, Spain) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4502824314 · posted 12 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, Networking, domain: cloud
+- **Senior Software Engineer, Backend Development (Ad Cloud Platform team)** — Appier (Taipei, Taipei City, Taiwan) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4281264587 · posted 11 hours ago
+  Why it fits: Python, Linux, REST APIs, Distributed systems, Generative AI, domain: cloud
+- **Confluent - Senior Software Engineer - Flink Autopilot** — IBM (Ehningen, Baden-Württemberg, Germany) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4460486268 · posted 4 hours ago
+  Why it fits: Go, Distributed systems, High availability, domain: cloud
+- **Software Engineer II** — Microsoft (United States) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496043029 · posted 7 hours ago
+  Why it fits: C++, Python, Distributed systems, High availability, Networking, domain: storage
+- **Senior Software Engineer - C++, Perl & Python** — Ivanti (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4498315604 · posted 5 minutes ago
+  Why it fits: C++, Python, Linux, Networking, Network security, Active Directory / LDAP, domain: security
+- **Senior Backend Engineer – AI Platform** — Capital Numbers (Gurugram, Haryana, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4502108433 · posted 1 day ago
+  Why it fits: Python, REST APIs, Distributed systems, Generative AI, domain: platform
+- **Senior Software Developer - Golang** — Hitachi Vantara (Pune Division, Maharashtra, India) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4503077543 · posted 4 hours ago
+  Why it fits: Go, Python, Linux, REST APIs, Distributed systems, High availability, Networking, domain: infrastructure
+- **Senior Software Engineer - Infrastructure Storage** — Lambda (Bellevue, WA) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4433036292 · posted 1 day ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer - Confluent Cloud Platform** — IBM (Hursley, England, United Kingdom) · score 10/10 · skills 7/14 (50%) · via skill search
+  https://www.linkedin.com/jobs/view/4438770342 · posted 18 hours ago
+  Why it fits: C++, Go, Python, Linux, REST APIs, Distributed systems, Networking, domain: cloud
+- **Software Engineer - IAM** — Rubrik (Pune Division, Maharashtra, India) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4461084710 · posted 23 hours ago
+  Why it fits: Go, Linux, Distributed systems, Networking, Network security, Certificate management, Active Directory / LDAP, domain: backup
+- **Software Engineer, Infrastructure Engineering** — Reddit, Inc. (Austin, TX) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4486826022 · posted 21 hours ago
+  Why it fits: C++, Go, Python, REST APIs, Distributed systems, Networking, domain: infrastructure
+- **Software Developer - Storage and Virtualization** — IBM (Hyderabad, Telangana, India) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4492632559 · posted 14 hours ago
+  Why it fits: C++, Linux, High availability, Disaster recovery, Networking, domain: storage
+- **Senior C++ Developer** — Tradeweb (Jersey City, NJ) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4480598278 · posted 6 hours ago
+  Why it fits: C++, Linux, Distributed systems, domain: infrastructure
+- **Senior C/C++ Software Engineer** — NVIDIA (Ukraine) · score 8/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4395483228 · posted 6 hours ago
+  Why it fits: C++, Python, Linux, Networking
+- **Senior Software Engineer, Infrastructure, Google Cloud Networking** — Google (Sunnyvale, CA) · score 8/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4493789594 · posted 43 minutes ago
+  Why it fits: C++, Python, Distributed systems, Networking, domain: infrastructure
+
+### Below threshold
+- Senior Developer, Data Engineer — ICE (Hyderabad, Telangana, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4435180910
+- Python Developer — TaskVerse (United States) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504538384
+- Senior C++ Engineer – Multithreading (f/m/d) — CompuGroup Medical SE & Co. KGaA (Hannover, Lower Saxony, Germany) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4435209636
+- Full Stack Developer (Python) — Perform (Santiago, Santiago Metropolitan Region, Chile) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4415692509
+- Full Stack Developer (Python) — Perform (São Paulo, São Paulo, Brazil) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4415705276
+- Senior Software Engineer- Rust / C++ — Thomson Reuters (Frisco, TX) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4479661590
+- Senior Embedded Software Engineer — Motorola Solutions (Taman Pulau Pinang, Penang, Malaysia) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4426326896
+- IT System Engineer Network & Security — Computer Futures (Vienna, Vienna, Austria) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503070611
+- Senior System Engineer Fortinet Security — Swisscom (Bern, Berne, Switzerland) · score 4/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4493617695
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 7 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): skill search 'senior C++ engineer' (India), Fortinet (United States), Marvell (Remote), FlexTrade (India), Dell (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 847 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 21 of 131 slots (33 picked this run): Adobe, Autodesk, Ericsson, Eurofins, Fortinet, HuntingCube, ICE, Maersk, Motorola Solutions, NatWest Group, NetApp, Oliver James, skill search · LinkedIn requests: 50 ok, 8 refused · Careers sites read (jobs in look-back): Perplexity 1 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-21 01:49 IST — 16 new matches
 
 ### New matches

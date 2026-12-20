@@ -12,6 +12,7 @@
     "Kong": "2026-12-20T21:50:25.938360+05:30",
     "Lambda": "2026-12-20T21:50:25.938360+05:30",
     "MongoDB": "2026-12-21T01:49:29.716963+05:30",
+    "Perplexity": "2026-12-21T04:58:41.778292+05:30",
     "Pure Storage": "2026-12-21T01:49:29.716963+05:30",
     "Rubrik": "2026-12-21T01:49:29.716963+05:30",
     "Salesforce": "2026-12-21T01:49:29.716963+05:30",
@@ -43,7 +44,8 @@
     "ericsson": "2026-12-12",
     "eurofins": "2026-12-18",
     "everpure": "2026-12-20",
-    "google": "2026-12-20",
+    "google": "2026-12-21",
+    "hitachivantara": "2026-12-21",
     "hunterbond": "2026-12-19",
     "huntingcube": "2026-12-18",
     "ibm": "2026-12-21",
@@ -51,7 +53,7 @@
     "jobgether": "2026-12-19",
     "jpmorgan": "2026-12-20",
     "kong": "2026-12-20",
-    "lambda": "2026-12-19",
+    "lambda": "2026-12-21",
     "lseg": "2026-12-20",
     "microsoft": "2026-12-21",
     "mongodb": "2026-12-21",
@@ -59,12 +61,13 @@
     "natwestgroup": "2026-12-19",
     "netapp": "2026-12-20",
     "nutanix": "2026-12-19",
-    "nvidia": "2026-12-20",
+    "nvidia": "2026-12-21",
     "oliverjames": "2026-12-20",
     "oracle": "2026-12-21",
     "perplexity": "2026-12-21",
     "purestorage": "2026-12-21",
     "qualcomm": "2026-12-20",
+    "rubrik": "2026-12-21",
     "runmapinfotechprivateltd": "2026-12-20",
     "salesforce": "2026-12-18",
     "scaleway": "2026-12-19",
@@ -116,7 +119,7 @@
     "Workato": "2026-12-20",
     "Zscaler": "2026-12-20"
   },
-  "last_run_at": "2026-12-21T01:49:29.716963+05:30",
+  "last_run_at": "2026-12-21T04:58:41.778292+05:30",
   "last_searched": {
     "*skills*|C++ developer|India": "2026-12-21T01:49:29.716963+05:30",
     "*skills*|C++ developer|Remote": "2026-12-20T04:28:44.383249+05:30",
@@ -124,14 +127,14 @@
     "*skills*|C++ engineer|Remote": "2026-12-20T21:50:25.938360+05:30",
     "*skills*|backend engineer golang|India": "2026-12-21T01:49:29.716963+05:30",
     "*skills*|backend engineer golang|Remote": "2026-12-20T21:50:25.938360+05:30",
-    "*skills*|golang developer|India": "2026-12-20T04:28:44.383249+05:30",
+    "*skills*|golang developer|India": "2026-12-21T04:58:41.778292+05:30",
     "*skills*|golang developer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "*skills*|hiring C++ engineer|India": "2026-12-21T01:49:29.716963+05:30",
     "*skills*|hiring C++ engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
     "*skills*|hiring senior software engineer|India": "2026-12-21T01:49:29.716963+05:30",
     "*skills*|hiring senior software engineer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "*skills*|senior C++ engineer|India": "2026-12-20T04:28:44.383249+05:30",
-    "*skills*|senior C++ engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
+    "*skills*|senior C++ engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "*skills*|senior software engineer|India": "2026-12-20T16:16:13.960536+05:30",
     "*skills*|senior software engineer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "*skills*|software engineer C++ Linux|India": "2026-12-21T01:49:29.716963+05:30",
@@ -141,17 +144,19 @@
     "*skills*|software engineer identity access management|India": "2026-12-20T10:21:51.181871+05:30",
     "*skills*|software engineer identity access management|Remote": "2026-12-20T16:16:13.960536+05:30",
     "*skills*|software engineer object storage S3|India": "2026-12-21T01:49:29.716963+05:30",
-    "*skills*|software engineer object storage S3|Remote": "2026-12-20T00:35:28.847794+05:30",
+    "*skills*|software engineer object storage S3|Remote": "2026-12-21T04:58:41.778292+05:30",
     "*skills*|software engineer python REST API|India": "2026-12-19T21:33:54.564015+05:30",
-    "*skills*|software engineer python REST API|Remote": "2026-12-20T04:28:44.383249+05:30",
+    "*skills*|software engineer python REST API|Remote": "2026-12-21T04:58:41.778292+05:30",
     "*skills*|software engineer storage backup disaster recovery|India": "2026-12-20T21:50:25.938360+05:30",
     "*skills*|software engineer storage backup disaster recovery|Remote": "2026-12-21T01:49:29.716963+05:30",
     "*skills*|systems engineer network security|India": "2026-12-20T04:28:44.383249+05:30",
     "*skills*|systems engineer network security|Remote": "2026-12-21T01:49:29.716963+05:30",
     "AMD|software engineer|India": "2026-12-21T01:49:29.716963+05:30",
     "AMD|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
+    "Adobe|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
+    "Adobe|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "Adobe|software engineer|United States": "2026-12-21T01:49:29.716963+05:30",
-    "Autodesk|software engineer|India": "2026-12-20T04:28:44.383249+05:30",
+    "Autodesk|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
     "Autodesk|software engineer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "Autodesk|software engineer|United States": "2026-12-20T10:21:51.181871+05:30",
     "BAH Partners|software engineer|India": "2026-12-21T01:49:29.716963+05:30",
@@ -175,16 +180,16 @@
     "EPAM Systems|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
     "EPAM Systems|software engineer|United States": "2026-12-20T10:21:51.181871+05:30",
     "Ericsson|software engineer|India": "2026-12-20T10:21:51.181871+05:30",
-    "Ericsson|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
-    "Eurofins|software engineer|India": "2026-12-20T00:35:28.847794+05:30",
-    "Eurofins|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
+    "Ericsson|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
+    "Eurofins|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
+    "Eurofins|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "Everpure|software engineer|India": "2026-12-20T10:21:51.181871+05:30",
     "Everpure|software engineer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "FlexTrade|software engineer|India": "2026-12-20T00:35:28.847794+05:30",
     "FlexTrade|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
     "FlexTrade|software engineer|United States": "2026-12-21T01:49:29.716963+05:30",
-    "Fortinet|software engineer|India": "2026-12-20T00:35:28.847794+05:30",
-    "Fortinet|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
+    "Fortinet|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
+    "Fortinet|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "Fortinet|software engineer|United States": "2026-12-20T00:35:28.847794+05:30",
     "Google|software engineer|India": "2026-12-20T04:28:44.383249+05:30",
     "Google|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
@@ -193,11 +198,11 @@
     "Hitachi Vantara|software engineer|Remote": "2026-12-21T01:49:29.716963+05:30",
     "Hunter Bond|software engineer|India": "2026-12-20T10:21:51.181871+05:30",
     "Hunter Bond|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
-    "HuntingCube|software engineer|India": "2026-12-20T04:28:44.383249+05:30",
-    "HuntingCube|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
+    "HuntingCube|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
+    "HuntingCube|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "IBM|software engineer|India": "2026-12-20T10:21:51.181871+05:30",
     "IBM|software engineer|Remote": "2026-12-21T01:49:29.716963+05:30",
-    "ICE|software engineer|India": "2026-12-20T00:35:28.847794+05:30",
+    "ICE|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
     "ICE|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
     "Invision AI|software engineer|India": "2026-12-20T16:16:13.960536+05:30",
     "Invision AI|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
@@ -208,21 +213,21 @@
     "LSEG|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
     "Maersk|software engineer|India": "2026-12-21T01:49:29.716963+05:30",
     "Maersk|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
-    "Maersk|software engineer|United States": "2026-12-20T04:28:44.383249+05:30",
+    "Maersk|software engineer|United States": "2026-12-21T04:58:41.778292+05:30",
     "Marvell|software engineer|India": "2026-12-21T01:49:29.716963+05:30",
     "Marvell|software engineer|Remote": "2026-12-20T00:35:28.847794+05:30",
     "Marvell|software engineer|United States": "2026-12-20T10:21:51.181871+05:30",
     "Microsoft|software engineer|India": "2026-12-20T21:50:25.938360+05:30",
     "Microsoft|software engineer|Remote": "2026-12-20T21:50:25.938360+05:30",
     "Microsoft|software engineer|United States": "2026-12-21T01:49:29.716963+05:30",
-    "Motorola Solutions|software engineer|India": "2026-12-20T04:28:44.383249+05:30",
-    "Motorola Solutions|software engineer|Remote": "2026-12-20T00:35:28.847794+05:30",
+    "Motorola Solutions|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
+    "Motorola Solutions|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "NVIDIA|software engineer|India": "2026-12-20T21:50:25.938360+05:30",
     "NVIDIA|software engineer|Remote": "2026-12-20T04:28:44.383249+05:30",
     "NVIDIA|software engineer|United States": "2026-12-20T10:21:51.181871+05:30",
-    "NatWest Group|software engineer|India": "2026-12-20T00:35:28.847794+05:30",
+    "NatWest Group|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
     "NatWest Group|software engineer|Remote": "2026-12-20T00:35:28.847794+05:30",
-    "NetApp|software engineer|India": "2026-12-19T16:13:00.347075+05:30",
+    "NetApp|software engineer|India": "2026-12-21T04:58:41.778292+05:30",
     "NetApp|software engineer|Remote": "2026-12-20T21:50:25.938360+05:30",
     "NetApp|software engineer|United States": "2026-12-20T00:35:28.847794+05:30",
     "Nutanix|member of technical staff|India": "2026-12-20T21:50:25.938360+05:30",
@@ -232,6 +237,7 @@
     "Nutanix|software engineer|Remote": "2026-12-20T10:21:51.181871+05:30",
     "Nutanix|software engineer|United States": "2026-12-20T21:50:25.938360+05:30",
     "Oliver James|software engineer|India": "2026-12-21T01:49:29.716963+05:30",
+    "Oliver James|software engineer|Remote": "2026-12-21T04:58:41.778292+05:30",
     "Oracle|software engineer|India": "2026-12-20T10:21:51.181871+05:30",
     "Oracle|software engineer|Remote": "2026-12-20T16:16:13.960536+05:30",
     "Qualcomm|software engineer|India": "2026-12-20T16:16:13.960536+05:30",
@@ -856,6 +862,23 @@
       "source": "watched company",
       "title": "Senior Software Engineer, DGX Cloud AI Infrastructure"
     },
+    "4425607815": {
+      "company": "Cresta",
+      "company_slug": "cresta-inc",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4425607815",
+      "location": "Taiwan",
+      "posted": "2026-12-20",
+      "posted_text": "9 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "Senior Software Engineer, Backend (Taiwan)"
+    },
     "4430615360": {
       "company": "Platform Science",
       "company_slug": "platform-science",
@@ -872,25 +895,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "Senior Full Stack Developer"
-    },
-    "4433036292": {
-      "company": "Lambda",
-      "company_slug": "lambda-cloud",
-      "extras": [],
-      "found_at": "2026-12-17T01:56:05.488975+05:30",
-      "id": "4433036292",
-      "location": "Bellevue, WA",
-      "posted": "2026-12-15",
-      "posted_text": "1 day ago",
-      "reasons": [
-        "domain: infrastructure"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Senior Software Engineer - Infrastructure Storage"
     },
     "4433378924": {
       "company": "SentinelOne",
@@ -978,25 +982,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "SENIOR SOFTWARE DEVELOPER -BACK END"
-    },
-    "4438770342": {
-      "company": "IBM",
-      "company_slug": "ibm",
-      "extras": [],
-      "found_at": "2026-12-16T13:17:27.760687+05:30",
-      "id": "4438770342",
-      "location": "Hursley, England, United Kingdom",
-      "posted": "2026-12-15",
-      "posted_text": "18 hours ago",
-      "reasons": [
-        "domain: cloud"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Senior Software Engineer - Confluent Cloud Platform"
     },
     "4438796907": {
       "company": "TGW Logistics",
@@ -1267,25 +1252,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "Senior Software Engineer"
-    },
-    "4443912156": {
-      "company": "MongoDB",
-      "company_slug": "mongodbinc",
-      "extras": [],
-      "found_at": "2026-12-21T01:49:29.716963+05:30",
-      "id": "4443912156",
-      "location": "Gurugram, Haryana, India",
-      "posted": "2026-12-20",
-      "posted_text": "3 hours ago",
-      "reasons": [
-        "domain: platform"
-      ],
-      "region": "India",
-      "score": 7,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "watched company",
-      "title": "Senior Platform Engineer"
     },
     "4444055069": {
       "company": "Arm",
@@ -1906,23 +1872,6 @@
       "title": "Senior Software Engineer, Backend Full Stack - Emerging Products",
       "url": "https://www.linkedin.com/jobs/view/4460337283"
     },
-    "4460486268": {
-      "company": "IBM",
-      "company_slug": "ibm",
-      "extras": [],
-      "found_at": "2026-12-21T01:49:29.716963+05:30",
-      "id": "4460486268",
-      "location": "Ehningen, Baden-Württemberg, Germany",
-      "posted": "2026-12-20",
-      "posted_text": "4 hours ago",
-      "reasons": [],
-      "region": "Remote",
-      "score": 5,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "watched company",
-      "title": "Confluent - Senior Software Engineer - Flink Autopilot"
-    },
     "4460493742": {
       "company": "Vinted",
       "company_slug": "vinted",
@@ -2009,25 +1958,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Senior Software Engineer - Application Development"
-    },
-    "4461084710": {
-      "company": "Rubrik",
-      "company_slug": "rubrik-inc",
-      "extras": [
-        "Identity & access (RBAC/IAM/SSO)"
-      ],
-      "found_at": "2026-12-16T21:26:11.768058+05:30",
-      "id": "4461084710",
-      "location": "Pune Division, Maharashtra, India",
-      "posted": "2026-12-15",
-      "posted_text": "23 hours ago",
-      "reasons": [],
-      "region": "India",
-      "score": 5,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "watched company",
-      "title": "Software Engineer - IAM"
     },
     "4461085351": {
       "company": "Cisco",
@@ -3366,6 +3296,23 @@
       "title": "Senior Backend Engineer",
       "url": "https://www.linkedin.com/jobs/view/4477442615"
     },
+    "4477737791": {
+      "company": "Carta",
+      "company_slug": "carta--",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4477737791",
+      "location": "Waterloo, Ontario, Canada",
+      "posted": "2026-12-20",
+      "posted_text": "10 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "Senior Software Engineer II, Investors"
+    },
     "4477888580": {
       "company": "Sentry",
       "company_slug": "getsentry",
@@ -3384,25 +3331,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "Software Engineer, Streaming Platform"
-    },
-    "4477930776": {
-      "company": "NVIDIA",
-      "company_slug": "nvidia",
-      "extras": [],
-      "found_at": "2026-12-17T01:56:05.488975+05:30",
-      "id": "4477930776",
-      "location": "Belfast, Northern Ireland, United Kingdom",
-      "posted": "2026-12-16",
-      "posted_text": "4 hours ago",
-      "reasons": [
-        "C++"
-      ],
-      "region": "Remote",
-      "score": 5,
-      "skill_ratio": 0.07142857142857142,
-      "skills_label": "skills 1/14 (7%)",
-      "source": "watched company",
-      "title": "Senior C++ Engineer"
     },
     "4478018450": {
       "company": "JPMorganChase",
@@ -5060,25 +4988,6 @@
       "source": "skill search",
       "title": "C++ Software Engineer (USA)"
     },
-    "4486035084": {
-      "company": "NVIDIA",
-      "company_slug": "nvidia",
-      "extras": [],
-      "found_at": "2026-12-16T21:26:11.768058+05:30",
-      "id": "4486035084",
-      "location": "Ukraine",
-      "posted": "2026-12-15",
-      "posted_text": "21 hours ago",
-      "reasons": [
-        "C++"
-      ],
-      "region": "Remote",
-      "score": 5,
-      "skill_ratio": 0.07142857142857142,
-      "skills_label": "skills 1/14 (7%)",
-      "source": "watched company",
-      "title": "Senior C/C++ Software Engineer"
-    },
     "4486048085": {
       "company": "S&P Global",
       "company_slug": "spglobal",
@@ -5293,25 +5202,6 @@
       "source": "skill search",
       "title": "Senior Software Engineer"
     },
-    "4486826022": {
-      "company": "Reddit, Inc.",
-      "company_slug": "reddit-com",
-      "extras": [],
-      "found_at": "2026-12-16T13:17:27.760687+05:30",
-      "id": "4486826022",
-      "location": "Austin, TX",
-      "posted": "2026-12-15",
-      "posted_text": "21 hours ago",
-      "reasons": [
-        "domain: infrastructure"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Software Engineer, Infrastructure Engineering"
-    },
     "4486827006": {
       "company": "Reddit, Inc.",
       "company_slug": "reddit-com",
@@ -5489,44 +5379,6 @@
       "skills_label": "skills 1/14 (7%)",
       "source": "watched company",
       "title": "Senior Software Developer, AI Networking"
-    },
-    "4487007850": {
-      "company": "BairesDev",
-      "company_slug": "bairesdev",
-      "extras": [],
-      "found_at": "2026-12-16T13:17:27.760687+05:30",
-      "id": "4487007850",
-      "location": "Chile",
-      "posted": "2026-12-16",
-      "posted_text": "7 hours ago",
-      "reasons": [
-        "domain: kubernetes"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Software Engineer — Kubernetes Core - Remote Work | REF#290345"
-    },
-    "4487023527": {
-      "company": "BairesDev",
-      "company_slug": "bairesdev",
-      "extras": [],
-      "found_at": "2026-12-16T13:17:27.760687+05:30",
-      "id": "4487023527",
-      "location": "Cajamarca, Peru",
-      "posted": "2026-12-16",
-      "posted_text": "7 hours ago",
-      "reasons": [
-        "domain: kubernetes"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Software Engineer — Kubernetes Core - Remote Work | REF#290344"
     },
     "4487035288": {
       "company": "Amazon Web Services (AWS)",
@@ -5845,6 +5697,23 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "skill search",
       "title": "Senior Full-Stack Software Engineer"
+    },
+    "4490001209": {
+      "company": "Alpaca",
+      "company_slug": "alpacamarkets",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4490001209",
+      "location": "New York, NY",
+      "posted": "2026-12-19",
+      "posted_text": "1 day ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 4,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "Software Engineer, Securities Finance"
     },
     "4490107216": {
       "company": "JPMorganChase",
@@ -6299,6 +6168,23 @@
       "title": "Senior Full-Stack Developer:in Cloud & Plattformen",
       "url": "https://www.linkedin.com/jobs/view/4491723177"
     },
+    "4491811878": {
+      "company": "Affirm",
+      "company_slug": "affirm",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4491811878",
+      "location": "Calgary, Alberta, Canada",
+      "posted": "2026-12-20",
+      "posted_text": "13 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "Software Engineer II, Backend"
+    },
     "4491816981": {
       "company": "Google",
       "company_slug": "google",
@@ -6599,33 +6485,6 @@
       "title": "Software Engineer, Collective Communication and Network Performance",
       "url": "https://www.linkedin.com/jobs/view/4492403112"
     },
-    "4492414768": {
-      "company": "Hitachi Vantara",
-      "company_slug": "hitachi-vantara",
-      "criteria": {},
-      "domain": "",
-      "excerpt": "",
-      "exp": "",
-      "extras": [],
-      "found_at": "2026-12-14T01:23:37.139738+05:30",
-      "id": "4492414768",
-      "location": "Pune Division, Maharashtra, India",
-      "posted": "2026-12-11",
-      "reasons": [
-        "Go"
-      ],
-      "region": "India",
-      "score": 5,
-      "skill_ratio": 0.07142857142857142,
-      "skills": [
-        "Go"
-      ],
-      "skills_label": "skills 1/14 (7%)",
-      "source": "watched company",
-      "status": "pending",
-      "title": "Senior Software Developer - Golang",
-      "url": "https://www.linkedin.com/jobs/view/4492414768"
-    },
     "4492419473": {
       "company": "CI&T",
       "company_slug": "ciandt",
@@ -6763,25 +6622,6 @@
       "status": "pending",
       "title": "Senior C++ Quantitative Developer",
       "url": "https://www.linkedin.com/jobs/view/4492578558"
-    },
-    "4492632559": {
-      "company": "IBM",
-      "company_slug": "ibm",
-      "extras": [],
-      "found_at": "2026-12-16T13:17:27.760687+05:30",
-      "id": "4492632559",
-      "location": "Hyderabad, Telangana, India",
-      "posted": "2026-12-15",
-      "posted_text": "14 hours ago",
-      "reasons": [
-        "domain: storage"
-      ],
-      "region": "India",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Software Developer - Storage and Virtualization"
     },
     "4492738169": {
       "company": "Netwrix Corporation",
@@ -7129,25 +6969,6 @@
       "source": "watched company",
       "title": "Software Engineer"
     },
-    "4493617695": {
-      "company": "Swisscom",
-      "company_slug": "swisscom",
-      "extras": [],
-      "found_at": "2026-12-15T18:32:47.368939+05:30",
-      "id": "4493617695",
-      "location": "Bern, Berne, Switzerland",
-      "posted": "2026-12-15",
-      "posted_text": "3 hours ago",
-      "reasons": [
-        "domain: security"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Senior System Engineer Fortinet Security"
-    },
     "4493619879": {
       "company": "InfoSum",
       "company_slug": "infosumhq",
@@ -7278,26 +7099,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure"
-    },
-    "4493789594": {
-      "company": "Google",
-      "company_slug": "google",
-      "extras": [],
-      "found_at": "2026-12-15T18:32:47.368939+05:30",
-      "id": "4493789594",
-      "location": "Sunnyvale, CA",
-      "posted": "2026-12-15",
-      "posted_text": "43 minutes ago",
-      "reasons": [
-        "Networking",
-        "domain: infrastructure"
-      ],
-      "region": "United States",
-      "score": 6,
-      "skill_ratio": 0.07142857142857142,
-      "skills_label": "skills 1/14 (7%)",
-      "source": "watched company",
-      "title": "Senior Software Engineer, Infrastructure, Google Cloud Networking"
     },
     "4493802199": {
       "company": "Toshiba Software (India) Pvt. Ltd.",
@@ -8583,26 +8384,6 @@
       "skills_label": "skills 1/14 (7%)",
       "source": "skill search",
       "title": "[CDI] Senior Backend Engineer (Python/Django) | 65-78 k€ | Aérien | 2 j de TT/semaine"
-    },
-    "4498315604": {
-      "company": "Ivanti",
-      "company_slug": "ivanti",
-      "extras": [],
-      "found_at": "2026-12-17T01:56:05.488975+05:30",
-      "id": "4498315604",
-      "location": "Bengaluru, Karnataka, India",
-      "posted": "2026-12-16",
-      "posted_text": "5 minutes ago",
-      "reasons": [
-        "C++",
-        "Python"
-      ],
-      "region": "India",
-      "score": 6,
-      "skill_ratio": 0.14285714285714285,
-      "skills_label": "skills 2/14 (14%)",
-      "source": "skill search",
-      "title": "Senior Software Engineer - C++, Perl & Python"
     },
     "4498326356": {
       "company": "NetApp",
@@ -14049,25 +13830,6 @@
       "source": "skill search",
       "title": "Senior Backend Engineer (Golang preferred)"
     },
-    "4502108433": {
-      "company": "Capital Numbers",
-      "company_slug": "capitalnumbers",
-      "extras": [],
-      "found_at": "2026-12-17T17:07:54.832161+05:30",
-      "id": "4502108433",
-      "location": "Gurugram, Haryana, India",
-      "posted": "2026-12-16",
-      "posted_text": "1 day ago",
-      "reasons": [
-        "domain: platform"
-      ],
-      "region": "India",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "Senior Backend Engineer – AI Platform"
-    },
     "4502114723": {
       "company": "Ericsson",
       "company_slug": "ericsson",
@@ -15811,44 +15573,6 @@
       "source": "skill search",
       "title": "Systems Engineer - Hawthorn East"
     },
-    "4503070611": {
-      "company": "Computer Futures",
-      "company_slug": "computerfutures",
-      "extras": [],
-      "found_at": "2026-12-18T01:12:18.634151+05:30",
-      "id": "4503070611",
-      "location": "Vienna, Vienna, Austria",
-      "posted": "2026-12-16",
-      "posted_text": "1 day ago",
-      "reasons": [
-        "domain: security"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.0,
-      "skills_label": "skills 0/14 (0%)",
-      "source": "skill search",
-      "title": "IT System Engineer Network & Security"
-    },
-    "4503077543": {
-      "company": "Hitachi Vantara",
-      "company_slug": "hitachi-vantara",
-      "extras": [],
-      "found_at": "2026-12-16T21:26:11.768058+05:30",
-      "id": "4503077543",
-      "location": "Pune Division, Maharashtra, India",
-      "posted": "2026-12-16",
-      "posted_text": "4 hours ago",
-      "reasons": [
-        "Go"
-      ],
-      "region": "India",
-      "score": 5,
-      "skill_ratio": 0.07142857142857142,
-      "skills_label": "skills 1/14 (7%)",
-      "source": "watched company",
-      "title": "Senior Software Developer - Golang"
-    },
     "4503084070": {
       "company": "PayPal",
       "company_slug": "paypal",
@@ -15935,26 +15659,6 @@
       "skills_label": "skills 0/14 (0%)",
       "source": "watched company",
       "title": "Software Engineer 2"
-    },
-    "4503226001": {
-      "company": "Leidos",
-      "company_slug": "leidos",
-      "extras": [],
-      "found_at": "2026-12-18T10:41:15.129630+05:30",
-      "id": "4503226001",
-      "location": "Huntsville, AL",
-      "posted": "2026-12-16",
-      "posted_text": "1 day ago",
-      "reasons": [
-        "C++",
-        "Linux"
-      ],
-      "region": "Remote",
-      "score": 6,
-      "skill_ratio": 0.14285714285714285,
-      "skills_label": "skills 2/14 (14%)",
-      "source": "skill search",
-      "title": "Sr. Software Engineer – C++/Linux"
     },
     "4503226972": {
       "company": "NetApp",
@@ -17480,6 +17184,23 @@
       "source": "skill search",
       "title": "Senior Software Engineer (Sr SDE)"
     },
+    "4504390155": {
+      "company": "Wipro",
+      "company_slug": "wipro",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4504390155",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-12-20",
+      "posted_text": "23 hours ago",
+      "reasons": [],
+      "region": "India",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "DEVELOPER L3"
+    },
     "4504502147": {
       "company": "JPMorganChase",
       "company_slug": "jpmorganchase",
@@ -17515,6 +17236,23 @@
       "skills_label": "skills 1/14 (7%)",
       "source": "skill search",
       "title": "Senior Golang Engineer"
+    },
+    "4504524831": {
+      "company": "Burns Sheehan",
+      "company_slug": "burnssheehan",
+      "extras": [],
+      "found_at": "2026-12-21T04:58:41.778292+05:30",
+      "id": "4504524831",
+      "location": "London Area, United Kingdom",
+      "posted": "2026-12-20",
+      "posted_text": "4 hours ago",
+      "reasons": [],
+      "region": "Remote",
+      "score": 5,
+      "skill_ratio": 0.0,
+      "skills_label": "skills 0/14 (0%)",
+      "source": "skill search",
+      "title": "Senior Software Engineer"
     }
   }
 }
