@@ -47,3 +47,5 @@ row into `companies.md` to keep it permanently. Columns are the same as companie
 | Snowflake |  |  | active |  | ashby snowflake | 2026-12-20 |
 | Coforge |  |  | active |  |  | 2026-12-20 |
 | Runmap Infotech Private Ltd. |  |  | active |  |  | 2026-12-20 |
+| Workato |  |  | active |  | greenhouse workato | 2026-12-20 |
+| Oliver James |  |  | active |  |  | 2026-12-20 |

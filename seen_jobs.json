@@ -67,6 +67,24 @@
     "source": "skill search",
     "title": "(Senior/Mid) Software Engineer, Golang - Payments Platform"
   },
+  "4403383119": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|seniorsoftwareengineerinfrastructureplatformsinfrastructureengineering|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Platforms Infrastructure Engineering"
+  },
+  "4415659751": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|softwareengineeriiiembeddedsystemsfirmwareaiandinfrastructure|sunnyvale",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer III, Embedded Systems/Firmware, AI and Infrastructure"
+  },
   "4418870315": {
     "company": "NVIDIA",
     "dropped": "asks for 12+ yrs (I have ~6)",
@@ -89,6 +107,33 @@
     "first_seen": "2026-12-18",
     "key": "nvidia|seniorsoftwareengineerdgxcloudaiinfrastructure|redmond",
     "title": "Senior Software Engineer, DGX Cloud AI Infrastructure"
+  },
+  "4425092838": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|softwareengineeriiiaimldsphtpoptimisation|zurich",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer III, AI/ML, DSP/HTP Optimisation"
+  },
+  "4425224956": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|seniorsoftwareengineeraimlgooglecloudai|sunnyvale",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, AI/ML, Google Cloud AI"
+  },
+  "4425236873": {
+    "company": "Google",
+    "first_seen": "2026-12-20",
+    "key": "google|seniorsoftwareengineeraimlgooglecloudai|kirkland",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, AI/ML, Google Cloud AI"
   },
   "4430896356": {
     "company": "IMC Trading",
@@ -201,6 +246,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer, PhD, Google Cloud Platform"
+  },
+  "4450470158": {
+    "company": "Oracle",
+    "first_seen": "2026-12-20",
+    "key": "oracle|seniorplatformsoftwareengineer|nashville",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Platform Software Engineer"
   },
   "4451143242": {
     "company": "Google",
@@ -463,6 +517,15 @@
     "key": "rakuten|seniorsoftwareengineercommunicationplatformgroupmarketingcloudplatformdepartmentmcpd|tokyo",
     "title": "Senior Software Engineer, Communication Platform Group - Marketing Cloud Platform Department (MCPD)"
   },
+  "4469734485": {
+    "company": "LSEG",
+    "first_seen": "2026-12-20",
+    "key": "lseg|seniorsoftwareengineerc|bucharest",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer C++"
+  },
   "4469736875": {
     "company": "SumUp",
     "first_seen": "2026-12-20",
@@ -498,6 +561,24 @@
     "skill_ratio": 0.43,
     "source": "skill search",
     "title": "Software Engineer, Inference Platform"
+  },
+  "4471170947": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiitradingplatformdevelopment|jerseycity",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer III - Trading Platform Development"
+  },
+  "4471609761": {
+    "company": "Cisco",
+    "first_seen": "2026-12-20",
+    "key": "cisco|seniorsoftwareengineerremote|sanjose",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer (Remote)"
   },
   "4471820271": {
     "company": "Amazon",
@@ -607,6 +688,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Core Infrastructure Engineer"
+  },
+  "4477383508": {
+    "company": "Xsolla",
+    "first_seen": "2026-12-20",
+    "key": "xsolla|seniorbackendengineergo|baku",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Backend Engineer (Go)"
   },
   "4477388801": {
     "company": "Cloudflare",
@@ -735,6 +825,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)"
+  },
+  "4482672622": {
+    "company": "Archer",
+    "first_seen": "2026-12-20",
+    "key": "archer|softwareengineeriiigolangcommercialinvestmentbank|chicago",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Software Engineer III - Golang (Commercial & Investment Bank)"
   },
   "4483447124": {
     "company": "Marvell Technology",
@@ -982,6 +1081,24 @@
     "key": "nvidia|seniorsoftwareengineerdoca|telavivdistrict",
     "title": "Senior Software Engineer, DOCA"
   },
+  "4487516547": {
+    "company": "Workato",
+    "first_seen": "2026-12-20",
+    "key": "workato|seniorsoftwareengineergolangengine|madrid",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer (GOlang, Engine)"
+  },
+  "4487518686": {
+    "company": "Workato",
+    "first_seen": "2026-12-20",
+    "key": "workato|seniorsoftwareengineergolangengine|berlin",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer (GOlang, Engine)"
+  },
   "4488130550": {
     "company": "Valtech",
     "first_seen": "2026-12-20",
@@ -997,6 +1114,13 @@
     "first_seen": "2026-12-20",
     "key": "microsoft|seniorsoftwareengineercloudplatform|redmond",
     "title": "Senior Software Engineer, Cloud Platform"
+  },
+  "4488185137": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "microsoft|seniorsoftwareengineernetworking|redmond",
+    "title": "Senior Software Engineer - Networking"
   },
   "4488408723": {
     "company": "MongoDB",
@@ -1024,6 +1148,22 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Embedded C++ Software Engineer"
+  },
+  "4488440911": {
+    "company": "Cisco",
+    "first_seen": "2026-12-20",
+    "key": "cisco|softwareengineerjavanetworkmanagementornetworkingfrom4years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer – Java & Network Management or Networking from 4+ Years"
+  },
+  "4488719877": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-20",
+    "key": "microsoft|seniorsoftwareengineerfoundryiqcoreai|redmond",
+    "title": "Senior Software Engineer, Foundry IQ - CoreAI"
   },
   "4490847372": {
     "company": "JPMorganChase",
@@ -1290,6 +1430,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Development Engineer, Last Mile Platform Services, SDE"
+  },
+  "4494484319": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|softwareengineeriiijavareactcloud|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, React, Cloud"
   },
   "4494925448": {
     "company": "Everpure",
@@ -2238,6 +2387,15 @@
     "source": "skill search",
     "title": "Senior C++ Software Engineer - Edge Devices & Perception"
   },
+  "4503390795": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-20",
+    "key": "nvidia|systemsecuritysoftwareengineer|punecity",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "System Security Software Engineer"
+  },
   "4503430827": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -2409,6 +2567,15 @@
     "source": "watched company",
     "title": "Software Engineer II - AWS"
   },
+  "4504365385": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-20",
+    "key": "jpmorganchas|infrastructureengineeriii|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Infrastructure Engineer III"
+  },
   "4504373062": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-20",
@@ -2426,6 +2593,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka"
+  },
+  "4504396883": {
+    "company": "Oliver James",
+    "first_seen": "2026-12-20",
+    "key": "oliverjames|backendgolangengineer|madrid",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Backend Golang Engineer"
   },
   "amzn-10593557": {
     "company": "Amazon",
@@ -3880,6 +4056,15 @@
     "skill_ratio": 0.14,
     "source": "careers site",
     "title": "Software Development Engineer II, Amazon Foundational Security Services, Midway"
+  },
+  "amzn-10632079": {
+    "company": "Amazon",
+    "first_seen": "2026-12-20",
+    "key": "amazon|softwaredevelopmentengineeresi|in",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer, ESI"
   },
   "amzn-10632106": {
     "company": "Amazon",

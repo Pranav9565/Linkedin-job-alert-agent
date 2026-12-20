@@ -2,6 +2,64 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-20 21:50 IST — 11 new matches
+
+### New matches
+- **Infrastructure Engineer III** — JPMorganChase (Hyderabad, Telangana, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4504365385 · posted 23 hours ago
+  Why it fits: C++, Go, Python, Networking, domain: infrastructure
+- **Senior Software Engineer C++** — LSEG (Bucharest, Bucharest, Romania) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4469734485 · posted 58 minutes ago
+  Why it fits: C++, Go, Linux, Networking, domain: infrastructure
+- **Software Engineer – Java & Network Management or Networking from 4+ Years** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4488440911 · posted 16 minutes ago
+  Why it fits: Python, REST APIs, Networking, Certificate management, domain: infrastructure
+- **Senior Software Engineer (Remote)** — Cisco (San Jose, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4471609761 · posted 2 hours ago
+  Why it fits: C++, Go, Linux, Networking, Network security, domain: infrastructure
+- **Senior Software Engineer (GOlang, Engine)** — Workato (Berlin, Berlin, Germany) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4487518686 · posted 41 minutes ago
+  Why it fits: Go, REST APIs, Distributed systems, domain: platform
+- **Senior Software Engineer (GOlang, Engine)** — Workato (Madrid, Community of Madrid, Spain) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4487516547 · posted 52 minutes ago
+  Why it fits: Go, REST APIs, Distributed systems, domain: platform
+- **Backend Golang Engineer** — Oliver James (Madrid, Community of Madrid, Spain) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504396883 · posted 6 hours ago
+  Why it fits: Go, Python, Generative AI, domain: distributed
+- **Senior Software Engineer, Infrastructure, Platforms Infrastructure Engineering** — Google (Sunnyvale, CA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4403383119 · posted 22 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, AI/ML, DSP/HTP Optimisation** — Google (Zurich, Zurich, Switzerland) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4425092838 · posted 23 hours ago
+  Why it fits: C++, Python, Networking, domain: infrastructure
+- **Senior Software Engineer, AI/ML, Google Cloud AI** — Google (Sunnyvale, CA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4425224956 · posted 23 hours ago
+  Why it fits: C++, Python, Networking, domain: cloud
+- **Senior Software Engineer, AI/ML, Google Cloud AI** — Google (Kirkland, WA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4425236873 · posted 23 hours ago
+  Why it fits: C++, Python, Networking, domain: cloud
+
+### Below threshold
+- Senior Backend Engineer (Go) — Xsolla (Baku, Baku Ekonomic Zone, Azerbaijan) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4477383508
+- Software Engineer III - Java, React, Cloud — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4494484319
+- Software Engineer III - Golang (Commercial & Investment Bank) — Archer (Chicago, IL) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4482672622
+- Software Engineer III - Trading Platform Development — JPMorganChase (Jersey City, NJ) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4471170947
+- Software Engineer III, Embedded Systems/Firmware, AI and Infrastructure — Google (Sunnyvale, CA) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4415659751
+- Senior Platform Software Engineer — Oracle (Nashville, TN) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4450470158
+- System Security Software Engineer — NVIDIA (Pune City, Maharashtra, India) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4503390795
+- Software Development Engineer, ESI — Amazon (IN, TS, Hyderabad) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 6 searches (skipped, retried first next run): Dell (India), IBM (Remote), Runmap Infotech Private Ltd. (Remote), skill search 'systems engineer network security' (Remote), SonicWall (United States), BAH Partners (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 850 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 21 of 126 slots (32 picked this run): Ciena, Cisco, Coforge, DDN, EPAM Systems, JPMorgan, Microsoft, NVIDIA, NetApp, Nutanix, Runmap Infotech Private Ltd., SentinelOne, Tardis Group, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Snowflake 0, Amazon 56, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 45, Lambda 1, Kong 0, Scaleway 0, Zscaler 0 · Watch list: added Workato (greenhouse workato); added Oliver James (LinkedIn, India + Remote) · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-20 16:16 IST — 10 new matches
 
 ### New matches
