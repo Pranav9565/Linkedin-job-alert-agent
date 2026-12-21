@@ -2,6 +2,60 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-21 10:57 IST — 9 new matches
+
+### New matches
+- **Agentic-AI-ML-Platform Engineer** — Teradata (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4486983280 · posted 20 hours ago
+  Why it fits: Go, Python, Distributed systems, Networking, Generative AI, domain: platform
+- **Senior Software Engineer, Distributed Storage (Docstore & TiDB)** — Uber (Sunnyvale, CA) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4494122078 · posted 1 day ago
+  Why it fits: C++, Go, Distributed systems, High availability, domain: distributed
+- **Senior Software Engineer- Embedded C++, RTOS, Linux** — NeST Digital (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4503037032 · posted 1 day ago
+  Why it fits: C++, Python, Linux, Networking, domain: cloud
+- **Software Engineer, Knowledge Catalog Data Products** — Google (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4487306490 · posted 16 hours ago
+  Why it fits: C++, Go, Networking, domain: cloud
+- **Software Engineer, PhD, Early Career, Networking, 2026 Start** — Google (Bengaluru, Karnataka, India) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4365584225 · posted 19 hours ago
+  Why it fits: C++, Go, Distributed systems, Networking, domain: distributed
+- **Senior Golang Developer – Python & AI Exposure** — Philodesign Technologies Inc (Pune City, Maharashtra, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4500389306 · posted 1 day ago
+  Why it fits: Go, Python, REST APIs, domain: security
+- **Software Engineer - C , Embedded, Multithreading , Netconf 4 - 8 years** — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4441948876 · posted 18 hours ago
+  Why it fits: Python, Linux, Networking, domain: infrastructure
+- **Senior Core Infrastructure Engineer** — Oracle (Chennai, Tamil Nadu, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4477359342 · posted 11 hours ago
+  Why it fits: C++, Go, Distributed systems, domain: infrastructure
+- **Senior C++ Software Developer with Python (m/f/n)** — ESET (Bratislava, Bratislava, Slovakia) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4500322550 · posted 1 day ago
+  Why it fits: C++, Python, Network security, domain: security
+
+### Below threshold
+- Senior Software Engineer - Data Acceleration — Jobgether (US (Remote)) · score 8/10 · skills 2/14 (14%) · https://jobs.lever.co/jobgether/8aa639e5-42d0-412c-9fac-b1c6897919de
+- Software Engineer III - Java React AWS — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4502655077
+- Senior Full Stack Developer - IAM — Autodesk (Montreal, Quebec, Canada) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4493705141
+- Software Engineer III Java, Spring, AWS Microservices — JPMorganChase (Bengaluru, Karnataka, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4502618163
+- Software Engineer III - Java, Spring Framework, AWS — JPMorganChase (Hyderabad, Telangana, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4502637915
+- Software Engineer III - Java, Spring Boot, Kafka, Postgres, AWS — JPMorganChase (Bengaluru, Karnataka, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4502641565
+- German-Speaking Full-Stack Developer– Healthcare / MedTech — Jobgether (Germany (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bc39b7b4-d796-4603-ae92-896ed6efedd0
+- NixOS Infrastructure Engineer – Hospital AI, Cloud & On-Site GPUs — Jobgether (Spain (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/2d51b860-4775-4cfd-a681-166830c59f02
+- Sr Software Engineer II, AI-Enabled Product Modernization — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/c4371ec3-5b1f-4eba-bfe8-83805c77c79f
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 6 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): Everpure (Remote), EPAM Systems (Remote), skill search 'systems engineer network security' (India), Commvault (Remote), Dell (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 841 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 22 of 131 slots (33 picked this run): Autodesk, Commvault, DDN, Everpure, Fortinet, Google, Marvell, NVIDIA, NatWest Group, NetApp, Nutanix, Oracle, Qualcomm, SonicWall, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Amazon 32, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 28, Lambda 1, Kong 0, Scaleway 0, Zscaler 0, Snowflake 0, Rubrik 0, Pure Storage 2, Salesforce 6, Cerebras 0, MongoDB 0, Canonical 0, Workato 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-21 04:58 IST — 17 new matches
 
 ### New matches

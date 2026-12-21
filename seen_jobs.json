@@ -35,6 +35,15 @@
     "source": "watched company",
     "title": "Software Engineer III, Full Stack, Google Cloud"
   },
+  "4365584225": {
+    "company": "Google",
+    "first_seen": "2026-12-21",
+    "key": "google|softwareengineerphdearlycareernetworking2026start|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer, PhD, Early Career, Networking, 2026 Start"
+  },
   "4390629869": {
     "company": "ICE",
     "first_seen": "2026-12-10",
@@ -321,6 +330,15 @@
     "key": "nvidia|seniorsystemsoftwareengineeravplatform|santaclara",
     "title": "Senior System Software Engineer - AV Platform"
   },
+  "4441948876": {
+    "company": "Cisco",
+    "first_seen": "2026-12-21",
+    "key": "cisco|softwareengineercembeddedmultithreadingnetconf48years|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer - C , Embedded, Multithreading , Netconf 4 - 8 years"
+  },
   "4442632894": {
     "company": "Qualcomm",
     "dropped": "asks for 9+ yrs (I have ~6)",
@@ -399,6 +417,13 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Python Engineer"
+  },
+  "4453276581": {
+    "company": "NVIDIA",
+    "dropped": "asks for 12+ yrs (I have ~6)",
+    "first_seen": "2026-12-21",
+    "key": "nvidia|seniorsoftwareengineerimageanddataprocessinglibraries|santaclara",
+    "title": "Senior Software Engineer - Image and Data Processing Libraries"
   },
   "4453398442": {
     "company": "LiveKit",
@@ -860,6 +885,15 @@
     "source": "watched company",
     "title": "Senior Core Infrastructure Engineer"
   },
+  "4477359342": {
+    "company": "Oracle",
+    "first_seen": "2026-12-21",
+    "key": "oracle|seniorcoreinfrastructureengineer|chennai",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Core Infrastructure Engineer"
+  },
   "4477361212": {
     "company": "Oracle",
     "first_seen": "2026-12-20",
@@ -997,6 +1031,13 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Developer | Early Career Program"
+  },
+  "4479635888": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-21",
+    "key": "nvidia|seniorroboticssoftwareengineer|santaclara",
+    "title": "Senior Robotics Software Engineer"
   },
   "4479661590": {
     "company": "Thomson Reuters",
@@ -1315,6 +1356,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, AI Infrastructure Solutions"
   },
+  "4486983280": {
+    "company": "Teradata",
+    "first_seen": "2026-12-21",
+    "key": "teradata|agenticaimlplatformengineer|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Agentic-AI-ML-Platform Engineer"
+  },
   "4487007850": {
     "company": "BairesDev",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -1356,11 +1406,27 @@
     "source": "skill search",
     "title": "Senior Software Engineer (Java/ Golang)"
   },
+  "4487306490": {
+    "company": "Google",
+    "first_seen": "2026-12-21",
+    "key": "google|softwareengineerknowledgecatalogdataproducts|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer, Knowledge Catalog Data Products"
+  },
   "4487382935": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
     "first_seen": "2026-12-20",
     "key": "nvidia|seniorsoftwareengineerdoca|telavivdistrict",
+    "title": "Senior Software Engineer, DOCA"
+  },
+  "4487391808": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-21",
+    "key": "nvidia|seniorsoftwareengineerdoca|yokneamilit",
     "title": "Senior Software Engineer, DOCA"
   },
   "4487516547": {
@@ -1389,6 +1455,13 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "C++, C - Senior Developer"
+  },
+  "4488139364": {
+    "company": "JPMorganChase",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-21",
+    "key": "jpmorganchas|seniorjavasoftwareengineeriii|glasgow",
+    "title": "Senior Java Software Engineer III"
   },
   "4488163866": {
     "company": "Microsoft",
@@ -1704,6 +1777,15 @@
     "source": "skill search",
     "title": "Senior System Engineer Fortinet Security"
   },
+  "4493705141": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-21",
+    "key": "autodesk|seniorfullstackdeveloperiam|montreal",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Full Stack Developer - IAM"
+  },
   "4493789594": {
     "company": "Google",
     "first_seen": "2026-12-21",
@@ -1721,6 +1803,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Application Developer-Experience Fullstack"
+  },
+  "4494122078": {
+    "company": "Uber",
+    "first_seen": "2026-12-21",
+    "key": "uber|seniorsoftwareengineerdistributedstoragedocstoretidb|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Distributed Storage (Docstore & TiDB)"
   },
   "4494211933": {
     "company": "IBM",
@@ -2215,6 +2306,24 @@
     "source": "watched company",
     "title": "Software Engineer II - CTJ - Poly"
   },
+  "4500322550": {
+    "company": "ESET",
+    "first_seen": "2026-12-21",
+    "key": "eset|seniorcsoftwaredeveloperwithpythonmfn|bratislava",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior C++ Software Developer with Python (m/f/n)"
+  },
+  "4500389306": {
+    "company": "Philodesign Technologies Inc",
+    "first_seen": "2026-12-21",
+    "key": "philodesignt|seniorgolangdeveloperpythonaiexposure|punecity",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Golang Developer – Python & AI Exposure"
+  },
   "4500402667": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -2674,6 +2783,42 @@
     "key": "talentrabbit|pythondeveloper|hyderabad",
     "title": "Python Developer"
   },
+  "4502618163": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-21",
+    "key": "jpmorganchas|softwareengineeriiijavaspringawsmicroservices|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III Java, Spring, AWS Microservices"
+  },
+  "4502637915": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-21",
+    "key": "jpmorganchas|softwareengineeriiijavaspringframeworkaws|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, Spring Framework, AWS"
+  },
+  "4502641565": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-21",
+    "key": "jpmorganchas|softwareengineeriiijavaspringbootkafkapostgresaws|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, Spring Boot, Kafka, Postgres, AWS"
+  },
+  "4502655077": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-21",
+    "key": "jpmorganchas|softwareengineeriiijavareactaws|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer III - Java React AWS"
+  },
   "4502690837": {
     "company": "Motorola Solutions",
     "first_seen": "2026-12-18",
@@ -2682,6 +2827,13 @@
     "skill_ratio": 0.36,
     "source": "skill search",
     "title": "Senior IT Systems Engineer – Cybersecurity & Networking"
+  },
+  "4502713978": {
+    "company": "Nutanix",
+    "dropped": "asks for only 2–4 yrs (I have ~6)",
+    "first_seen": "2026-12-21",
+    "key": "nutanix|softwaredevelopernetworkingflow|vancouver",
+    "title": "Software Developer - Networking (Flow)"
   },
   "4502807744": {
     "company": "IBM",
@@ -2736,6 +2888,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Software Engineer, YouTube Commerce Platform"
+  },
+  "4503037032": {
+    "company": "NeST Digital",
+    "first_seen": "2026-12-21",
+    "key": "nestdigital|seniorsoftwareengineerembeddedcrtoslinux|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer- Embedded C++, RTOS, Linux"
   },
   "4503070611": {
     "company": "Computer Futures",
@@ -5024,6 +5185,15 @@
     "source": "careers site",
     "title": "SAP Analytics Cloud Developer"
   },
+  "lever-jobgether-2d51b860-4775-4cfd-a681-166830c59f02": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-21",
+    "key": "jobgether|nixosinfrastructureengineerhospitalaicloudonsitegpus|spainremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "NixOS Infrastructure Engineer – Hospital AI, Cloud & On-Site GPUs"
+  },
   "lever-jobgether-309e1918-4800-4360-8f62-bd2f568c46da": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5348,6 +5518,15 @@
     "source": "careers site",
     "title": "Software Engineer (SDE 3)"
   },
+  "lever-jobgether-8aa639e5-42d0-412c-9fac-b1c6897919de": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-21",
+    "key": "jobgether|seniorsoftwareengineerdataacceleration|usremote",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Senior Software Engineer - Data Acceleration"
+  },
   "lever-jobgether-8ddbbc86-4f3e-4d8f-8ad7-4f5cbb5d94a2": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5510,6 +5689,15 @@
     "source": "careers site",
     "title": "Platform Engineer"
   },
+  "lever-jobgether-bc39b7b4-d796-4603-ae92-896ed6efedd0": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-21",
+    "key": "jobgether|germanspeakingfullstackdeveloperhealthcaremedtech|germanyremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "German-Speaking Full-Stack Developer– Healthcare / MedTech"
+  },
   "lever-jobgether-bc75bf08-ab5e-4354-b0b1-60bba8f98ff9": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5545,6 +5733,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "C/Linux Programmer Analyst"
+  },
+  "lever-jobgether-c4371ec3-5b1f-4eba-bfe8-83805c77c79f": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-21",
+    "key": "jobgether|srsoftwareengineeriiaienabledproductmodernization|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr Software Engineer II, AI-Enabled Product Modernization"
   },
   "lever-jobgether-c8fa83db-5c1c-4271-932d-b9aa8546ce7e": {
     "company": "Jobgether",
