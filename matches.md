@@ -2,6 +2,89 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-22 18:07 IST — 9 new matches
+
+### New matches
+- **Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)** — NetApp (Bellevue, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4503111318 · posted 19 hours ago
+  Why it fits: C++, Linux, Distributed systems, High availability, Networking, domain: storage
+- **Senior C++ Developer** — Augmenta (Argentina) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4503170700 · posted 2 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, domain: platform
+- **Engineer Graphics SW kernel developer** — Qualcomm (Greater Hyderabad Area) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4504029816 · posted 19 hours ago
+  Why it fits: C++, Linux, REST APIs, domain: cloud
+- **Software Engineer II** — Microsoft (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4496073889 · posted 20 hours ago
+  Why it fits: Python, Distributed systems, High availability, Generative AI, domain: cloud
+- **Senior Software Engineer - AI Engineering: Agent Foundations** — Jobgether (India (Remote)) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://jobs.lever.co/jobgether/719d4612-5385-4d6c-a67d-c107bdc20377
+  Why it fits: Go, Python, Distributed systems, domain: infrastructure
+- **Senior Software Engineer, Cloud GPU** — Google (Singapore) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4495984677 · posted 1 hour ago
+  Why it fits: C++, Python, Networking, domain: cloud
+- **C++ Senior Software Engineer – London, Hybrid : up to £225k base + bonus** — Hunter Bond (London Area, United Kingdom) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4503193505 · posted 7 minutes ago
+  Why it fits: C++, Linux, Distributed systems, domain: infrastructure
+- **Senior Full Stack Developer (Go + React.js)** — Hitachi Vantara (Hyderabad, Telangana, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4449924422
+  Why it fits: Go, REST APIs, Networking, domain: infrastructure
+- **Senior Software Engineer, Platform/Backend** — SentiLink (Los Angeles, CA) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4459889558
+  Why it fits: Go, Python, REST APIs, domain: platform
+
+### Below threshold
+- Software Engineer - Cloud Engineering (C++) — NetApp (San Jose, CA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503178601
+- Platform Engineer - Backup & Recovery — Schuberg Philis (The Randstad, Netherlands) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504569532
+- Platform Engineer - Data Resilience and Recovery platform — Schuberg Philis (Schiphol-Rijk, North Holland, Netherlands) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504576273
+- Software Engineer — NetApp (County Cork, Ireland) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4487425066
+- Senior Software Engineer (Java Full Stack) — Coforge (Phoenix, AZ) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504087006
+- Software Engineer III - Fullstack — JPMorganChase (Bengaluru, Karnataka, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505181310
+- AWS Software Engineer III - Backend/Java/Python — JPMorganChase (Jersey City, NJ) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505182315
+- Sr. Software Development Engineer - Amazon Redshift, Query Processing — Amazon (US, CA, East Palo Alto) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10634811/sr-software-development-engineer-amazon-redshift-query-processing
+- Software Engineer, Payment Interfaces — Jobgether (San Francisco Bay Area (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/c7d8bef6-0ed2-4ce5-858e-221249bf9434
+- Application Developer-Cloud FullStack — IBM (Pune Division, Maharashtra, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503117080
+- Senior Software Engineering - Cloud Services & AI — Microsoft (Hyderabad, Telangana, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504827074
+- Software Engineer III - ServiceNow, Custom Scoped App Development — JPMorganChase (Hyderabad, Telangana, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504840097
+- Senior Software Engineer — Microsoft (Hyderabad, Telangana, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504826115
+- Sr. Software Dev Engineer — Amazon (IN, KA, Bengaluru) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10635086/sr-software-dev-engineer
+- Software Dev Engineer II, Access Management Services, Amazon Foundational Security Services — Amazon (US, CA, San Diego) · score 6/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10634727/software-dev-engineer-ii-access-management-services-amazon-foundational-security-services
+- Software Development Engineer, Glacier — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier
+- Backend Engineer - Payroll Country Expansion team (GMT O TO GMT+2) — Jobgether (Spain (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/cfd83b6a-1072-4063-9789-e1be21ebcf78
+- Backend Engineer - Payroll Country Expansion team (GMT O TO GMT+2) — Jobgether (Israel (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f9b5d965-b944-4bbf-a779-98884bd6d023
+- Clinical Data Specialist/Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/1bac98a8-f773-409d-bcdd-feccad756a57
+- Full-Stack Software Engineer — Jobgether (Romania (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0d9474b5-2ba2-449d-850e-0f03e79c8d3d
+- Full-Stack Software Engineer — Jobgether (Spain (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/72ecca1d-2bdf-4b15-a89e-e3cda69087fb
+- Senior Full-Stack Developer (.NET, Angular) — Jobgether (Mexico (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ee1d2e66-cbb6-4ece-b931-0a42224734ba
+- Senior Software Developer (AI focused) — Jobgether (Croatia (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/609096b6-cebe-4729-ab36-06f85c47fa23
+- Senior Software Engineer - Payments — Jobgether (Germany (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/6d3b43f0-23e3-4f1f-b791-1107f94269df
+- Senior Software Engineer - Payments — Jobgether (Denmark (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/972c5c6d-b5db-42a1-9753-27ecdf4299e7
+- Senior Software Engineer - Payments — Jobgether (Netherlands (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/a6601c0d-d937-4f91-81f3-b74864f727d1
+- Senior Software Engineer (m/w/d) – Schwerpunkt Backend — Jobgether (Germany (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/9c2be2d6-0abf-44d2-aad2-eee9eca072c1
+- Senior Software Engineer II — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/07367271-4197-44e8-86be-c243b520894e
+- Senior Systems Engineer Belgium & Luxembourg — Jobgether (Switzerland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/73b5a52e-6e6a-4c64-9af6-be7927b64a37
+- Senior Systems Engineer Belgium & Luxembourg — Jobgether (Germany (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/9eb26cd4-9c23-4979-a306-70146954f3c9
+- Senior Systems Engineer Belgium & Luxembourg — Jobgether (Netherlands (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f06939f0-0aeb-4991-b0f3-077d9165cee8
+- Software Engineer | Luma — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/b6b507b8-c143-4771-a1b7-95c87984f645
+- Sr Software Engineer - 11872 — Jobgether (Switzerland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/69056fb1-4ff5-4320-90a9-6efc775f23ac
+- Sr Software Engineer - 11872 — Jobgether (Portugal (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/958ab616-26b4-4518-affd-3e2ab45b7e22
+- Sr Engineer II - C++ Developer — Aristocrat (Gurugram, Haryana, India) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504438913
+- Sr Engineer II - C++ Developer — Aristocrat (Noida, Uttar Pradesh, India) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504439838
+- Software Engineer — Salesforce (New York - New York) · score 5/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412
+- Software Development Engineer II — Amazon (US, MA, Wilmington) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10634370/software-development-engineer-ii
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 1 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 3 searches (skipped, retried first next run): Microsoft (Remote), Nutanix (India), Cisco (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 866 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 29 of 131 slots (33 picked this run): AMD, BAH Partners, Ciena, DDN, Dell, FlexTrade, Google, ICE, JPMorgan, LSEG, Marvell, Microsoft, NetApp, Nutanix, Qualcomm, SentinelOne, Tardis Group, skill search · LinkedIn requests: 53 ok, 7 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 5, Amazon 26, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Lambda 0, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0, Jobgether 63 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-22 07:36 IST — 14 new matches
 
 ### New matches
