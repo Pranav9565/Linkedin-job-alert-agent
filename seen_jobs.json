@@ -35,6 +35,15 @@
     "source": "watched company",
     "title": "Software Engineer III, Full Stack, Google Cloud"
   },
+  "4345753269": {
+    "company": "Xsolla",
+    "first_seen": "2026-12-22",
+    "key": "xsolla|middleseniorbackendengineergolangphp|shanghai",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Middle/ Senior Backend Engineer (Golang&PHP)"
+  },
   "4365584225": {
     "company": "Google",
     "first_seen": "2026-12-21",
@@ -400,6 +409,15 @@
     "source": "watched company",
     "title": "Senior Platform Engineer"
   },
+  "4444058047": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-22",
+    "key": "nvidia|seniorsoftwareengineerappliedresearchinrobotics|bengaluru",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Applied Research in Robotics"
+  },
   "4444870650": {
     "company": "BIT Official",
     "first_seen": "2026-12-22",
@@ -572,6 +590,13 @@
     "key": "nvidia|seniorsystemssoftwareengineeredainfrastructure|westford",
     "title": "Senior Systems Software Engineer- EDA Infrastructure"
   },
+  "4460749925": {
+    "company": "Oracle",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-22",
+    "key": "oracle|seniorcoreinfrastructureengineerdataplane|seattle",
+    "title": "Senior Core Infrastructure Engineer - Data Plane"
+  },
   "4461084710": {
     "company": "Rubrik",
     "first_seen": "2026-12-21",
@@ -629,6 +654,15 @@
     "source": "skill search",
     "title": "Sr. Software Development Engineer - C++ for 3D/Computer Vision (m/f/d)"
   },
+  "4461823390": {
+    "company": "CoreWeave",
+    "first_seen": "2026-12-22",
+    "key": "coreweave|seniorsoftwareengineeriam|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer, IAM"
+  },
   "4462823377": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -680,6 +714,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Senior Software Engineer - Cluster Networking"
+  },
+  "4466860792": {
+    "company": "IMC Trading",
+    "first_seen": "2026-12-22",
+    "key": "imctrading|softwareengineerjavaglobalresearchplatform|mumbairegion",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Software Engineer (Java) - Global Research Platform"
   },
   "4467575010": {
     "company": "Wolverine Trading",
@@ -1016,6 +1059,13 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Development Engineer, AWS DynamoDB"
+  },
+  "4477888580": {
+    "company": "Sentry",
+    "dropped": "asks for only 2–3 yrs (I have ~6)",
+    "first_seen": "2026-12-22",
+    "key": "sentry|softwareengineerstreamingplatform|toronto",
+    "title": "Software Engineer, Streaming Platform"
   },
   "4477930776": {
     "company": "NVIDIA",
@@ -1518,6 +1568,13 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Senior Software Engineer (GOlang, Engine)"
+  },
+  "4487629614": {
+    "company": "NVIDIA",
+    "dropped": "asks for 12+ yrs (I have ~6)",
+    "first_seen": "2026-12-22",
+    "key": "nvidia|seniordeeplearningsoftwareinfrastructureengineer|santaclara",
+    "title": "Senior Deep Learning Software Infrastructure Engineer"
   },
   "4488130550": {
     "company": "Valtech",
@@ -2050,6 +2107,15 @@
     "source": "skill search",
     "title": "Senior C++ Software Engineer"
   },
+  "4495908338": {
+    "company": "Millennium",
+    "first_seen": "2026-12-22",
+    "key": "millennium|serversideengineercpretraderisktechnology|hongkong",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Server-Side Engineer (C++) - Pre-Trade Risk Technology"
+  },
   "4496007746": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-20",
@@ -2271,6 +2337,24 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Senior Software Engineer, Google Cloud Business Platform"
+  },
+  "4499512604": {
+    "company": "Oracle",
+    "first_seen": "2026-12-22",
+    "key": "oracle|seniorsoftwareengineercoreinfrastructure|seattle",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Core Infrastructure"
+  },
+  "4499581895": {
+    "company": "Oracle",
+    "first_seen": "2026-12-22",
+    "key": "oracle|seniorcoreinfrastructureengineer|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Core Infrastructure Engineer"
   },
   "4499640073": {
     "company": "Roblox",
@@ -2544,6 +2628,24 @@
     "source": "skill search",
     "title": "Infrastructure Engineer - Network and Security - Sydney"
   },
+  "4500965738": {
+    "company": "MariaDB",
+    "first_seen": "2026-12-22",
+    "key": "mariadb|seniorbackendengineermariadbcloud|bulgaria",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Backend Engineer - MariaDB Cloud"
+  },
+  "4500967815": {
+    "company": "Diksha Services",
+    "first_seen": "2026-12-22",
+    "key": "dikshaservic|seniorgolangbackendengineer|hochiminhcity",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Golang Backend Engineer"
+  },
   "4501039715": {
     "company": "Kong",
     "first_seen": "2026-12-19",
@@ -2764,6 +2866,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Senior Python Software Engineer"
+  },
+  "4502512270": {
+    "company": "Tata Consultancy Services",
+    "first_seen": "2026-12-22",
+    "key": "tataconsulta|backenddevelopergolang|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Back End Developer- Golang"
   },
   "4502527930": {
     "company": "OP",
@@ -2986,6 +3097,24 @@
     "source": "skill search",
     "title": "C++ Developer"
   },
+  "4502849842": {
+    "company": "Vola Finance",
+    "first_seen": "2026-12-22",
+    "key": "volafinance|pythonbackenddeveloper|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Python Backend Developer"
+  },
+  "4502898867": {
+    "company": "IBM",
+    "first_seen": "2026-12-22",
+    "key": "ibm|applicationdevelopercloudfullstack|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Application Developer-Cloud FullStack"
+  },
   "4502928180": {
     "company": "Google",
     "first_seen": "2026-12-19",
@@ -3191,6 +3320,13 @@
     "source": "skill search",
     "title": "C++ Developer"
   },
+  "4503642464": {
+    "company": "Arise TechGlobal",
+    "dropped": "asks for only 1–3 yrs (I have ~6)",
+    "first_seen": "2026-12-22",
+    "key": "arisetechglo|pythondeveloper|punecity",
+    "title": "Python Developer"
+  },
   "4503654797": {
     "company": "Cashku",
     "first_seen": "2026-12-22",
@@ -3199,6 +3335,42 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Backend Engineer (Golang)"
+  },
+  "4503664815": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|softwareengineeriiiaimlgooglecloudcomputeinfrastructure|sunnyvale",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure"
+  },
+  "4503667730": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudglobalnetworking|atlanta",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Global Networking"
+  },
+  "4503671645": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|softwareengineeriiiaimlgooglecloudcomputeinfrastructure|kirkland",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure"
+  },
+  "4503674353": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudglobalnetworking|reston",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud Global Networking"
   },
   "4503717503": {
     "company": "Microsoft",
@@ -3244,6 +3416,42 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Engineer – GoLang"
+  },
+  "4504027100": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|seniorsoftwareengineerinfrastructuregooglecloudplatforms|seattle",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Infrastructure, Google Cloud Platforms"
+  },
+  "4504028830": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-22",
+    "key": "qualcomm|seniorengineergraphicsswkerneldeveloper|greaterhyderabad",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Engineer: Graphics SW kernel developer"
+  },
+  "4504062788": {
+    "company": "Coforge",
+    "first_seen": "2026-12-22",
+    "key": "coforge|seniorsoftwareengineernetfullstack|dallasfortworthmetroplex",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer (.NET Full Stack)"
+  },
+  "4504099440": {
+    "company": "Google",
+    "first_seen": "2026-12-22",
+    "key": "google|softwareengineeriiihomeinfrastructure|losangeles",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Home Infrastructure"
   },
   "4504140055": {
     "company": "Nasuni",
@@ -3431,6 +3639,13 @@
     "first_seen": "2026-12-22",
     "key": "luxoft|seniorcengineerlowlatencytrading|hongkong",
     "title": "Senior C++ Engineer(Low Latency Trading)"
+  },
+  "4504570562": {
+    "company": "Luxoft",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-22",
+    "key": "luxoft|seniorcengineerlowlatencytradingimmediatejoiner|punedistrict",
+    "title": "Senior C++ Engineer(Low Latency Trading) - Immediate Joiner"
   },
   "amzn-10593557": {
     "company": "Amazon",
@@ -5235,6 +5450,15 @@
     "source": "careers site",
     "title": "Member Of Technical Staff, FlashArray"
   },
+  "lever-jobgether-02deb9a8-3a88-4cee-9fd9-aa3ac90db8e5": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|intermediatebackendengineerpythonaiplatformevaluations|usremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations"
+  },
   "lever-jobgether-03c19873-88d3-4d11-b2d3-0fede8a70db8": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5298,6 +5522,15 @@
     "source": "careers site",
     "title": "Senior Software Engineer, Core Platform"
   },
+  "lever-jobgether-0f637531-d3d6-4eb3-bac4-e953a78ef86a": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|fullstackdeveloperassetworksgps|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Full Stack Developer - AssetWorks GPS"
+  },
   "lever-jobgether-1025a962-88e7-42a6-8a64-adf964207dd6": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5334,6 +5567,15 @@
     "source": "careers site",
     "title": "Senior Backend Engineer (Python) - US Public Sector"
   },
+  "lever-jobgether-14330652-a4a7-4aa3-9c7f-56c6aa367cb7": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|datawarehousedeveloper|usremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Data Warehouse Developer"
+  },
   "lever-jobgether-14969bfb-b42b-44bd-8524-9c3a3b76831a": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5342,6 +5584,24 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)"
+  },
+  "lever-jobgether-180f51d5-e19c-4e8d-ae5f-228b44845aa0": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwaredevelopmentengineerbackend|indiaremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer - Backend"
+  },
+  "lever-jobgether-1910f4b6-87be-418f-80f9-b76009c15a2c": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorbackendinfrastructureengineer|israelremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Backend Infrastructure Engineer"
   },
   "lever-jobgether-191d0d74-2c40-4130-bab2-4408a7ddb40e": {
     "company": "Jobgether",
@@ -5388,6 +5648,15 @@
     "source": "careers site",
     "title": "Senior Software Engineer, AI"
   },
+  "lever-jobgether-2479835f-67db-4ae9-8385-4b24c0b45bbe": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|informationtechnologydeveloperapplicationdeveloper|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Information Technology Developer (Application Developer)"
+  },
   "lever-jobgether-264b8679-feb6-489a-a07d-94e9958243ed": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5405,6 +5674,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "SAP Analytics Cloud Developer"
+  },
+  "lever-jobgether-2991e07f-0ebc-4de0-821b-b0a220f7c49c": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerdesignsystems|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Design Systems"
   },
   "lever-jobgether-2d51b860-4775-4cfd-a681-166830c59f02": {
     "company": "Jobgether",
@@ -5451,6 +5729,33 @@
     "source": "careers site",
     "title": "Software Engineer"
   },
+  "lever-jobgether-3b0249e4-0e2f-4c78-9a20-cf1deddef29e": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|integrationdevelopersr|usremote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Integration Developer - Sr"
+  },
+  "lever-jobgether-415fc837-8463-4fb7-8cdb-83b764fe7bba": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineeriv|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineer IV"
+  },
+  "lever-jobgether-42e5e0cc-658b-4583-8584-2a4983b3026f": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|srfullstackcloudapplicationawsdeveloper|usremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr Full Stack Cloud Application AWS Developer"
+  },
   "lever-jobgether-42fe5836-d01b-4cf8-a1d4-a26836f908f8": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5468,6 +5773,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior Software Developer | Integration"
+  },
+  "lever-jobgether-462b163d-7211-40a1-b7eb-8f0e3de7c3f4": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineerlinuxsystemscloudplatform|spainremote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineer – Linux Systems & Cloud Platform"
   },
   "lever-jobgether-46a970e7-c109-44c6-98a5-902d0e24c273": {
     "company": "Jobgether",
@@ -5514,6 +5828,15 @@
     "source": "careers site",
     "title": "C# .Net Application Developer"
   },
+  "lever-jobgether-4dc812ba-8533-450e-8141-07b86fe6cd27": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineernetworking|usremote",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Engineer, Networking"
+  },
   "lever-jobgether-5105c285-3346-476d-b938-b223cb7a12c0": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5541,6 +5864,15 @@
     "source": "careers site",
     "title": "Desenvolvedor Backend Pleno - NodeJS/Java/Python"
   },
+  "lever-jobgether-57ff0e0f-43a2-49fc-9ca7-a34d4de99b5d": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsystemsengineerbelgiumluxembourg|belgiumremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Systems Engineer Belgium & Luxembourg"
+  },
   "lever-jobgether-588e021b-6d2e-4419-95dc-3e1ff0a698fa": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5558,6 +5890,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior Platform Engineer (Azure) | NDA"
+  },
+  "lever-jobgether-5a8242ad-dd65-40ec-9304-80d9832c7ed0": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|desenvolvedorbackendpaas|brazilremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Desenvolvedor Backend (PaaS)"
   },
   "lever-jobgether-5e439104-686b-48c7-bb7c-6b88398ccaf6": {
     "company": "Jobgether",
@@ -5613,6 +5954,24 @@
     "source": "careers site",
     "title": "Senior Backend, Data & ML Developer"
   },
+  "lever-jobgether-659c9a05-151d-4158-b2bc-4b62ba982b64": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwaredeveloperl5|usremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Developer - L5"
+  },
+  "lever-jobgether-663ed60f-bb1d-4a03-a8de-71e352e08c7d": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|bmcremedyhelixdeveloper|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "BMC Remedy/Helix Developer"
+  },
   "lever-jobgether-6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5648,6 +6007,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior Platform Engineer"
+  },
+  "lever-jobgether-6c54f31e-60d5-47ad-8802-e083bb02fae7": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineerfullstack|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineer - Full Stack"
   },
   "lever-jobgether-6c8242e3-7b46-4122-b1ab-12f733533708": {
     "company": "Jobgether",
@@ -5703,6 +6071,15 @@
     "source": "careers site",
     "title": "Senior .NET Backend Developer (Lost)"
   },
+  "lever-jobgether-807ada5f-035e-40a2-b36a-3e71febf09a2": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|reactpythonengineer|brazilremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "React + Python Engineer"
+  },
   "lever-jobgether-8202d80f-79af-4bab-b281-42557a950a40": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5712,6 +6089,15 @@
     "source": "careers site",
     "title": "Developer Advocate, AI Enablement"
   },
+  "lever-jobgether-8248ec26-cc63-47da-b8cc-b1a544aaf968": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineerl2supernetwork|estoniaremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Engineer (L2) Supernetwork"
+  },
   "lever-jobgether-8300b9b8-bec4-4978-84f9-01fb5ee9d66d": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5720,6 +6106,33 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "SaS Developer"
+  },
+  "lever-jobgether-8568bbc7-b8e0-4654-af04-58e68b2ffe7d": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|integrationdevelopermid|usremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Integration Developer - Mid"
+  },
+  "lever-jobgether-856f1197-97b8-47f2-930b-2fab8e5947a4": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerbackend|indiaremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Engineer - Backend"
+  },
+  "lever-jobgether-86734845-cb31-413d-87d5-b84611889ecb": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerbackendcodestandards|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Backend (Code Standards)"
   },
   "lever-jobgether-86c86306-2a12-4ea2-820c-bd3883fc2929": {
     "company": "Jobgether",
@@ -5784,6 +6197,15 @@
     "source": "careers site",
     "title": "Cloud / Infrastructure Engineer (Azure / AWS)"
   },
+  "lever-jobgether-9bddd88a-8ccc-4353-a35a-a5121910b239": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwaredevelopmentengineerintest|usremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer in Test"
+  },
   "lever-jobgether-9ce0e959-3d6b-4435-9d42-1dc650153635": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5847,6 +6269,15 @@
     "source": "careers site",
     "title": "Software Engineer"
   },
+  "lever-jobgether-aa6a8421-d861-460b-aec9-e211b1bac568": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniormainframeinetdeveloper|brazilremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Mainframe I .Net Developer"
+  },
   "lever-jobgether-abb75600-405b-4cde-bebf-68d69c506a52": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5865,6 +6296,15 @@
     "source": "careers site",
     "title": "Senior Backend Engineer, Payroll Core & Experience"
   },
+  "lever-jobgether-ad8c4b79-18bc-4367-a383-b322be9220f7": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|everhealthsoftwareengineer|usremote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "EverHealth - Software Engineer"
+  },
   "lever-jobgether-b3d9c393-4a6e-4d71-9569-0a3ee4ffb581": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -5873,6 +6313,33 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior Power BI Developer / Senior Data Analytics Specialist"
+  },
+  "lever-jobgether-b5cdc093-6435-4936-ae8f-b2adfc8c61dd": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineerbackend|colombiaremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineer, Backend"
+  },
+  "lever-jobgether-b696602b-edb6-4cb7-98e4-e669fc52ca23": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|intermediatebackendengineerpythonaiplatformevaluations|canadaremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations"
+  },
+  "lever-jobgether-b6a0916c-c74a-4bac-b90f-8258546b3882": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|softwareengineerfullstack|indiaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineer (Fullstack)"
   },
   "lever-jobgether-b97c456f-8a63-4513-bfc3-ac0ac838284c": {
     "company": "Jobgether",
@@ -5964,6 +6431,15 @@
     "source": "careers site",
     "title": "Sr Software Engineer II, AI-Enabled Product Modernization"
   },
+  "lever-jobgether-c62ebe29-7927-4a5e-b0a1-0556c8ad4f84": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerdesignsystems|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Design Systems"
+  },
   "lever-jobgether-c8fa83db-5c1c-4271-932d-b9aa8546ce7e": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6009,6 +6485,15 @@
     "source": "careers site",
     "title": "BI Developer"
   },
+  "lever-jobgether-def509f3-beee-4939-8a45-3997bb982fa9": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerbackendpbacore|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer, Backend (PBA - Core)"
+  },
   "lever-jobgether-e1c0bc61-8d3d-45f8-9b1f-5eaae45540dd": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6018,6 +6503,15 @@
     "source": "careers site",
     "title": "Backend Software Engineer"
   },
+  "lever-jobgether-e23bf6af-7f62-47bc-826b-517a33c78298": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsoftwareengineerrustconsumergrowthbrazil|brazilremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Engineer - Rust - Consumer Growthbrazil"
+  },
   "lever-jobgether-e476260c-f14f-4948-bfa0-353c0525e4c4": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6026,6 +6520,24 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Software Engineer II"
+  },
+  "lever-jobgether-ec5bbeed-fabb-40f4-99fb-4d55bcf5b503": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorsystemengineerstoragevirtualizationteam|switzerlandremote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior System Engineer (Storage Virtualization Team)"
+  },
+  "lever-jobgether-ed271e10-3ed8-4028-93bc-6f04da95193d": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorbackendintegrationsengineer|switzerlandremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Backend / Integrations Engineer"
   },
   "lever-jobgether-f1662ecb-aa69-484d-9c24-e524981ec244": {
     "company": "Jobgether",
@@ -6044,6 +6556,33 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Software Engineer III Java/Kotlin"
+  },
+  "lever-jobgether-f3c15de5-2d83-4d40-ab54-7c56d64656e0": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|dynamicscrmdeveloper|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Dynamics CRM Developer"
+  },
+  "lever-jobgether-f40fcbe3-7e27-4371-9992-d9fccf212ceb": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|expertsystemsengineerroboticprocessautomation|indiaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Expert Systems Engineer (Robotic Process Automation)"
+  },
+  "lever-jobgether-f50a568f-d776-4e09-a6cc-730d82d231f1": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|seniorspecialistdevelopermarketing|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Specialist, Developer Marketing"
   },
   "lever-jobgether-f781ab56-df60-447f-b3e7-d18dd6575c73": {
     "company": "Jobgether",
@@ -6071,6 +6610,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Senior IT Systems Engineer"
+  },
+  "lever-jobgether-fc63761e-327b-4ea5-a020-c7da019dd7d2": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-22",
+    "key": "jobgether|oraclefusionclouddeveloper|canadaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Oracle Fusion Cloud Developer"
   },
   "lever-jobgether-ff8e852a-a009-49f1-923b-f22ba61d5c23": {
     "company": "Jobgether",
