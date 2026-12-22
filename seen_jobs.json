@@ -17,6 +17,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Backend Development (Ad Cloud Platform team)"
   },
+  "4281719806": {
+    "company": "Citadel Securities",
+    "first_seen": "2026-12-23",
+    "key": "citadelsecur|csoftwareengineer|gurugram",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "C++ Software Engineer"
+  },
   "4281788388": {
     "company": "Xsolla",
     "first_seen": "2026-12-20",
@@ -400,6 +409,15 @@
     "source": "watched company",
     "title": "Software Engineer, PhD, Google Cloud Platform"
   },
+  "4443159109": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-23",
+    "key": "qualcomm|linuxsoftwareengineer|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Linux Software Engineer"
+  },
   "4443912156": {
     "company": "MongoDB",
     "first_seen": "2026-12-21",
@@ -408,6 +426,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Platform Engineer"
+  },
+  "4443963816": {
+    "company": "ICE",
+    "first_seen": "2026-12-23",
+    "key": "ice|seniorcdeveloper|atlanta",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior C++ Developer"
   },
   "4444058047": {
     "company": "NVIDIA",
@@ -489,6 +516,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Python Engineer"
+  },
+  "4453228259": {
+    "company": "LiveKit",
+    "first_seen": "2026-12-23",
+    "key": "livekit|seniorsoftwareengineerdistributedsystems|emea",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Distributed Systems"
   },
   "4453276581": {
     "company": "NVIDIA",
@@ -1676,6 +1712,15 @@
     "key": "microsoft|seniorsoftwareengineerfoundryiqcoreai|redmond",
     "title": "Senior Software Engineer, Foundry IQ - CoreAI"
   },
+  "4489440998": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineerccpythonscriptingl2l3networking59years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "watched company",
+    "title": "Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)"
+  },
   "4490746541": {
     "company": "CGI",
     "first_seen": "2026-12-21",
@@ -2206,6 +2251,33 @@
     "source": "watched company",
     "title": "Software Engineer II"
   },
+  "4496287845": {
+    "company": "Google",
+    "first_seen": "2026-12-23",
+    "key": "google|softwareengineeriiiglobalnetworkedge|dublin",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer III, Global Network Edge"
+  },
+  "4496330871": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineerpythongo5to8yrsblr|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Software Engineer - Python/Go - 5 to 8 yrs - BLR"
+  },
+  "4496344143": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineerpythoncloudk8kafkaexp36yrsbangalore|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer-Python, Cloud, K8, Kafka, Exp-3-6 Yrs, Bangalore"
+  },
   "4496502307": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -2221,6 +2293,31 @@
     "first_seen": "2026-12-18",
     "key": "nutanix|seniorsoftwareengineerdistributedsystemsengineering|belgrade",
     "title": "Senior Software Engineer (Distributed Systems Engineering)"
+  },
+  "4496707123": {
+    "company": "SonicWall",
+    "first_seen": "2026-12-23",
+    "key": "sonicwall|seniorsoftwareengineercorcssltlsexperience57yrs|pune",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer – C or C++ | SSL/TLS experience ( 5-7Yrs)"
+  },
+  "4496708965": {
+    "company": "Cisco",
+    "dropped": "asks for only 2–4 yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineer|ahmedabad",
+    "title": "Software Engineer"
+  },
+  "4496761595": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-23",
+    "key": "microsoft|seniorsoftwareengineerc|redmond",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - C++"
   },
   "4496994614": {
     "company": "Eames Consulting",
@@ -3284,6 +3381,24 @@
     "source": "watched company",
     "title": "C++ Senior Software Engineer – London, Hybrid : up to £225k base + bonus"
   },
+  "4503198733": {
+    "company": "Mercado Libre",
+    "first_seen": "2026-12-23",
+    "key": "mercadolibre|seniorsoftwareengineertrafficplatform|santiago",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Traffic Platform"
+  },
+  "4503198755": {
+    "company": "SEIDOR",
+    "first_seen": "2026-12-23",
+    "key": "seidor|backenddevelopergolangawsremoto|peru",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Backend Developer Golang | AWS | Remoto"
+  },
   "4503218905": {
     "company": "simplesurance",
     "first_seen": "2026-12-19",
@@ -3762,6 +3877,15 @@
     "source": "skill search",
     "title": "Sr Engineer II - C++ Developer"
   },
+  "4504476641": {
+    "company": "BairesDev",
+    "first_seen": "2026-12-23",
+    "key": "bairesdev|seniorcengineerremotework|jalisco",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior C++ Engineer - Remote Work"
+  },
   "4504515286": {
     "company": "SLTN",
     "first_seen": "2026-12-21",
@@ -3839,6 +3963,33 @@
     "source": "watched company",
     "title": "Software Engineer III - ServiceNow, Custom Scoped App Development"
   },
+  "4505129947": {
+    "company": "Neysa",
+    "first_seen": "2026-12-23",
+    "key": "neysa|systemengineerl2linuxsystemsstorage|greaterkolkata",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "System Engineer L2 - Linux Systems & Storage"
+  },
+  "4505149347": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-23",
+    "key": "motorolasolu|softwareengineer|tamanpulaupinang",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer"
+  },
+  "4505156067": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineerhybridmilpitasca|milpitas",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer, Hybrid, Milpitas, CA"
+  },
   "4505181310": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-22",
@@ -3856,6 +4007,24 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "AWS Software Engineer III - Backend/Java/Python"
+  },
+  "4505187356": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|seniorsoftwareengineercontentexperiencepythonreactsplunk|cracow",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Content Experience - (Python, React) - Splunk"
+  },
+  "4505444013": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineer|durham",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer"
   },
   "amzn-10593557": {
     "company": "Amazon",

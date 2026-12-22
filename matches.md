@@ -2,6 +2,64 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-23 02:19 IST — 11 new matches
+
+### New matches
+- **Senior Software Engineer – C or C++ | SSL/TLS experience ( 5-7Yrs)** — SonicWall (Pune Division, Maharashtra, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496707123 · posted 8 hours ago
+  Why it fits: C++, Linux, Networking, Network security, Certificate management, domain: security
+- **Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4489440998 · posted 2 hours ago
+  Why it fits: C++, Python, Linux, High availability, Networking, Network security, Certificate management, domain: platform
+- **Software Engineer-Python, Cloud, K8, Kafka, Exp-3-6 Yrs, Bangalore** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496344143 · posted 1 day ago
+  Why it fits: Python, REST APIs, Networking, Certificate management, Generative AI, domain: cloud
+- **Senior Software Engineer - C++** — Microsoft (Redmond, WA) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4496761595 · posted 4 hours ago
+  Why it fits: C++, Networking, Network security, domain: security
+- **Software Engineer - Python/Go - 5 to 8 yrs - BLR** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4496330871 · posted 1 day ago
+  Why it fits: Go, Python, Linux, Distributed systems, Networking, Certificate management, domain: platform
+- **Software Engineer III, Global Network Edge** — Google (Dublin, County Dublin, Ireland) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4496287845 · posted 28 minutes ago
+  Why it fits: C++, Go, Python, Networking, domain: distributed
+- **System Engineer L2 - Linux Systems & Storage** — Neysa (Greater Kolkata Area) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4505129947 · posted 8 hours ago
+  Why it fits: Python, Linux, High availability, Networking, Network security, domain: storage
+- **Software Engineer, Hybrid, Milpitas, CA** — Cisco (Milpitas, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4505156067 · posted 15 hours ago
+  Why it fits: C++, Python, Linux, Networking, domain: infrastructure
+- **Software Engineer** — Cisco (Durham, NC) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4505444013 · posted 3 hours ago
+  Why it fits: Python, Linux, REST APIs, domain: security
+- **Linux Software Engineer** — Qualcomm (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4443159109 · posted 1 day ago
+  Why it fits: C++, Python, Linux, REST APIs, Distributed systems, Generative AI, domain: infrastructure
+- **Senior Software Engineer - Traffic Platform** — Mercado Libre (Santiago, Santiago Metropolitan Region, Chile) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503198733 · posted 6 hours ago
+  Why it fits: Go, Python, Generative AI, domain: platform
+
+### Below threshold
+- Backend Developer Golang | AWS | Remoto — SEIDOR (Peru) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503198755
+- Senior Software Engineer, Content Experience - (Python, React) - Splunk — Cisco (Cracow, Małopolskie, Poland) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505187356
+- Senior C++ Developer — ICE (Atlanta, GA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4443963816
+- C++ Software Engineer — Citadel Securities (Gurugram, Haryana, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4281719806
+- Senior Software Engineer, Distributed Systems — LiveKit (EMEA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4453228259
+- Software Engineer — Motorola Solutions (Taman Pulau Pinang, Penang, Malaysia) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505149347
+- Senior C++ Engineer - Remote Work — BairesDev (Jalisco, Mexico) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504476641
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 10 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 8 searches (skipped, retried first next run): Ericsson (Remote), Maersk (United States), Adobe (India), Microsoft (United States), Maersk (India), Adobe (United States), IBM (Remote), Nutanix (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 880 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 15 of 131 slots (33 picked this run): Cisco, HuntingCube, Microsoft, Motorola Solutions, NatWest Group, Oliver James, SentinelOne, SonicWall, skill search · LinkedIn requests: 34 ok, 13 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-22 18:07 IST — 9 new matches
 
 ### New matches
