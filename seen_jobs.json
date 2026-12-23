@@ -1685,6 +1685,24 @@
     "key": "nvidia|seniordeeplearningsoftwareinfrastructureengineer|santaclara",
     "title": "Senior Deep Learning Software Infrastructure Engineer"
   },
+  "4487689732": {
+    "company": "Adobe",
+    "first_seen": "2026-12-23",
+    "key": "adobe|softwareengineerbigdatacomputedatadistilleradobeexperienceplatform|bucharest",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer - Big Data (Compute/Data Distiller), Adobe Experience Platform"
+  },
+  "4487865561": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|embeddedlinuxseniorsoftwareengineeroptimisation|abidjan",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Embedded Linux Senior Software Engineer - Optimisation"
+  },
   "4488130550": {
     "company": "Valtech",
     "first_seen": "2026-12-20",
@@ -1767,6 +1785,15 @@
     "source": "watched company",
     "title": "C++ Senior Software Engineer for Silent Sentinel"
   },
+  "4489424415": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorsoftwareengineerworldmodelautonomousvehicles|california",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer, World Model - Autonomous Vehicles"
+  },
   "4489440998": {
     "company": "Cisco",
     "first_seen": "2026-12-23",
@@ -1775,6 +1802,60 @@
     "skill_ratio": 0.5,
     "source": "watched company",
     "title": "Software Engineer :: C/C++, Python scripting, L2/L3 Networking (5-9 Years)"
+  },
+  "4489629926": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorsoftwareengineermaas|brussels",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - MAAS"
+  },
+  "4489636533": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorjujusoftwareengineergo|oslo",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
+  "4489637345": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorsoftwareengineerpythongolangkubernetes|bucharest",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Python/Golang - Kubernetes"
+  },
+  "4489640471": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorsoftwareengineerpythonmongodb|budapest",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Python/MongoDB"
+  },
+  "4489645114": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorsoftwareengineerbackend|luxembourg",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer (Backend)"
+  },
+  "4489651121": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|seniorsoftwareengineermaas|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - MAAS"
   },
   "4490746541": {
     "company": "CGI",
@@ -2369,6 +2450,15 @@
     "source": "watched company",
     "title": "Software Engineer III, Global Network Edge"
   },
+  "4496327931": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineergopythondistributedsystems7to12yrsblr|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Software Engineer - Go/Python Distributed Systems - 7 to 12 yrs - BLR"
+  },
   "4496330871": {
     "company": "Cisco",
     "first_seen": "2026-12-23",
@@ -2434,6 +2524,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Software Engineer, Ceph & Distributed Storage"
+  },
+  "4496728720": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|softwareengineeropenstack|emea",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - OpenStack"
   },
   "4496761595": {
     "company": "Microsoft",
@@ -3887,6 +3986,15 @@
     "source": "watched company",
     "title": "Engineer Graphics SW kernel developer"
   },
+  "4504036629": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-23",
+    "key": "qualcomm|platformbspsoftwareengineerbspservices|shanghai",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Platform BSP Software Engineer - BSP Services"
+  },
   "4504062788": {
     "company": "Coforge",
     "first_seen": "2026-12-22",
@@ -4185,6 +4293,42 @@
     "source": "skill search",
     "title": "Platform Engineer - Data Resilience and Recovery platform"
   },
+  "4504656719": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|seniorjavasoftwareengineerwithgerman|greece",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Java Software Engineer with German"
+  },
+  "4504658454": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|seniorsoftwareengineerexchange|unitedkingdom",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Exchange"
+  },
+  "4504662399": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|softwareengineerplenoccomreact|brazil",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "SOFTWARE ENGINEER Pleno C# com React."
+  },
+  "4504677105": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|seniorbackendjava|chile",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior - Backend Java"
+  },
   "4504826115": {
     "company": "Microsoft",
     "first_seen": "2026-12-22",
@@ -4342,6 +4486,33 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer"
+  },
+  "4505606119": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineeralexakidsexperience|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer, Alexa Kids Experience"
+  },
+  "4505616655": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-23",
+    "key": "salesforce|softwareengineersmts|bellevue",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer SMTS"
+  },
+  "4505921625": {
+    "company": "Kong",
+    "first_seen": "2026-12-23",
+    "key": "kong|seniorsoftwareengineerkubernetes|milan",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Kubernetes"
   },
   "amzn-10593557": {
     "company": "Amazon",

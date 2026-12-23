@@ -2,6 +2,85 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-23 19:54 IST — 11 new matches
+
+### New matches
+- **Senior Software Engineer - Kubernetes** — Kong (Milan, Lombardy, Italy) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4505921625 · posted 3 hours ago
+  Why it fits: Go, Distributed systems, High availability, Networking, domain: kubernetes
+- **Software Engineer - Big Data (Compute/Data Distiller), Adobe Experience Platform** — Adobe (Bucharest, Bucharest, Romania) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4487689732 · posted 15 hours ago
+  Why it fits: Python, REST APIs, Distributed systems, Generative AI, domain: platform
+- **Software Engineer - Go/Python Distributed Systems - 7 to 12 yrs - BLR** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4496327931 · posted 1 day ago
+  Why it fits: Go, Python, Linux, Distributed systems, Networking, Certificate management, domain: distributed
+- **Senior Juju Software Engineer (Go)** — Canonical (Oslo, Oslo, Norway) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489636533 · posted 17 minutes ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Embedded Linux Senior Software Engineer - Optimisation** — Canonical (Abidjan, Côte d'Ivoire) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4487865561 · posted 16 minutes ago
+  Why it fits: C++, Linux, REST APIs, Networking, domain: platform
+- **Senior Software Engineer - MAAS** — Canonical (Brussels, Brussels Region, Belgium) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489629926 · posted 17 minutes ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Senior Software Engineer - MAAS** — Canonical (New York, United States) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489651121 · posted 17 minutes ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Software Engineer - OpenStack** — Canonical (EMEA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496728720 · posted 32 minutes ago
+  Why it fits: Go, Python, Linux, Distributed systems, Network security, domain: platform
+- **Senior Software Engineer, World Model - Autonomous Vehicles** — NVIDIA (California, United States) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4489424415 · posted 11 hours ago
+  Why it fits: C++, Linux, REST APIs, domain: platform
+- **Senior Software Engineer - Python/Golang - Kubernetes** — Canonical (Bucharest, Bucharest, Romania) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4489637345 · posted 17 minutes ago
+  Why it fits: Go, Python, Linux, domain: kubernetes
+- **Platform BSP Software Engineer - BSP Services** — Qualcomm (Shanghai, Shanghai, China) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4504036629 · posted 1 day ago
+  Why it fits: C++, Python, Linux, REST APIs, domain: platform
+
+### Below threshold
+- Senior Software Engineer (Backend) — Canonical (Luxembourg, Luxembourg, Luxembourg) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4489645114
+- SOFTWARE ENGINEER Pleno C# com React. — Jobgether (Brazil) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504662399
+- Senior - Backend Java — Jobgether (Chile) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504677105
+- Senior Java Software Engineer with German — Jobgether (Greece) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504656719
+- Senior Software Engineer - Exchange — Jobgether (United Kingdom) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504658454
+- Senior Software Engineer - Python/MongoDB — Canonical (Budapest, Budapest, Hungary) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4489640471
+- Software Engineer SMTS — Salesforce (Bellevue, WA) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505616655
+- Software Development Engineer, Alexa Kids Experience — Amazon (Hyderabad, Telangana, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505606119
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Salesforce careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Atto Trading careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Sentry careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scality careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- SumUp careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Crusoe careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Jobgether careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Lambda careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Kong careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scaleway careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cerebras careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- MongoDB careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Canonical careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Zscaler careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Snowflake careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Workato careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Perplexity careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- 16 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 4 searches (skipped, retried first next run): Salesforce (United States), Datadog (India), Atto Trading (Remote), Scality (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 897 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 24 of 176 slots (44 picked this run): Amazon, Atto Trading, Canonical, Cloudflare, Crusoe, Jobgether, Kong, Lambda, Salesforce, Scaleway, Scality, Sentry, Snowflake, Zscaler · LinkedIn requests: 43 ok, 10 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-23 11:23 IST — 7 new matches
 
 ### New matches
