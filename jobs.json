@@ -2207,21 +2207,30 @@
   "4441148923": {
     "company": "Google Operations Center",
     "company_slug": "googleoperationscenter",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Join Us!\nAt Google Operations Center we help Google users and customers solve problems and achieve their goals—all while enjoying a culture focused on improving continuously and being better together. We work hard, we play hard, and we want you to join us!\nAs a Full Stack Developer Senior specialist, you will be responsible for designing, and architecting the solutions which can help automate Google processes. You will also be responsible for reviewing the work for other solution providers and building scalable solutions across different geographies.\nResponsibilities\nPosition Responsibilities\nBuild/Design/Architect automation framework and the new automation ideas.\nDetermines automation opportunities to gain maximum business value and operational efficiency gain.\nDefines guidelines to build new Tools and Automation across your business areas considering a long term view.\nResponsible for…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-23T07:18:15.431174+05:30",
     "id": "4441148923",
     "location": "Bengaluru East, Karnataka, India",
     "posted": "2026-12-22",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Full Stack Developer Senior Specialist - Applied AI and Engineering",
     "url": "https://www.linkedin.com/jobs/view/4441148923"
   },
@@ -2505,6 +2514,27 @@
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4443774675"
+  },
+  "4443878356": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4443878356",
+    "location": "Guyancourt, Île-de-France, France",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer - Qualcomm - Guyancourt, France",
+    "url": "https://www.linkedin.com/jobs/view/4443878356"
   },
   "4443912156": {
     "company": "MongoDB",
@@ -2862,6 +2892,27 @@
     "title": "Senior Full Stack Developer (Go + React.js)",
     "url": "https://www.linkedin.com/jobs/view/4449924422"
   },
+  "4450470044": {
+    "company": "Lambda",
+    "company_slug": "lambda-cloud",
+    "criteria": {},
+    "domain": "storage",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4450470044",
+    "location": "San Francisco, CA",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - Storage Control Plane",
+    "url": "https://www.linkedin.com/jobs/view/4450470044"
+  },
   "4450470158": {
     "company": "Oracle",
     "company_slug": "oracle",
@@ -3172,6 +3223,38 @@
     "status": "below",
     "title": "Senior Software Engineer, Distributed Systems",
     "url": "https://www.linkedin.com/jobs/view/4453228259"
+  },
+  "4453264711": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer Hardware Manufacturing",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "",
+    "excerpt": "NVIDIA is looking for a creative SW engineer to join the team. SONiC open source NOS team is responsible for design and integration on various NVIDIA Networking products. This crucial role will give you a rare chance to make an impact on the industry through interactions with experts in the open source community, with the goal of creating next generation high speed switch solutions.\nYou should have a proven understanding of Networking. You should be able to lead development efforts for new SONiC networking features as well as chassis management for all NVIDIA Networking products. The ability to work in a dynamic and diverse team is required. Strong interpersonal skills and a real passion for working as a team are essential. If this sounds like a fun challenge, we want to hear from you!\nWhat You Will Be Doing\nDesign, integrate and deliver new features' part of the SONiC release train on…",
+    "exp": "3–5 yrs",
+    "extras": [
+      "Shell scripting"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4453264711",
+    "location": "Redmond, WA",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer, SONiC - Networking",
+    "url": "https://www.linkedin.com/jobs/view/4453264711"
   },
   "4453368659": {
     "company": "Cisco",
@@ -11015,6 +11098,27 @@
     "title": "Senior Software Engineer (GOlang, Engine)",
     "url": "https://www.linkedin.com/jobs/view/4487518686"
   },
+  "4487689732": {
+    "company": "Adobe",
+    "company_slug": "adobe",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4487689732",
+    "location": "Bucharest, Bucharest, Romania",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer - Big Data (Compute/Data Distiller), Adobe Experience Platform",
+    "url": "https://www.linkedin.com/jobs/view/4487689732"
+  },
   "4487755317": {
     "company": "NCR Voyix",
     "company_slug": "ncrvoyix",
@@ -11419,6 +11523,48 @@
     "status": "match",
     "title": "C++ Senior Software Engineer for Silent Sentinel",
     "url": "https://www.linkedin.com/jobs/view/4488892176"
+  },
+  "4489424415": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4489424415",
+    "location": "California, United States",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, World Model - Autonomous Vehicles",
+    "url": "https://www.linkedin.com/jobs/view/4489424415"
+  },
+  "4489434172": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4489434172",
+    "location": "United, LA",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, World Model - Autonomous Vehicles",
+    "url": "https://www.linkedin.com/jobs/view/4489434172"
   },
   "4489440998": {
     "company": "Cisco",
@@ -14722,6 +14868,27 @@
     "title": "Application Developer-Microsoft .NET Stack",
     "url": "https://www.linkedin.com/jobs/view/4494843125"
   },
+  "4494844361": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4494844361",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Data Systems Software Engineer 2",
+    "url": "https://www.linkedin.com/jobs/view/4494844361"
+  },
   "4494925448": {
     "company": "Everpure",
     "company_slug": "everpure-data",
@@ -15942,6 +16109,27 @@
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4496073889"
   },
+  "4496224605": {
+    "company": "DoorDash",
+    "company_slug": "doordash",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4496224605",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer, Backend",
+    "url": "https://www.linkedin.com/jobs/view/4496224605"
+  },
   "4496287845": {
     "company": "Google",
     "company_slug": "google",
@@ -16015,6 +16203,31 @@
     "status": "pending",
     "title": "SENIOR SOFTWARE ENGINEER JAVA | FX / GLOBAL MARKETS | SANDTON HYBRID | R1.2M PA",
     "url": "https://www.linkedin.com/jobs/view/4496310883"
+  },
+  "4496327931": {
+    "company": "Cisco",
+    "company_slug": "cisco",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4496327931",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-21",
+    "region": "India",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer - Go/Python Distributed Systems - 7 to 12 yrs - BLR",
+    "url": "https://www.linkedin.com/jobs/view/4496327931"
   },
   "4496330871": {
     "company": "Cisco",
@@ -16156,6 +16369,27 @@
     "title": "Software Engineer (4-6 years of experience/Distributed Systems)",
     "url": "https://www.linkedin.com/jobs/view/4496502307"
   },
+  "4496621006": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4496621006",
+    "location": "Santa Clara, CA",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior System Software Engineer, Vulkan Driver",
+    "url": "https://www.linkedin.com/jobs/view/4496621006"
+  },
   "4496707123": {
     "company": "SonicWall",
     "company_slug": "sonicwall",
@@ -16190,6 +16424,39 @@
     "status": "match",
     "title": "Senior Software Engineer – C or C++ | SSL/TLS experience ( 5-7Yrs)",
     "url": "https://www.linkedin.com/jobs/view/4496707123"
+  },
+  "4496726872": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Computer and Network Security, and IT Services and IT Consulting",
+      "Seniority level": "Associate"
+    },
+    "domain": "distributed",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Software Engineer for Ceph & Distributed Storage. As part of Cloud Engineering, you’ll be building modelling software to drive systems such as OpenStack, Ceph, and…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4496726872",
+    "location": "EMEA",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "Go",
+      "Python",
+      "Linux",
+      "Distributed systems",
+      "Network security"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer, Ceph & Distributed Storage",
+    "url": "https://www.linkedin.com/jobs/view/4496726872"
   },
   "4496761595": {
     "company": "Microsoft",
@@ -17737,6 +18004,27 @@
     "status": "pending",
     "title": "Senior Software Engineer Berufliche Vorsorge (all genders)",
     "url": "https://www.linkedin.com/jobs/view/4499232849"
+  },
+  "4499296633": {
+    "company": "Nutanix",
+    "company_slug": "nutanix",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4499296633",
+    "location": "Cambridge, England, United Kingdom",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer (Virtualisation/Systems Engineering)",
+    "url": "https://www.linkedin.com/jobs/view/4499296633"
   },
   "4499309919": {
     "company": "Dexian",
@@ -27506,6 +27794,27 @@
     "title": "Software Engineer - Cloud Engineering (C++)",
     "url": "https://www.linkedin.com/jobs/view/4503178601"
   },
+  "4503185702": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4503185702",
+    "location": "Trivandrum, Kerala, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Platform Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503185702"
+  },
   "4503193505": {
     "company": "Hunter Bond",
     "company_slug": "hunter-bond",
@@ -28567,6 +28876,117 @@
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503516156"
   },
+  "4503522452": {
+    "company": "NetApp",
+    "company_slug": "netapp",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nWe are hiring experienced Systems Software Engineers across multiple NetApp engineering organizations. This pipeline posting is designed to attract strong C/C++ systems-level engineers who can contribute to core storage and…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Backup & data protection",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4503522452",
+    "location": "Morrisville, NC",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Linux",
+      "Distributed systems",
+      "High availability",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+    "url": "https://www.linkedin.com/jobs/view/4503522452"
+  },
+  "4503522459": {
+    "company": "NetApp",
+    "company_slug": "netapp",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nWe are hiring experienced Systems Software Engineers across multiple NetApp engineering organizations. This pipeline posting is designed to attract strong C/C++ systems-level engineers who can contribute to core storage and…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Backup & data protection",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4503522459",
+    "location": "Cranberry Township, PA",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Linux",
+      "Distributed systems",
+      "High availability",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+    "url": "https://www.linkedin.com/jobs/view/4503522459"
+  },
+  "4503523459": {
+    "company": "NetApp",
+    "company_slug": "netapp",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nWe are hiring experienced Systems Software Engineers across multiple NetApp engineering organizations. This pipeline posting is designed to attract strong C/C++ systems-level engineers who can contribute to core storage and…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Backup & data protection",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4503523459",
+    "location": "Boulder, CO",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Linux",
+      "Distributed systems",
+      "High availability",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+    "url": "https://www.linkedin.com/jobs/view/4503523459"
+  },
   "4503527482": {
     "company": "IBM",
     "company_slug": "ibm",
@@ -28680,6 +29100,27 @@
     "status": "match",
     "title": "Confluent Entry Level Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503541808"
+  },
+  "4503559291": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4503559291",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Data Systems Software Engineer 2",
+    "url": "https://www.linkedin.com/jobs/view/4503559291"
   },
   "4503601456": {
     "company": "EduRun Group",
@@ -29862,6 +30303,37 @@
     "title": "Senior Engineer – GoLang",
     "url": "https://www.linkedin.com/jobs/view/4504026325"
   },
+  "4504026859": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company\nQualcomm China\nJob Area\nEngineering Group, Engineering Group > Software Engineering\nGeneral Summary\nAs a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation experiences and drives digital transformation to help create a smarter, connected future for all. As a Qualcomm Software Engineer, you will design, develop, create, modify, and validate embedded and cloud edge software, applications, and/or specialized utility programs that launch cutting-edge, world class products that meet and exceed customer needs. Qualcomm Software Engineers collaborate with systems, hardware, architecture, test engineers, and other teams to design system-level software solutions and obtain information on performance requirements and interfaces.\nMinimum Qualifications\nBachelor's degree in Engineering, Information Systems, Computer Science, or related…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4504026859",
+    "location": "Shanghai, Shanghai, China",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Platform BSP Software Engineer - RTOS Kernel",
+    "url": "https://www.linkedin.com/jobs/view/4504026859"
+  },
   "4504027100": {
     "company": "Google",
     "company_slug": "google",
@@ -29959,6 +30431,27 @@
     "title": "Engineer Graphics SW kernel developer",
     "url": "https://www.linkedin.com/jobs/view/4504029816"
   },
+  "4504036629": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4504036629",
+    "location": "Shanghai, Shanghai, China",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Platform BSP Software Engineer - BSP Services",
+    "url": "https://www.linkedin.com/jobs/view/4504036629"
+  },
   "4504036860": {
     "company": "Google",
     "company_slug": "google",
@@ -29979,6 +30472,27 @@
     "status": "pending",
     "title": "Senior Software Engineer, Search Intelligence",
     "url": "https://www.linkedin.com/jobs/view/4504036860"
+  },
+  "4504040408": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4504040408",
+    "location": "Shanghai, Shanghai, China",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Camera Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504040408"
   },
   "4504046275": {
     "company": "Thomson Reuters",
@@ -31658,6 +32172,35 @@
     "title": "Backend Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504396883"
   },
+  "4504430258": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer Hardware Manufacturing",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "The automotive industry is at disruption & NVIDIA is at the forefront of the autonomous vehicle revolution, powering many key solutions for major car manufacturers. We are engaged in the key areas of automotive business where visual computing & AI matters: AI Cockpit and Autonomous Vehicles (AV). Autonomous vehicles need a supercomputer on wheels; it's an AI & SW heavy computational challenge. There is not an off-the-shelf platform which stands up to this challenge, so we are building our own. You have technically mastered your field, gathered several years of senior experience in cracking complex problems and now seeking a next challenge? Join our automotive teams and apply now!\nWe are now looking for a Senior Software Engineer, based in Bangalore, India to join our Autonomous Driving Software team.\nWhat You’ll Be Doing\nWork on the SW platform components of the NVIDIA autonomous…",
+    "exp": "5+ yrs",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4504430258",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+    "url": "https://www.linkedin.com/jobs/view/4504430258"
+  },
   "4504438913": {
     "company": "Aristocrat",
     "company_slug": "aristocratcorporate",
@@ -32685,26 +33228,56 @@
     "title": "Senior Python Engineer (Django & Web Automation)",
     "url": "https://www.linkedin.com/jobs/view/4505413110"
   },
-  "4505415366": {
-    "company": "Microsoft",
-    "company_slug": "microsoft",
+  "4505414184": {
+    "company": "Verda",
+    "company_slug": "verda-cloud",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "At Verda, we're building a full-stack AI cloud, covering everything from data centers and hardware to our own cloud platform that the world's leading AI teams use to do serious AI work.\nWe strive to make a positive mark on the world through the infrastructure we build and give leading teams a service they can truly depend on. Headquartered in Helsinki, we operate globally with offices in London and San Francisco.\nJoin Verda while it’s still being built - not once it’s finished.\nWhy Verda\nCash and equity compensation along with local benefits.\n40+ nationalities, with 6 different ones on the management team.\nA real chance to make an impact and work alongside world class engineers, researchers, and partners across the global AI ecosystem.\nAbout The Role\nWhen an inference deployment scales out, many workers can end up fetching the same model weights and container images at the same time.…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4505414184",
+    "location": "Palo Alto, CA",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Linux"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "MTS – Storage",
+    "url": "https://www.linkedin.com/jobs/view/4505414184"
+  },
+  "4505427565": {
+    "company": "Cisco",
+    "company_slug": "cisco",
     "criteria": {},
     "domain": "",
     "excerpt": "",
     "exp": "",
     "extras": [],
-    "found_at": "2026-12-23T02:19:20.092812+05:30",
-    "id": "4505415366",
-    "location": "Hyderabad, Telangana, India",
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4505427565",
+    "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-22",
-    "region": "Remote",
+    "region": "India",
     "score": 5,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
     "status": "pending",
-    "title": "Senior Software Engineer - Disrtibuted System",
-    "url": "https://www.linkedin.com/jobs/view/4505415366"
+    "title": "Software Engineer (AI & Full-Stack)",
+    "url": "https://www.linkedin.com/jobs/view/4505427565"
   },
   "4505433168": {
     "company": "NatWest Group",
@@ -32726,6 +33299,57 @@
     "status": "pending",
     "title": "Software Engineer, AVP",
     "url": "https://www.linkedin.com/jobs/view/4505433168"
+  },
+  "4505435600": {
+    "company": "Nutanix",
+    "company_slug": "nutanix",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Hungry, Humble, Honest, with Heart.\nThe Opportunity\nWe are looking for experienced Software Engineers, who are excited to be part of a team building modern Cloud technology, and shaping the future of our product. In the Nutanix DB Team, we are tackling the most challenging problems in Database Engine and Service layers that will utilize the full power of Private and Public Clouds (Nutanix Cloud, AWS, Azure, etc.), including cloud-native and Kubernetes-based environments.\nAbout The Team\nNutanix Database Service (NDB) is a DBaaS (Database as a Service) product for on-premise Nutanix customers. The product is expanding to a Hybrid Multi Cloud Solution with a scalable architecture. The NDB engineering team is distributed across Serbia, USA, and India. If the idea of starting small and building big excites you, you will be a good fit for this team. With NDB, you’ll find no shortage of…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4505435600",
+    "location": "Belgrade, Serbia",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Go",
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Senior Software Engineer (Nutanix Cloud Database Service)",
+    "url": "https://www.linkedin.com/jobs/view/4505435600"
+  },
+  "4505442362": {
+    "company": "IONOS Group",
+    "company_slug": "ionos-group",
+    "criteria": {},
+    "domain": "storage",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T11:23:34.779019+05:30",
+    "id": "4505442362",
+    "location": "Berlin, Berlin, Germany",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer (f/m/d) Kernel development (Storage, RDMA)",
+    "url": "https://www.linkedin.com/jobs/view/4505442362"
   },
   "4505444013": {
     "company": "Cisco",

@@ -2,6 +2,48 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-23 11:23 IST — 7 new matches
+
+### New matches
+- **Software Engineer, Ceph & Distributed Storage** — Canonical (EMEA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496726872 · posted 15 hours ago
+  Why it fits: Go, Python, Linux, Distributed systems, Network security, domain: distributed
+- **Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)** — NetApp (Cranberry Township, PA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4503522459 · posted 13 hours ago
+  Why it fits: C++, Linux, Distributed systems, High availability, Networking, domain: storage
+- **Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)** — NetApp (Boulder, CO) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4503523459 · posted 13 hours ago
+  Why it fits: C++, Linux, Distributed systems, High availability, Networking, domain: storage
+- **Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)** — NetApp (Morrisville, NC) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4503522452 · posted 13 hours ago
+  Why it fits: C++, Linux, Distributed systems, High availability, Networking, domain: storage
+- **Senior Platform Software Engineer, DriveAV - Autonomous Vehicles** — NVIDIA (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4504430258 · posted 23 hours ago
+  Why it fits: C++, Python, Linux, domain: platform
+- **Senior Software Engineer, SONiC - Networking** — NVIDIA (Redmond, WA) · score 8/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4453264711 · posted 11 hours ago
+  Why it fits: C++, Python, Linux, Networking
+- **Senior Platform BSP Software Engineer - RTOS Kernel** — Qualcomm (Shanghai, Shanghai, China) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4504026859 · posted 1 day ago
+  Why it fits: C++, Python, REST APIs, domain: platform
+
+### Below threshold
+- Senior Software Engineer (Nutanix Cloud Database Service) — Nutanix (Belgrade, Serbia) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505435600
+- MTS – Storage — Verda (Palo Alto, CA) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505414184
+- Full Stack Developer Senior Specialist - Applied AI and Engineering — Google Operations Center (Bengaluru East, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4441148923
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 4 searches (skipped, retried first next run): skill search 'senior software engineer' (Remote), Fortinet (United States), Nutanix (India), Nutanix (United States).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 882 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 24 of 131 slots (33 picked this run): Adobe, Autodesk, Cisco, Eurofins, Everpure, Fortinet, Marvell, Microsoft, NVIDIA, NetApp, Nutanix, Oliver James, Oracle, Qualcomm, SonicWall, skill search · LinkedIn requests: 40 ok, 11 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-23 07:18 IST — 14 new matches
 
 ### New matches

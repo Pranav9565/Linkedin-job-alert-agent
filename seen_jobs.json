@@ -70,6 +70,20 @@
     "source": "skill search",
     "title": "Senior Developer, C++"
   },
+  "4395470524": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8–10 yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorsoftwareengineercudaumdgraphsandgpusharing|santaclara",
+    "title": "Senior Software Engineer, CUDA UMD - Graphs and GPU Sharing"
+  },
+  "4395482243": {
+    "company": "NVIDIA",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorsoftwareengineercudaandunifiedmemory|austin",
+    "title": "Senior Software Engineer - CUDA and Unified Memory"
+  },
   "4395483228": {
     "company": "NVIDIA",
     "first_seen": "2026-12-21",
@@ -234,6 +248,13 @@
     "source": "watched company",
     "title": "Senior Embedded Software Engineer"
   },
+  "4427627000": {
+    "company": "Quantum",
+    "dropped": "asks for 12+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "quantum|systemssoftwareengineerobjectstorage|centennial",
+    "title": "Systems Software Engineer - Object Storage"
+  },
   "4430896356": {
     "company": "IMC Trading",
     "first_seen": "2026-12-14",
@@ -367,6 +388,15 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior Software Engineer - Identity, Data Security and Trust"
+  },
+  "4441148923": {
+    "company": "Google Operations Center",
+    "first_seen": "2026-12-23",
+    "key": "googleoperat|fullstackdeveloperseniorspecialistappliedaiandengineering|bengalurueast",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Full Stack Developer Senior Specialist - Applied AI and Engineering"
   },
   "4441381073": {
     "company": "NVIDIA",
@@ -525,6 +555,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Software Engineer, Distributed Systems"
+  },
+  "4453264711": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorsoftwareengineersonicnetworking|redmond",
+    "score": 8,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer, SONiC - Networking"
   },
   "4453276581": {
     "company": "NVIDIA",
@@ -2364,6 +2403,13 @@
     "key": "nutanix|seniorsoftwareengineerdistributedsystemsengineering|belgrade",
     "title": "Senior Software Engineer (Distributed Systems Engineering)"
   },
+  "4496617073": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorsystemsoftwareengineervulkandriver|seattle",
+    "title": "Senior System Software Engineer, Vulkan Driver"
+  },
   "4496707123": {
     "company": "SonicWall",
     "first_seen": "2026-12-23",
@@ -2379,6 +2425,15 @@
     "first_seen": "2026-12-23",
     "key": "cisco|softwareengineer|ahmedabad",
     "title": "Software Engineer"
+  },
+  "4496726872": {
+    "company": "Canonical",
+    "first_seen": "2026-12-23",
+    "key": "canonical|softwareengineercephdistributedstorage|emea",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer, Ceph & Distributed Storage"
   },
   "4496761595": {
     "company": "Microsoft",
@@ -3620,6 +3675,40 @@
     "source": "skill search",
     "title": "Senior Systems/Software Engineer – Storage with C++ Expertise"
   },
+  "4503522452": {
+    "company": "NetApp",
+    "first_seen": "2026-12-23",
+    "key": "netapp|softwareengineercoresystemsandstoragerolesmultipleindividualcontributorlevels|morrisville",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)"
+  },
+  "4503522459": {
+    "company": "NetApp",
+    "first_seen": "2026-12-23",
+    "key": "netapp|softwareengineercoresystemsandstoragerolesmultipleindividualcontributorlevels|cranberrytownship",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)"
+  },
+  "4503523459": {
+    "company": "NetApp",
+    "first_seen": "2026-12-23",
+    "key": "netapp|softwareengineercoresystemsandstoragerolesmultipleindividualcontributorlevels|boulder",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)"
+  },
+  "4503527332": {
+    "company": "NetApp",
+    "dropped": "asks for 8–16 yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "netapp|seniorfullstackdeveloperpythonreactcloudai|bengaluru",
+    "title": "Senior Fullstack Developer (Python, React, Cloud & AI)"
+  },
   "4503527482": {
     "company": "IBM",
     "first_seen": "2026-12-23",
@@ -3761,6 +3850,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Engineer – GoLang"
+  },
+  "4504026859": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-23",
+    "key": "qualcomm|seniorplatformbspsoftwareengineerrtoskernel|shanghai",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Platform BSP Software Engineer - RTOS Kernel"
   },
   "4504027100": {
     "company": "Google",
@@ -4001,6 +4099,15 @@
     "key": "creospanpriv|cdeveloper|punedistrict",
     "title": "C++ Developer"
   },
+  "4504430258": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-23",
+    "key": "nvidia|seniorplatformsoftwareengineerdriveavautonomousvehicles|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles"
+  },
   "4504438913": {
     "company": "Aristocrat",
     "first_seen": "2026-12-22",
@@ -4195,12 +4302,37 @@
     "source": "skill search",
     "title": "Senior Python Engineer (Django & Web Automation)"
   },
+  "4505414184": {
+    "company": "Verda",
+    "first_seen": "2026-12-23",
+    "key": "verda|mtsstorage|paloalto",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "MTS – Storage"
+  },
+  "4505415366": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "microsoft|seniorsoftwareengineerdisrtibutedsystem|hyderabad",
+    "title": "Senior Software Engineer - Disrtibuted System"
+  },
   "4505417409": {
     "company": "Microsoft",
     "dropped": "asks for 8+ yrs (I have ~6)",
     "first_seen": "2026-12-23",
     "key": "microsoft|seniorsoftwareengineer|redmond",
     "title": "Senior Software Engineer"
+  },
+  "4505435600": {
+    "company": "Nutanix",
+    "first_seen": "2026-12-23",
+    "key": "nutanix|seniorsoftwareengineernutanixclouddatabaseservice|belgrade",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Engineer (Nutanix Cloud Database Service)"
   },
   "4505444013": {
     "company": "Cisco",
