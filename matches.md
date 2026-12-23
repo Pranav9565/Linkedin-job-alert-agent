@@ -2,6 +2,94 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-23 07:18 IST — 14 new matches
+
+### New matches
+- **Software Development Engineer, AWS Data Services, Early Career - 2027 (US)** — Amazon (US, WA, Seattle) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us
+  Why it fits: C++, Go, Python, Generative AI, domain: platform
+- **Sr. Software Development Engineer, Server Platform Software, Trainium Systems** — Amazon (US, TX, Austin) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10634417/sr-software-development-engineer-server-platform-software-trainium-systems
+  Why it fits: C++, Linux, Network security, Certificate management, domain: platform
+- **Software Engineer** — Lambda (San Francisco Office (Fremont St); Bellevue Office (Remote)) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406
+  Why it fits: Go, Python, Linux, Distributed systems, domain: cloud
+- **C++ Senior Software Engineer for Silent Sentinel** — Motorola Solutions (Cracow, Małopolskie, Poland) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4488892176 · posted 3 hours ago
+  Why it fits: C++, Python, Linux, Networking, domain: security
+- **Senior Python Engineer (Django & Web Automation)** — SPD Technology (Ukraine) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4505413110 · posted 12 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: platform
+- **Desenvolvedor Backend Java/Python Senior | Integrações WhatsApp** — Nava | Tech for Business (São Paulo, São Paulo, Brazil) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503528695 · posted 8 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: cloud
+- **Senior Software Engineer – Python / AWS - AA, Remote: Colombia - Costa Rica, Fulltime.** — Gorilla Logic (Colombia) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4504095071 · posted 1 day ago
+  Why it fits: Python, REST APIs, Distributed systems, Generative AI, domain: platform
+- **Software Developer** — Cisco (Toronto, Ontario, Canada) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4505147727 · posted 15 hours ago
+  Why it fits: Go, Python, Distributed systems, Networking, domain: cloud
+- **Confluent Entry Level Software Engineer** — IBM (Toronto, Ontario, Canada) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4503541808 · posted 2 hours ago
+  Why it fits: C++, Distributed systems, Generative AI, domain: cloud
+- **Software Engineer | C/C++, SDK, L2/L3 Protocols, Data Plane | 4-8 years** — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4492468625 · posted 3 days ago
+  Why it fits: C++, Python, Linux, Distributed systems, Networking, Certificate management, domain: distributed
+- **Senior Backend Engineer — 1Secure Platform** — Netwrix Corporation (Pune/Pimpri-Chinchwad Area) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4492738169
+  Why it fits: Python, REST APIs, Network security, domain: platform
+- **Software Engineer - C/C++** — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4501349272 · posted 3 days ago
+  Why it fits: C++, Linux, Networking, Certificate management, Generative AI, domain: platform
+- **Software Development Engineer II, Amazon Compensation Technology** — Amazon (US, WA, Seattle) · score 8/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology
+  Why it fits: C++, Distributed systems, Generative AI, domain: distributed
+- **Software Engineer - Cloud Computer Platform Confluent** — IBM (Hursley, England, United Kingdom) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4491641238
+  Why it fits: Go, Distributed systems, Networking, domain: cloud
+
+### Below threshold
+- Back End Developer — Runmap Infotech Private Ltd. (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505165591
+- Software Dev Engineer, Key Management Service — Amazon (US, WA, Seattle) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service
+- Software Development Engineer, Server Platform Software, Trainium Systems — Amazon (US, TX, Austin) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems
+- Software Development Engineer, AFX RAI — Amazon (US, MA, Boston) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai
+- Application Developer-AWS Cloud FullStack — IBM (Cebu, Central Visayas, Philippines) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4503527482
+- Back-End/Full-Stack with C++ — Motorola Solutions (Cracow, Małopolskie, Poland) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505166792
+- Senior ForgeRock IAM / Java Developer — Tata Consultancy Services (Toronto, Ontario, Canada) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4500140423
+- Software Development Engineer II, Prime Video Resilience, Prime Video App Experience — Amazon (IN, KA, Bengaluru) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience
+- Software Development Engineer, Alexa Kids Experience — Amazon (IN, TS, Hyderabad) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience
+- IBM webMethods Integration Developer — Jobgether (San Francisco Bay Area (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/c713f727-019a-4733-b607-81a819138fc2
+- IBM webMethods Integration Developer — Jobgether (New York, NY (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/cc9f3d2e-4ed6-4c0d-a101-700d090abf26
+- IBM webMethods Integration Developer — Jobgether (Chicago (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f44a4043-ec2a-4d68-8431-b4926f5f8b63
+- Security Software Engineer, Application Security — Jobgether (New York, NY (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827
+- Senior Software Engineer, AI Platform and Infrastructure — Jobgether (US (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc
+- Senior Backend Software Engineer – Python - Trabajo Remoto | REF#310725 — BairesDev (Uruguay) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4491709786
+- Systems Engineer - Cyber Security — Aurecon (Melbourne, Victoria, Australia) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4492779712
+- Software Engineer SMTS — Salesforce (California - San Francisco; Washington - Seattle; Washington - Bellevue) · score 6/10 · skills 0/14 (0%) · https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274
+- Health Curriculum Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/206814d2-b081-4df8-9a43-b1c0dc084fe4
+- Palantir Foundry/Vantage Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/b67b7057-5f31-4707-89b9-a39aee683762
+- React Web Application Developer — Jobgether (Colorado (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/c6ecaabd-5bde-4838-8f36-5bdb06ae4431
+- Software Developer — Jobgether (Virginia (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808
+- Sr. Firmware Developer — Jobgether (New York, NY (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/089f4358-efd5-4c50-a372-09f1bd17e5ec
+- Sr. Firmware Developer — Jobgether (San Francisco Bay Area (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/a1afce18-72c7-4273-ab86-79615e6c05b9
+- Sr. Firmware Developer — Jobgether (Chicago (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/be170aa8-bd79-4377-9006-0e06feb2eb94
+- Full Stack Python Software Engineer — EPAM Systems (Greece) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4500129603
+- Software Developer — IBM (Bengaluru, Karnataka, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4494839324
+- System Engineer Network & Security (all genders) — Kelag Energie (Klagenfurt, Carinthia, Austria) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4499150554
+- Senior Software Development Engineer, SDN Delivery, Amazon LEO — Amazon (US, WA, Redmond) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10636215/senior-software-development-engineer-sdn-delivery-amazon-leo
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 11 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 8 searches (skipped, retried first next run): skill search 'backend engineer golang' (Remote), Nutanix (Remote), Microsoft (United States), Cisco (India), DDN (United States), Qualcomm (Remote), Fortinet (Remote), Nutanix (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 868 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 14 of 131 slots (33 picked this run): AMD, Autodesk, Commvault, Ericsson, Eurofins, Google, IBM, ICE, Maersk, NatWest Group, Runmap Infotech Private Ltd., skill search · LinkedIn requests: 35 ok, 14 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 6, Amazon 31, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 75, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-23 02:19 IST — 11 new matches
 
 ### New matches

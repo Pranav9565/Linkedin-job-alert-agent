@@ -513,6 +513,27 @@
     "title": "Senior System Software Engineer - Media and Broadcasting",
     "url": "https://www.linkedin.com/jobs/view/4395485435"
   },
+  "4396327532": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4396327532",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-21",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer, Fleet Analytics, PhD, Early Career, 2026",
+    "url": "https://www.linkedin.com/jobs/view/4396327532"
+  },
   "4401140246": {
     "company": "NVIDIA",
     "criteria": {
@@ -2183,6 +2204,27 @@
     "title": "Senior Software Engineer - Identity, Data Security and Trust",
     "url": "https://www.linkedin.com/jobs/view/4440876048"
   },
+  "4441148923": {
+    "company": "Google Operations Center",
+    "company_slug": "googleoperationscenter",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4441148923",
+    "location": "Bengaluru East, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Full Stack Developer Senior Specialist - Applied AI and Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4441148923"
+  },
   "4441471581": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -3021,6 +3063,29 @@
     "status": "pending",
     "title": "Software Engineer III - Scala Engineer",
     "url": "https://www.linkedin.com/jobs/view/4452468877"
+  },
+  "4452910756": {
+    "company": "Manychat",
+    "company_slug": "manychat",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4452910756",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Python Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4452910756"
   },
   "4452916708": {
     "company": "Manychat",
@@ -5001,29 +5066,6 @@
     "status": "pending",
     "title": "Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 5 to 7 years",
     "url": "https://www.linkedin.com/jobs/view/4467970882"
-  },
-  "4467983778": {
-    "company": "Cisco",
-    "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-15T18:32:47.368939+05:30",
-    "id": "4467983778",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-11",
-    "region": "India",
-    "score": 5,
-    "skill_ratio": 0.07,
-    "skills": [
-      "C++"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 7 + to 10 years",
-    "url": "https://www.linkedin.com/jobs/view/4467983778"
   },
   "4468017971": {
     "company": "NVIDIA",
@@ -10536,6 +10578,27 @@
     "title": "Agentic-AI-ML-Platform Engineer",
     "url": "https://www.linkedin.com/jobs/view/4486983280"
   },
+  "4487023243": {
+    "company": "BairesDev",
+    "company_slug": "bairesdev",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4487023243",
+    "location": "Venezuela",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Django Developer - Remote Work | REF#307836",
+    "url": "https://www.linkedin.com/jobs/view/4487023243"
+  },
   "4487035288": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "",
@@ -11328,23 +11391,32 @@
   "4488892176": {
     "company": "Motorola Solutions",
     "company_slug": "motorolasolutions",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "Company Overview\nAt Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\nDepartment Overview\nAt Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. Our critical communications, video security and command center technologies support public safety agencies and enterprises alike, enabling the coordination that’s critical for safer…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-23T02:19:20.092812+05:30",
     "id": "4488892176",
     "location": "Cracow, Małopolskie, Poland",
     "posted": "2026-12-22",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 10,
+    "skill_ratio": 0.29,
     "skills": [
-      "C++"
+      "C++",
+      "Python",
+      "Linux",
+      "Networking"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "C++ Senior Software Engineer for Silent Sentinel",
     "url": "https://www.linkedin.com/jobs/view/4488892176"
   },
@@ -11972,21 +12044,31 @@
   "4491641238": {
     "company": "IBM",
     "company_slug": "ibm",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "cloud",
-    "excerpt": "",
+    "excerpt": "Introduction\nAt IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that power digital transformation. With a culture that values innovation, growth, and continuous learning, IBM Software places you at the heart of IBM’s product and technology landscape. Here, you’ll have the tools and opportunities to advance your career while creating software that changes the world.\nYour Role And Responsibilities\nConfluent is pioneering a fundamentally new category of data…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-12T17:01:13.512465+05:30",
     "id": "4491641238",
     "location": "Hursley, England, United Kingdom",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer - Cloud Computer Platform Confluent",
     "url": "https://www.linkedin.com/jobs/view/4491641238"
   },
@@ -12039,6 +12121,35 @@
     "status": "pending",
     "title": "Python & Django Senior Developer - Remote Work | REF#309842",
     "url": "https://www.linkedin.com/jobs/view/4491701792"
+  },
+  "4491709786": {
+    "company": "BairesDev",
+    "company_slug": "bairesdev",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "En BairesDev® llevamos 15 años liderando proyectos de tecnología para clientes como Google, Rolls-Royce y las startups más innovadoras de Silicon Valley. Actualmente, contamos con un equipo de 4000 profesionales conformado por el top 1% de la industria trabajando de forma remota desde más de 50 países.\nAl postularte a esta vacante, estarás dando el primer paso en un proceso que va más allá de lo convencional: Buscaremos conocer en profundidad tus habilidades, intereses y expectativas con el objetivo de realizar una búsqueda personalizada y encontrar el rol ideal para ti en BairesDev.\nSenior Backend Software Engineer – Python en BairesDev\nEn este rol, construirás servicios backend sobre AWS que dan soporte a productos utilizados por millones de coleccionistas. Esta es una posición hands-on en la que tu código llega directamente a los clientes a través de las experiencias web y móviles…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4491709786",
+    "location": "Uruguay",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Senior Backend Software Engineer – Python - Trabajo Remoto | REF#310725",
+    "url": "https://www.linkedin.com/jobs/view/4491709786"
   },
   "4491719063": {
     "company": "BairesDev",
@@ -12942,23 +13053,32 @@
   "4492468625": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "distributed",
+    "excerpt": "Meet the Team\nThe Cisco Distributed System Engineering (DSE) group is at the forefront of developing products that power the largest networks in the world. The networking industry is going through a massive transformation to build the next generation infrastructure to meet the needs of AI/ML workloads. The products developed by the DSE group are designed to support large-scale web environments, ensuring high performance, scalability, and reliability. We are uniquely positioned to assemble that market transition. This team builds products by harnessing the potential of Cisco IOS-XR Operating Systems and Silicon One Architecture.\nYour Impact\nRequired\nAs an Engineer, you'll be engaged in the design, development and testing Layer2/Layer3 feature sets required for both Web scalars and Service providers. In this role you’ll have chance to create and develop multiple feature sets…",
+    "exp": "4–8 yrs",
     "extras": [],
     "found_at": "2026-12-15T18:32:47.368939+05:30",
     "id": "4492468625",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-11",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 9,
+    "skill_ratio": 0.43,
     "skills": [
-      "C++"
+      "C++",
+      "Python",
+      "Linux",
+      "Distributed systems",
+      "Networking",
+      "Certificate management"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer | C/C++, SDK, L2/L3 Protocols, Data Plane | 4-8 years",
     "url": "https://www.linkedin.com/jobs/view/4492468625"
   },
@@ -13101,21 +13221,34 @@
   "4492738169": {
     "company": "Netwrix Corporation",
     "company_slug": "netwrix-corporation",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer and Network Security",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "platform",
-    "excerpt": "",
+    "excerpt": "About Us\nAt Netwrix, our mission is to revolutionize data security by placing identity at the core - providing unparalleled visibility and control. Engineered and supported by over 900 highly talented, motivated employees and hundreds of trusted partners in nearly every geography, Netwrix solutions are relied upon daily by security professionals across more than 13,500 organizations in over 100 countries around the world.\nOver the past two decades, Netwrix has expanded its market presence through innovation, organic growth, and strategic acquisitions, and are proud to be backed by renowned private equity firms, TA Associates and Centerbridge Partners. Netwrix maintains a global presence, fostering a remote-first work environment while encouraging and facilitating frequent face-to-face interaction with colleagues, customers, and partners.\nPosition Overview\nWe are building a cloud-native…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Swagger / OpenAPI",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-12T02:12:13.814130+05:30",
     "id": "4492738169",
     "location": "Pune/Pimpri-Chinchwad Area",
     "posted": "2026-12-11",
     "region": "India",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Network security"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Backend Engineer — 1Secure Platform",
     "url": "https://www.linkedin.com/jobs/view/4492738169"
   },
@@ -13143,21 +13276,30 @@
   "4492779712": {
     "company": "Aurecon",
     "company_slug": "aurecon",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Engineering Services",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "security",
-    "excerpt": "",
+    "excerpt": "At Aurecon, we are engineering optimists who see the world differently. We ask what is possible and turn ideas into impact. Here, you will bring your expertise to challenges that matter, alongside people who think boldly and are determined to make a difference.\nWhat You Will Do\nAs a Systems Engineer in our Cyber Security team based in Australia, you will take on complex cloud, infrastructure, networking and identity-security challenges, helping strengthen the systems that support our people, clients and communities. You will work across disciplines, test ideas and find better ways to translate cyber security architecture into secure, consistent and supportable engineering outcomes. You will:\nImplement and secure Azure infrastructure, including network security groups, routing, peering, Azure Firewall, private endpoints, web application firewalls, Microsoft Sentinel log ingestion,…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-12T13:10:19.360013+05:30",
     "id": "4492779712",
     "location": "Melbourne, Victoria, Australia",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Networking",
+      "Network security"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "Systems Engineer - Cyber Security",
     "url": "https://www.linkedin.com/jobs/view/4492779712"
   },
@@ -14510,6 +14652,76 @@
     "title": "Senior Systems Software Engineer - Chromium Engineering For GeForce Now",
     "url": "https://www.linkedin.com/jobs/view/4494792183"
   },
+  "4494830785": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4494830785",
+    "location": "Gurgaon, Haryana, India",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Application Developer-Microsoft .NET Stack",
+    "url": "https://www.linkedin.com/jobs/view/4494830785"
+  },
+  "4494839324": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "",
+    "excerpt": "Introduction\nAt IBM Finance & Operations, we are the backbone of IBM's transformation driving efficiency, transparency, and smart decision-making across the business. Our teams provide the insight and discipline that guide strategy, ensure financial strength, and enable IBM to invest in innovation and growth. Working in Finance & Operations means combining analytical skills with collaboration and curiosity. You'll partner with colleagues across functions and geographies, using data, technology, and process excellence to create solutions that improve performance and deliver measurable impact. IBM offers continuous learning, career development, and a culture that values diverse perspectives. Join us and be part of a global team that keeps IBM moving forward, while building your own future in a dynamic and evolving environment.\nYour Role And Responsibilities\nAs a Software Developer:…",
+    "exp": "",
+    "extras": [
+      "Unit testing (GTest/Pytest)",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4494839324",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4494839324"
+  },
+  "4494843125": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4494843125",
+    "location": "Gurgaon, Haryana, India",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Application Developer-Microsoft .NET Stack",
+    "url": "https://www.linkedin.com/jobs/view/4494843125"
+  },
   "4494925448": {
     "company": "Everpure",
     "company_slug": "everpure-data",
@@ -15187,6 +15399,27 @@
     "status": "match",
     "title": "IT Systems Engineer, Network & Security Operations",
     "url": "https://www.linkedin.com/jobs/view/4495625048"
+  },
+  "4495695784": {
+    "company": "Ericsson",
+    "company_slug": "ericsson",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4495695784",
+    "location": "Seoul, Seoul, South Korea",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior SW Developer - SCP",
+    "url": "https://www.linkedin.com/jobs/view/4495695784"
   },
   "4495804671": {
     "company": "NCR Voyix",
@@ -17325,9 +17558,13 @@
   "4499150554": {
     "company": "Kelag Energie",
     "company_slug": "kelag",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Utilities",
+      "Seniority level": "Not Applicable"
+    },
     "domain": "security",
-    "excerpt": "",
+    "excerpt": "Vollzeit (38,5 Stunden/Woche)\nDer Kelag-Konzern ist ein Energie-Dienstleister in Österreich. Die Konzernunternehmen sind in den Geschäftsfeldern Strom, Erdgas und Wärme österreichweit sowie international tätig.\nWir suchen für unser Team „Netzwerktechnik“ ehestmöglich am Standort Klagenfurt am Wörthersee eine:n Mitarbeiter:in für die Funktion\nIhre zukünftigen Aufgaben bei uns:\nAufbau, Betrieb, Monitoring, Dokumentation und Entstörung der Netzwerk-Infrastruktur des KELAG-Konzerns\nBetriebsführung und Support der zentralen Firewallsysteme sowie Umsetzung und Weiterentwicklung von Sicherheitsanforderungen (NIS, CER, ISMS)\nAusbau und Weiterentwicklung von Automatisierungs-, Infrastructure-as-Code- und KI-Lösungen in geeigneten Einsatzbereichen\n2nd-Level-Support für komplexe Netzwerklösungen sowie Beratung der Kund:innen zu sicherer Cloud-Connectivity und Standortvernetzung\nKoordination,…",
     "exp": "",
     "extras": [],
     "found_at": "2026-12-12T13:10:19.360013+05:30",
@@ -17335,11 +17572,13 @@
     "location": "Klagenfurt, Carinthia, Austria",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Network security"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "System Engineer Network & Security (all genders)",
     "url": "https://www.linkedin.com/jobs/view/4499150554"
   },
@@ -18788,23 +19027,28 @@
   "4500129603": {
     "company": "EPAM Systems",
     "company_slug": "epam-systems",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development and IT Services and IT Consulting",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "A rapidly expanding US-based unicorn startup is looking for a Full Stack Python Software Engineer to join their team in building an innovative supply chain data analytics platform. This platform delivers a consolidated view of suppliers, products, material categories, shipments, and compliance processes, leveraging artificial intelligence to deliver context-driven insights and tailored recommendations based on each client's unique business requirements. This role works directly alongside the customer's team, making it ideal for engineers seeking to do impactful, purposeful work while engaging with cutting-edge technology on a regular basis. Europe-based candidates need working hours that overlap with EST until at least 12:00 PM.\nResponsibilities\nDevelop a new product from the ground up using Python and FastAPI for backend development, paired with React/TypeScript for the frontend\nWork…",
+    "exp": "2+ yrs",
     "extras": [],
     "found_at": "2026-12-16T13:17:27.760687+05:30",
     "id": "4500129603",
     "location": "Greece",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 6,
+    "skill_ratio": 0.14,
     "skills": [
-      "Python"
+      "Python",
+      "Generative AI"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Full Stack Python Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4500129603"
   },
@@ -18863,23 +19107,31 @@
   "4500140423": {
     "company": "Tata Consultancy Services",
     "company_slug": "tata-consultancy-services",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Inclusion without Exception\nTata Consultancy Services (TCS) is an equal opportunity employer, and embraces diversity in race, nationality, ethnicity, gender, age, physical ability, neurodiversity, and sexual orientation, to create a workforce that reflects the societies we operate in. Our continued commitment to Culture and Diversity is reflected in our people stories across our workforce and implemented through equitable workplace policies and processes.\nTata Consultancy Services (BSE: 532540, NSE: TCS) is the technology partner of choice for industry-leading organizations worldwide. Since its inception in 1968, TCS has upheld the highest standards of innovation, engineering excellence and customer service.\nIt has set an aspiration to become the world's largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from…",
     "exp": "",
     "extras": [
-      "Identity & access (RBAC/IAM/SSO)"
+      "Identity & access (RBAC/IAM/SSO)",
+      "CI/CD (Jenkins)"
     ],
     "found_at": "2026-12-14T21:54:01.707807+05:30",
     "id": "4500140423",
     "location": "Toronto, Ontario, Canada",
     "posted": "2026-12-11",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "REST APIs",
+      "Active Directory / LDAP"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Senior ForgeRock IAM / Java Developer",
     "url": "https://www.linkedin.com/jobs/view/4500140423"
   },
@@ -22050,23 +22302,31 @@
   "4501349272": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Meet the Team\nJoin Cisco’s IOS-XE Secured Platform team, which develops security solutions used across Routing, Switching, Wireless, and IoT products.\nThe team works on embedded Linux, open-source technologies such as Yocto and Linux Kernel, and integrates hardware vendor SDKs for new platforms. You will collaborate with engineering, product, and hardware teams to build secure and reliable networking products.\nYour Impact\nDevelop and maintain secure software for Cisco networking platforms.\nWork on Linux Kernel, Yocto, embedded Linux, and open-source technologies.\nBuild security solutions involving memory protection, Post-Quantum Cryptography (PQC), and regulatory compliance.\nSupport new hardware platforms through kernel development, board bring-up, and bootloader integration.\nWork with ARM, x86, and AMD-based architectures.\nUse AI-assisted development tools for coding, debugging, and…",
+    "exp": "5+ yrs",
     "extras": [],
     "found_at": "2026-12-11T20:27:00.258242+05:30",
     "id": "4501349272",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-11",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 9,
+    "skill_ratio": 0.36,
     "skills": [
-      "C++"
+      "C++",
+      "Linux",
+      "Networking",
+      "Certificate management",
+      "Generative AI"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer - C/C++",
     "url": "https://www.linkedin.com/jobs/view/4501349272"
   },
@@ -26299,6 +26559,29 @@
     "title": "Python Backend Developer",
     "url": "https://www.linkedin.com/jobs/view/4502849842"
   },
+  "4502880072": {
+    "company": "TP ICAP",
+    "company_slug": "tp-icap",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4502880072",
+    "location": "Belfast, Northern Ireland, United Kingdom",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer (Python)",
+    "url": "https://www.linkedin.com/jobs/view/4502880072"
+  },
   "4502898867": {
     "company": "IBM",
     "company_slug": "ibm",
@@ -28284,6 +28567,120 @@
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503516156"
   },
+  "4503527482": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Introduction\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences.\nYour Role And Responsibilities\nAs an Application Developer: AWS Cloud FullStack, you will design and develop scalable, resilient, and cloud-native applications using modern technologies and methodologies. You will work…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4503527482",
+    "location": "Cebu, Central Visayas, Philippines",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Application Developer-AWS Cloud FullStack",
+    "url": "https://www.linkedin.com/jobs/view/4503527482"
+  },
+  "4503528695": {
+    "company": "Nava | Tech for Business",
+    "company_slug": "nava-technology",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Desenvolvedor(a) Back-end Java/Python Sênior\nSobre a vaga:\nA Nava está em busca de uma pessoa Desenvolvedora Back-end Java/Python Sênior para atuar no desenvolvimento e evolução de aplicações e integrações, com foco em APIs, plataformas de mensageria, jornadas conversacionais no WhatsApp e soluções em nuvem Microsoft Azure.\nBuscamos um profissional com sólida experiência em desenvolvimento back-end, visão de arquitetura, boas práticas de programação e capacidade de atuar em soluções escaláveis, seguras e de alta disponibilidade.\nModelo de trabalho:\n📍 Modelo de trabalho: Remoto\n📍 Contratação: CLT\nPrincipais responsabilidades:\nDesenvolver, manter e evoluir aplicações back-end utilizando Java, Python e seus respectivos frameworks.\nDesenvolver, documentar, consumir e integrar APIs REST.\nImplementar e evoluir jornadas conversacionais por meio do WhatsApp.\nRealizar integrações com plataformas…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Swagger / OpenAPI"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4503528695",
+    "location": "São Paulo, São Paulo, Brazil",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Desenvolvedor Backend Java/Python Senior | Integrações WhatsApp",
+    "url": "https://www.linkedin.com/jobs/view/4503528695"
+  },
+  "4503529793": {
+    "company": "Cargill",
+    "company_slug": "cargill",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4503529793",
+    "location": "São Paulo, São Paulo, Brazil",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer | Remoto",
+    "url": "https://www.linkedin.com/jobs/view/4503529793"
+  },
+  "4503541808": {
+    "company": "IBM",
+    "company_slug": "ibm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Entry level"
+    },
+    "domain": "cloud",
+    "excerpt": "Introduction\nAt IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that power digital transformation. With a culture that values innovation, growth, and continuous learning, IBM Software places you at the heart of IBM's product and technology landscape. Here, you'l have the tools and opportunities to advance your career while creating software that changes the world.\nYour Role And Responsibilities\nWe are a team of passionate engineers who love solving complex…",
+    "exp": "",
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4503541808",
+    "location": "Toronto, Ontario, Canada",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Confluent Entry Level Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503541808"
+  },
   "4503601456": {
     "company": "EduRun Group",
     "company_slug": "edurun-virtuoso-pvt-ltd",
@@ -28552,6 +28949,27 @@
     "status": "pending",
     "title": "Senior Software Engineer - Networking",
     "url": "https://www.linkedin.com/jobs/view/4503659061"
+  },
+  "4503663875": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4503663875",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-21",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Geo",
+    "url": "https://www.linkedin.com/jobs/view/4503663875"
   },
   "4503664815": {
     "company": "Google",
@@ -29541,6 +29959,27 @@
     "title": "Engineer Graphics SW kernel developer",
     "url": "https://www.linkedin.com/jobs/view/4504029816"
   },
+  "4504036860": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4504036860",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-21",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, Search Intelligence",
+    "url": "https://www.linkedin.com/jobs/view/4504036860"
+  },
   "4504046275": {
     "company": "Thomson Reuters",
     "company_slug": "thomson-reuters",
@@ -29615,6 +30054,29 @@
     "title": "Python Developer",
     "url": "https://www.linkedin.com/jobs/view/4504077675"
   },
+  "4504085619": {
+    "company": "Tarmac Technologies",
+    "company_slug": "tarmac-technologies",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4504085619",
+    "location": "Paris, Île-de-France, France",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Backend Engineer Python/Django - CDI",
+    "url": "https://www.linkedin.com/jobs/view/4504085619"
+  },
   "4504087006": {
     "company": "Coforge",
     "company_slug": "coforge-tech",
@@ -29645,6 +30107,39 @@
     "status": "below",
     "title": "Senior Software Engineer (Java Full Stack)",
     "url": "https://www.linkedin.com/jobs/view/4504087006"
+  },
+  "4504095071": {
+    "company": "Gorilla Logic",
+    "company_slug": "gorillalogic",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "- This position is open to candidates located in Colombia or Costa Rica only -\nGorilla Logic is looking for an experienced Senior Software Engineer with strong hands-on expertise in Python, AWS, backend development, and system integrations to join a fast-growing, AI-enabled technology environment.\nThe selected candidate will contribute to the development, enhancement, and integration of an existing software platform, helping accelerate customer onboarding by connecting external systems, developing scalable backend services, and implementing reliable API integrations.\nWe are looking for a highly autonomous, hands-on engineer who can navigate evolving requirements, make sound technical decisions, troubleshoot complex integration challenges, and collaborate effectively with distributed engineering teams.\nThe ideal candidate will also be comfortable leveraging AI-assisted development tools,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4504095071",
+    "location": "Colombia",
+    "posted": "2026-12-21",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Software Engineer – Python / AWS - AA, Remote: Colombia - Costa Rica, Fulltime.",
+    "url": "https://www.linkedin.com/jobs/view/4504095071"
   },
   "4504099440": {
     "company": "Google",
@@ -31804,21 +32299,30 @@
   "4505147727": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "The application window is expected to close on: 01/28/2027\nMeet the team\nAt Cisco Meraki, we build intuitive, secure technology that simplifies IT for organizations around the globe. Our Dashboard teams develop robust web applications that allow customers to manage millions of network devices seamlessly from the cloud. We are a collaborative, high-impact group that bridges the gap between complex network firmware and the user-friendly interfaces our customers rely on. We thrive on building scalable, reliable solutions and are constantly evolving our stack through new technologies, including AI-assisted development, to stay ahead of industry demands.\nYour impact\nDesign, build, and maintain high-performance web applications and backend services that power our core SD-WAN and Security features within the Meraki Dashboard. Translate complex customer needs into intuitive workflows by…",
+    "exp": "5+ yrs",
     "extras": [],
     "found_at": "2026-12-23T02:19:20.092812+05:30",
     "id": "4505147727",
     "location": "Toronto, Ontario, Canada",
     "posted": "2026-12-22",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4505147727"
   },
@@ -31903,26 +32407,65 @@
     "title": "Senior Software Engineer - Backend",
     "url": "https://www.linkedin.com/jobs/view/4505157159"
   },
+  "4505165591": {
+    "company": "Runmap Infotech Private Ltd.",
+    "company_slug": "runmapglobal",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Role - Senior Backend Developer\nExperience - 6 to 10 years\nLocation - Bengaluru\nRole Overview\nSeeking a Senior Backend Developer to design and develop secure, scalable enterprise services, APIs, integrations, and agent-enabled backend capabilities. Strong hands-on Java/Spring expertise is required, with ownership of backend engineering quality, integration, deployment, and production readiness.\nKey Responsibilities\n- Design and develop scalable services using Java and Spring Boot WebFlux.\n- Design REST APIs, microservices, MCP/MCP Server, event-driven architectures, and enterprise integrations.\n- Design PostgreSQL data models and implement secure authentication, authorization, and service-to-service integration.\n- Integrate backend services with AI Agents, enterprise applications, and data platforms, ensuring appropriate resilience and observability.\n- Own automated testing, code…",
+    "exp": "6–10 yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4505165591",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Back End Developer",
+    "url": "https://www.linkedin.com/jobs/view/4505165591"
+  },
   "4505166792": {
     "company": "Motorola Solutions",
     "company_slug": "motorolasolutions",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "identity",
+    "excerpt": "Company Overview\nAt Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\nDepartment Overview\nComputer Aided Dispatch center is an essential part of advanced group communication solutions. Dispatching is a central functionality of such a center. Dispatch and Content Logging team is responsible for creating integrated dispatch solutions. The core functionality is delivering audio communication between dispatchers and radio users in the public safety industry -…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-23T02:19:20.092812+05:30",
     "id": "4505166792",
     "location": "Cracow, Małopolskie, Poland",
     "posted": "2026-12-22",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 8,
+    "skill_ratio": 0.14,
     "skills": [
-      "C++"
+      "C++",
+      "Linux"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Back-End/Full-Stack with C++",
     "url": "https://www.linkedin.com/jobs/view/4505166792"
   },
@@ -32110,6 +32653,38 @@
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4505199209"
   },
+  "4505413110": {
+    "company": "SPD Technology",
+    "company_slug": "spdtechnology",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "About The Role\nAs a Senior Python Engineer, you will contribute to an AI-powered leasing platform that helps apartment communities automate communication with prospective residents. The AI agent handles phone calls, text messages, and emails, schedules property tours, and interacts directly with clients' property management systems.\nYour primary focus will be on backend development, CRM and property management system integrations, and production-grade web automation. You will tackle engineering challenges related to the reliability of third-party integrations, asynchronous processing, and automation across different systems.\nYou will also contribute to the development of AI-powered features and occasionally work on front-end tasks using AI-assisted development tools.\nAs a qualified expert You will\nDesign, develop, and maintain integrations with property management and CRM platforms,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "4505413110",
+    "location": "Ukraine",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Python Engineer (Django & Web Automation)",
+    "url": "https://www.linkedin.com/jobs/view/4505413110"
+  },
   "4505415366": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -32130,27 +32705,6 @@
     "status": "pending",
     "title": "Senior Software Engineer - Disrtibuted System",
     "url": "https://www.linkedin.com/jobs/view/4505415366"
-  },
-  "4505417409": {
-    "company": "Microsoft",
-    "company_slug": "microsoft",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-23T02:19:20.092812+05:30",
-    "id": "4505417409",
-    "location": "Redmond, WA",
-    "posted": "2026-12-22",
-    "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior Software Engineer",
-    "url": "https://www.linkedin.com/jobs/view/4505417409"
   },
   "4505433168": {
     "company": "NatWest Group",
@@ -36621,6 +37175,33 @@
     "title": "Sr. Software Development Engineer, Provisioning and Monitoring, Trainium Systems",
     "url": "https://www.amazon.jobs/en/jobs/10634062/sr-software-development-engineer-provisioning-and-monitoring-trainium-systems"
   },
+  "amzn-10634063": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "Have you ever wondered what it takes to build the software systems that turn a rack of AI accelerators from inert silicon into a system a customer can run workloads on? Do you want deep ownership of a service that every one of those systems depends on to boot, run, and stay healthy?\nWho are we?\nAnnapurna Labs is the part of Amazon that designs the custom silicon behind the cloud, including Trainium for AI training, Graviton CPUs, and the AWS Nitro system. Nearly every server in AWS runs hardware we designed. We build the chips, the systems, and the software that power some of the largest AI training and inference workloads in the world.\nWhat do we do?\nWe build the software that provisions, operates, updates, and monitors the servers behind AWS's largest AI training workloads, built on Trainium, Graviton, and the AWS Nitro system. We give the people who run this hardware a complete way…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10634063",
+    "location": "US, TX, Austin",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Linux"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
+    "url": "https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems"
+  },
   "amzn-10634074": {
     "company": "Amazon",
     "company_slug": "",
@@ -36662,6 +37243,63 @@
     "status": "below",
     "title": "Software Development Engineer II",
     "url": "https://www.amazon.jobs/en/jobs/10634370/software-development-engineer-ii"
+  },
+  "amzn-10634417": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "Have you ever wondered what it takes to build the software systems that turn a rack of AI accelerators from inert silicon into a system a customer can run workloads on? Do you want deep ownership of a service that every one of those systems depends on to boot, run, and stay healthy?\nWho are we?\nAnnapurna Labs is the part of Amazon that designs the custom silicon behind the cloud, including Trainium for AI training, Graviton CPUs, and the AWS Nitro system. Nearly every server in AWS runs hardware we designed. We build the chips, the systems, and the software that power some of the largest AI training and inference workloads in the world.\nWhat do we do?\nWe build the software that provisions, operates, updates, and monitors the servers behind AWS's largest AI training workloads, built on Trainium, Graviton, and the AWS Nitro system. We give the people who run this hardware a complete way…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10634417",
+    "location": "US, TX, Austin",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Linux",
+      "Network security",
+      "Certificate management"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Sr. Software Development Engineer, Server Platform Software, Trainium Systems",
+    "url": "https://www.amazon.jobs/en/jobs/10634417/sr-software-development-engineer-server-platform-software-trainium-systems"
+  },
+  "amzn-10634487": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "AWS Field Experiences (AFX) within Sales, Marketing, and Global Services (SMGS) is responsible for driving revenue, adoption, and growth from the largest and fastest growing small- and mid-market accounts to enterprise-level customers through innovative tooling that improves the efficiency of AWS Field organizations. AFX RAISE team develops and operates 1P and 3P based solutions to support the SMGS' mission and to drive positive outcomes for our internal and external customers.\nAFX RAISE is looking for a Software Development Engineer with a passion for working on cutting edge technology, who obsesses over creating bar-raising experiences for customers, and thrives in a fast paced environment. Our solutions are built on AWS services (CloudFront, API Gateway, Lambda, SQS, DynamoDB) and 3P platforms (such as Salesforce).\nIn this position you will: contribute to both backend services and…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10634487",
+    "location": "US, MA, Boston",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, AFX RAI",
+    "url": "https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai"
   },
   "amzn-10634672": {
     "company": "Amazon",
@@ -36759,6 +37397,159 @@
     "title": "Sr. Software Dev Engineer",
     "url": "https://www.amazon.jobs/en/jobs/10635086/sr-software-dev-engineer"
   },
+  "amzn-10635269": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Are you excited about making sure millions of viewers can enjoy their favorite content without interruption? The Prime Video Resilience team is looking for a Software Development Engineer II to help us ensure our services are ready to scale safely and efficiently. We sit at the core of Prime Video's resilience layer, where we identify scalability blockers, build frameworks and tools that let service teams handle massive concurrent viewership, and do it all without impacting real customers.\nYou will design and deliver solutions that enable other engineering teams to focus on business logic while your work quietly ensures their services can scale. If you enjoy solving complex systems problems, thinking about graph patterns and distributed architectures, and shipping tools that have organization-wide impact, this role will give you that opportunity.\nKey job responsibilities\n- Design and…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10635269",
+    "location": "IN, KA, Bengaluru",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Distributed systems"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience",
+    "url": "https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience"
+  },
+  "amzn-10635341": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "Do you want to help secure web services by implementing cryptography at scale? Security is the #1 concern of customers moving to the cloud and the AWS Cryptography team is dedicated to providing the security features our customers need. We enable customers to confidently move sensitive workloads to the cloud where they can benefit from strong security controls that help meet internal and external compliance requirements. Come join a creative team dedicated to keeping millions of customers’ data safe!\nThe AWS Key Management Service provides encryption and key management services with strong customer demand. We are looking for an experienced software developer with a passion for security and interest in practical cryptography to join us in building the most secure services in AWS. Our systems protect customer keys and accelerate use of cryptography in all AWS services.\nYou should have…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10635341",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Distributed systems"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Dev Engineer, Key Management Service",
+    "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service"
+  },
+  "amzn-10635427": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Alexa is the pathbreaking intelligent agent that has changed customers’ lives and made voice driven experiences a reality today. If you are passionate about innovating in the space of generative AI and are a highly-motivated, talented software engineer who wants to bring gen-AI into the lives of our youngest customers, then come join the Alexa Kids Experience team. To realize our vision of making Alexa a fun, supportive, and educational companion for kids, engineers on our team must innovate to build unique Alexa features from ground-up and solve a range of machine learning challenges across the Alexa architecture. We leverage generative AI, distributed systems, knowledge graph, and much more, to build solutions that scale to millions of devices and customers across the globe.\nIf you are holding out for an opportunity to:\n- Learn and work with gen-AI technology\n- Make a huge impact as…",
+    "exp": "2+ yrs",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10635427",
+    "location": "IN, TS, Hyderabad",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Development Engineer, Alexa Kids Experience",
+    "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience"
+  },
+  "amzn-10635999": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "Amazon's Compensation Technology team builds the tools that help managers, HR partners, leaders, employees, and external candidates understand and manage compensation across one of the world's largest workforces. We own large-scale distributed systems and AI-powered solutions that make compensation data accessible, actionable, and intuitive. Right now, we are building a new agentic experience that will give Amazonians a clearer view of their current and future compensation, while providing managers and HR partners with a more intuitive way to submit changes that help attract and retain top talent.\nWe are looking for a Software Development Engineer II to help us deliver on this vision. In this role, you will design and build features across the full software development lifecycle, work closely with product managers and engineers across the organization, and contribute to AI-driven tools…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10635999",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Development Engineer II, Amazon Compensation Technology",
+    "url": "https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology"
+  },
+  "amzn-10636036": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "There’s a universe of opportunity at Amazon.\nAt Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.\nYou’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?\nWhat’s in it for you?\nWith teams across the Amazon universe,…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10636036",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+  },
+  "amzn-10636215": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Amazon Leo's satellites communicate through links with ground, with each other, and with customers. A satellite contact is a scheduled window during which data is sent over the network. Our team builds the cloud services that sit between contact planning and execution: we turn plans into instructions, deliver plans and configuration to satellite and ground systems, and process the execution data that tells us what happened.\nAs a Senior Software Development Engineer, you will lead the design and delivery of changes that make contact execution and configuration delivery more reliable as the network scales. You will work with spacecraft and ground software teams to define interfaces, decide how systems recover from failures, and verify that changes behave as expected before and after rollout. You will write production code, lead designs across teams, and help other engineers own…",
+    "exp": "5+ yrs",
+    "extras": [],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "amzn-10636215",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer, SDN Delivery, Amazon LEO",
+    "url": "https://www.amazon.jobs/en/jobs/10636215/senior-software-development-engineer-sdn-delivery-amazon-leo"
+  },
   "ashby-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e": {
     "company": "Kong",
     "company_slug": "",
@@ -36816,6 +37607,35 @@
     "status": "match",
     "title": "Senior Software Engineer",
     "url": "https://jobs.ashbyhq.com/Lambda/56d8d1f1-d247-41b3-93e0-359160ef2ed2"
+  },
+  "ashby-lambda-71f8e821-03ca-4740-94c6-85e38b063406": {
+    "company": "Lambda",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU.\nIf you'd like to build the world's best AI cloud, join us.\n*Note: This position requires presence in our San Francisco or Bellevue office location 4 days per week; Lambda’s designated work from home day is currently Tuesday.\nAbout the Role\nLambda runs one of the largest graphics processing unit (GPU) clouds in the world, and our customers rent that capacity to train models, serve inference, and run agents on top of it. Our engineering teams build the backend services and distributed systems that turn that capacity into cloud products: APIs, control planes, schedulers,…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "ashby-lambda-71f8e821-03ca-4740-94c6-85e38b063406",
+    "location": "San Francisco Office (Fremont St); Bellevue Office (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Python",
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Engineer",
+    "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406"
   },
   "ashby-lambda-9f67b0c1-e5ff-4478-943a-f9d640bd0e1a": {
     "company": "Lambda",
@@ -37144,6 +37964,29 @@
     "status": "below",
     "title": "Power BI Developer",
     "url": "https://jobs.lever.co/jobgether/0807b87e-21f6-41bd-8c42-f9dc2826705b"
+  },
+  "lever-jobgether-089f4358-efd5-4c50-a372-09f1bd17e5ec": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Firmware Developer based in New York, NY.\nWe are looking for a Senior Firmware Developer to lead the development of secure, efficient, and reliable firmware for next-generation connected IoT devices.\nIn this role, you will design and optimize embedded software that connects edge hardware with cloud-based infrastructure.\nYou will work across the full product lifecycle, from initial hardware bring-up and system integration to manufacturing and field deployment.\nYour work will focus on low-power architectures, wireless connectivity, device security, and robust over-the-air update capabilities.\nCollaborating closely with hardware engineers, systems architects, and cloud teams, you will help deliver scalable and production-ready solutions.\nYou will also…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-089f4358-efd5-4c50-a372-09f1bd17e5ec",
+    "location": "New York, NY (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Firmware Developer",
+    "url": "https://jobs.lever.co/jobgether/089f4358-efd5-4c50-a372-09f1bd17e5ec"
   },
   "lever-jobgether-0a104bec-b402-4352-9cac-eac25a41d9b5": {
     "company": "Jobgether",
@@ -37524,6 +38367,29 @@
     "title": "Member of Technical Staff, Security",
     "url": "https://jobs.lever.co/jobgether/1ced3060-45d2-4c23-be05-82f2feb9fc66"
   },
+  "lever-jobgether-206814d2-b081-4df8-9a43-b1c0dc084fe4": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Health Curriculum Developer based in Nevada, United States.\nThe Health Curriculum Developer will design and create engaging, academically rigorous educational content for high school students across health, nutrition, and general life skills subjects. This fully remote position offers the opportunity to contribute to innovative online learning experiences that make education more accessible, inclusive, and effective for diverse student populations. Working alongside subject matter experts, instructional coaches, and production teams, the developer will create video scripts, assessments, and written learning materials that support meaningful student outcomes. The role combines subject expertise, instructional design, independent content creation, and…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-206814d2-b081-4df8-9a43-b1c0dc084fe4",
+    "location": "US (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Health Curriculum Developer",
+    "url": "https://jobs.lever.co/jobgether/206814d2-b081-4df8-9a43-b1c0dc084fe4"
+  },
   "lever-jobgether-20c51cd8-6fc2-41a5-ab47-fa5dd9b1f66c": {
     "company": "Jobgether",
     "company_slug": "",
@@ -37850,6 +38716,30 @@
     "status": "below",
     "title": "Software Engineer IV",
     "url": "https://jobs.lever.co/jobgether/415fc837-8463-4fb7-8cdb-83b764fe7bba"
+  },
+  "lever-jobgether-420a674a-d195-40ee-80ac-010bf2e2f827": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Security Software Engineer, Application Security based in New York, NY.\nThe Security Software Engineer will help build and scale application security platforms that enable engineering teams to deliver secure, reliable software.\nWorking across connected devices, mobile applications, e-commerce platforms, and APIs, you will develop tools and automation that reduce security risks throughout the software development lifecycle.\nYou will combine software engineering expertise with practical application security knowledge to improve vulnerability detection, prioritization, and remediation.\nThe role emphasizes AI-assisted development, using coding assistants and autonomous agents to accelerate security workflows while maintaining rigorous human oversight.\nYou will…",
+    "exp": "",
+    "extras": [
+      "Security hardening (STIG/FIPS)",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-420a674a-d195-40ee-80ac-010bf2e2f827",
+    "location": "New York, NY (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Security Software Engineer, Application Security",
+    "url": "https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827"
   },
   "lever-jobgether-42e5e0cc-658b-4583-8584-2a4983b3026f": {
     "company": "Jobgether",
@@ -39381,6 +40271,29 @@
     "title": "Senior Java Software Engineer",
     "url": "https://jobs.lever.co/jobgether/9f6d10fc-3c8c-4dfa-ba75-16e200684acf"
   },
+  "lever-jobgether-a1afce18-72c7-4273-ab86-79615e6c05b9": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Firmware Developer based in San Francisco Bay Area, CA.\nWe are looking for a Senior Firmware Developer to lead the development of secure, efficient, and reliable firmware for next-generation connected IoT devices.\nIn this role, you will design and optimize embedded software that connects edge hardware with cloud-based infrastructure.\nYou will work across the full product lifecycle, from initial hardware bring-up and system integration to manufacturing and field deployment.\nYour work will focus on low-power architectures, wireless connectivity, device security, and robust over-the-air update capabilities.\nCollaborating closely with hardware engineers, systems architects, and cloud teams, you will help deliver scalable and production-ready solutions.\nYou…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-a1afce18-72c7-4273-ab86-79615e6c05b9",
+    "location": "San Francisco Bay Area (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Firmware Developer",
+    "url": "https://jobs.lever.co/jobgether/a1afce18-72c7-4273-ab86-79615e6c05b9"
+  },
   "lever-jobgether-a3e45443-6d57-4af7-962f-4c5d9b126779": {
     "company": "Jobgether",
     "company_slug": "",
@@ -39521,6 +40434,29 @@
     "title": "Senior Mainframe I .Net Developer",
     "url": "https://jobs.lever.co/jobgether/aa6a8421-d861-460b-aec9-e211b1bac568"
   },
+  "lever-jobgether-aa8b6997-da1f-4178-aaa3-70302f7f7808": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Software Developer based in Virginia.\nThe Software Developer will support the development, maintenance, and modernization of complex software applications for a U.S. Department of Defense environment. This role involves designing, coding, testing, debugging, and documenting applications while ensuring reliable performance across enterprise systems. The successful candidate will contribute to both new development initiatives and the sustainment of existing applications. Working with technologies such as .NET, ASP, JavaScript, Java, and Oracle, they will help maintain critical software and infrastructure. The position also includes operating system maintenance, software evaluation, and support across the full software development lifecycle. This is a…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-aa8b6997-da1f-4178-aaa3-70302f7f7808",
+    "location": "Virginia (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Developer",
+    "url": "https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808"
+  },
   "lever-jobgether-abb75600-405b-4cde-bebf-68d69c506a52": {
     "company": "Jobgether",
     "company_slug": "",
@@ -39640,6 +40576,29 @@
     "status": "below",
     "title": "Software Engineer, Backend",
     "url": "https://jobs.lever.co/jobgether/b5cdc093-6435-4936-ae8f-b2adfc8c61dd"
+  },
+  "lever-jobgether-b67b7057-5f31-4707-89b9-a39aee683762": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Palantir Foundry/Vantage Developer based in the United States.\nWe are seeking an experienced Palantir Foundry/Vantage Developer to support a federal program focused on transforming data into actionable mission insights. In this role, you will contribute to the full data-to-decision lifecycle, from backend data engineering and system integration to application development and automation. You will design, build, test, deploy, and maintain secure, scalable solutions that help stakeholders integrate information and streamline operational workflows. Working alongside program leadership, technical teams, data owners, and end users, you will translate complex requirements into practical technology solutions. You will also support the migration of existing…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-b67b7057-5f31-4707-89b9-a39aee683762",
+    "location": "US (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Palantir Foundry/Vantage Developer",
+    "url": "https://jobs.lever.co/jobgether/b67b7057-5f31-4707-89b9-a39aee683762"
   },
   "lever-jobgether-b696602b-edb6-4cb7-98e4-e669fc52ca23": {
     "company": "Jobgether",
@@ -39876,6 +40835,29 @@
     "title": "Senior Software Developer, Search",
     "url": "https://jobs.lever.co/jobgether/bd1ea402-2142-4481-936a-bf535ff5128a"
   },
+  "lever-jobgether-be170aa8-bd79-4377-9006-0e06feb2eb94": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Firmware Developer based in Chicago, IL.\nWe are looking for a Senior Firmware Developer to lead the development of secure, efficient, and reliable firmware for next-generation connected IoT devices.\nIn this role, you will design and optimize embedded software that connects edge hardware with cloud-based infrastructure.\nYou will work across the full product lifecycle, from initial hardware bring-up and system integration to manufacturing and field deployment.\nYour work will focus on low-power architectures, wireless connectivity, device security, and robust over-the-air update capabilities.\nCollaborating closely with hardware engineers, systems architects, and cloud teams, you will help deliver scalable and production-ready solutions.\nYou will also…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-be170aa8-bd79-4377-9006-0e06feb2eb94",
+    "location": "Chicago (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Firmware Developer",
+    "url": "https://jobs.lever.co/jobgether/be170aa8-bd79-4377-9006-0e06feb2eb94"
+  },
   "lever-jobgether-be545900-b8fc-4423-9503-ded5c9b82167": {
     "company": "Jobgether",
     "company_slug": "",
@@ -39972,6 +40954,53 @@
     "title": "Senior Software Engineer, Design Systems",
     "url": "https://jobs.lever.co/jobgether/c62ebe29-7927-4a5e-b0a1-0556c8ad4f84"
   },
+  "lever-jobgether-c6ecaabd-5bde-4838-8f36-5bdb06ae4431": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a React Web Application Developer based in Colorado, United States.\nThe React Web Application Developer will contribute to the design, development, and maintenance of modern full-stack web applications supporting critical wildland fire management operations. This remote opportunity offers the chance to build impactful technology solutions used by federal, state, and local organizations. Working within a collaborative development team, the developer will contribute across the application stack, from responsive user interfaces and backend services to databases, APIs, and geospatial integrations. The role involves leveraging React, TypeScript, Node.js, and modern development tools to deliver reliable, accessible, and scalable applications. The successful candidate…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-c6ecaabd-5bde-4838-8f36-5bdb06ae4431",
+    "location": "Colorado (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "React Web Application Developer",
+    "url": "https://jobs.lever.co/jobgether/c6ecaabd-5bde-4838-8f36-5bdb06ae4431"
+  },
+  "lever-jobgether-c713f727-019a-4733-b607-81a819138fc2": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an IBM webMethods Integration Developer based in San Francisco Bay Area, CA.\nThe IBM webMethods Integration Developer will contribute to a major enterprise modernization initiative focused on transforming complex legacy tax processing systems. This role involves designing, developing, and maintaining integration solutions that enable secure and reliable communication across applications, cloud services, and enterprise platforms. You will work with architects, business analysts, and technical teams to build scalable interfaces and streamline critical data exchanges. The position combines hands-on development with troubleshooting, performance optimization, and deployment support across multiple environments. You will also help strengthen integration security,…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-c713f727-019a-4733-b607-81a819138fc2",
+    "location": "San Francisco Bay Area (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "IBM webMethods Integration Developer",
+    "url": "https://jobs.lever.co/jobgether/c713f727-019a-4733-b607-81a819138fc2"
+  },
   "lever-jobgether-c7d8bef6-0ed2-4ce5-858e-221249bf9434": {
     "company": "Jobgether",
     "company_slug": "",
@@ -40021,6 +41050,30 @@
     "status": "below",
     "title": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
     "url": "https://jobs.lever.co/jobgether/c8fa83db-5c1c-4271-932d-b9aa8546ce7e"
+  },
+  "lever-jobgether-cc9f3d2e-4ed6-4c0d-a101-700d090abf26": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an IBM webMethods Integration Developer based in New York, NY.\nThe IBM webMethods Integration Developer will contribute to a major enterprise modernization initiative focused on transforming complex legacy tax processing systems. This role involves designing, developing, and maintaining integration solutions that enable secure and reliable communication across applications, cloud services, and enterprise platforms. You will work with architects, business analysts, and technical teams to build scalable interfaces and streamline critical data exchanges. The position combines hands-on development with troubleshooting, performance optimization, and deployment support across multiple environments. You will also help strengthen integration security, improve…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-cc9f3d2e-4ed6-4c0d-a101-700d090abf26",
+    "location": "New York, NY (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "IBM webMethods Integration Developer",
+    "url": "https://jobs.lever.co/jobgether/cc9f3d2e-4ed6-4c0d-a101-700d090abf26"
   },
   "lever-jobgether-cd0a2996-6500-464b-b186-047336e14777": {
     "company": "Jobgether",
@@ -40304,6 +41357,31 @@
     "title": "Senior Full-Stack Developer (.NET, Angular)",
     "url": "https://jobs.lever.co/jobgether/ee1d2e66-cbb6-4ece-b931-0a42224734ba"
   },
+  "lever-jobgether-ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer, AI Platform and Infrastructure based in United States.\nWe are looking for an experienced Senior Software Engineer to build, operate, and scale the infrastructure powering advanced AI capabilities. This role sits at the intersection of applied AI, backend engineering, and cloud infrastructure, with a strong focus on production-ready LLM systems. You will develop reliable document processing pipelines, maintain AI agent services, and integrate leading language models into scalable applications. Working closely with the core engineering team, you will take ownership of critical infrastructure and platform reliability. This is an opportunity to make a direct impact on AI performance, security, and operational efficiency in a fast-growing…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc",
+    "location": "US (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer, AI Platform and Infrastructure",
+    "url": "https://jobs.lever.co/jobgether/ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc"
+  },
   "lever-jobgether-f06939f0-0aeb-4991-b0f3-077d9165cee8": {
     "company": "Jobgether",
     "company_slug": "",
@@ -40418,6 +41496,30 @@
     "status": "below",
     "title": "Expert Systems Engineer (Robotic Process Automation)",
     "url": "https://jobs.lever.co/jobgether/f40fcbe3-7e27-4371-9992-d9fccf212ceb"
+  },
+  "lever-jobgether-f44a4043-ec2a-4d68-8431-b4926f5f8b63": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an IBM webMethods Integration Developer based in Chicago, IL.\nThe IBM webMethods Integration Developer will contribute to a major enterprise modernization initiative focused on transforming complex legacy tax processing systems. This role involves designing, developing, and maintaining integration solutions that enable secure and reliable communication across applications, cloud services, and enterprise platforms. You will work with architects, business analysts, and technical teams to build scalable interfaces and streamline critical data exchanges. The position combines hands-on development with troubleshooting, performance optimization, and deployment support across multiple environments. You will also help strengthen integration security, improve…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "lever-jobgether-f44a4043-ec2a-4d68-8431-b4926f5f8b63",
+    "location": "Chicago (Remote)",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "IBM webMethods Integration Developer",
+    "url": "https://jobs.lever.co/jobgether/f44a4043-ec2a-4d68-8431-b4926f5f8b63"
   },
   "lever-jobgether-f50a568f-d776-4e09-a6cc-730d82d231f1": {
     "company": "Jobgether",
@@ -41187,6 +42289,30 @@
     "status": "below",
     "title": "Software Engineer",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805"
+  },
+  "wd-salesforce-JR373274": {
+    "company": "Salesforce",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "identity",
+    "excerpt": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\nJob Category\nSoftware Engineering\nJob Details\nAbout Salesforce\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\nWhat you'll Be Doing\nDevelop application code through the use of…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Unit testing (GTest/Pytest)"
+    ],
+    "found_at": "2026-12-23T07:18:15.431174+05:30",
+    "id": "wd-salesforce-JR373274",
+    "location": "California - San Francisco; Washington - Seattle; Washington - Bellevue",
+    "posted": "2026-12-22",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Engineer SMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274"
   },
   "wd-salesforce-JR373283": {
     "company": "Salesforce",

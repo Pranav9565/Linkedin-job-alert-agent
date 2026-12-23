@@ -805,6 +805,13 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management (FedRamp)"
   },
+  "4467983778": {
+    "company": "Cisco",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineercorcpacketslowpathl2l3protocolsbangalore7to10years|bengaluru",
+    "title": "Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 7 + to 10 years"
+  },
   "4468179285": {
     "company": "Oracle",
     "first_seen": "2026-12-19",
@@ -1712,6 +1719,15 @@
     "key": "microsoft|seniorsoftwareengineerfoundryiqcoreai|redmond",
     "title": "Senior Software Engineer, Foundry IQ - CoreAI"
   },
+  "4488892176": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-23",
+    "key": "motorolasolu|cseniorsoftwareengineerforsilentsentinel|cracow",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "C++ Senior Software Engineer for Silent Sentinel"
+  },
   "4489440998": {
     "company": "Cisco",
     "first_seen": "2026-12-23",
@@ -1782,6 +1798,15 @@
     "source": "skill search",
     "title": "Senior Backend Engineer - Identity"
   },
+  "4491641238": {
+    "company": "IBM",
+    "first_seen": "2026-12-23",
+    "key": "ibm|softwareengineercloudcomputerplatformconfluent|hursley",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer - Cloud Computer Platform Confluent"
+  },
   "4491693120": {
     "company": "Vanta",
     "first_seen": "2026-12-18",
@@ -1790,6 +1815,15 @@
     "skill_ratio": 0.0,
     "source": "skill search",
     "title": "Senior Software Engineer, Identity"
+  },
+  "4491709786": {
+    "company": "BairesDev",
+    "first_seen": "2026-12-23",
+    "key": "bairesdev|seniorbackendsoftwareengineerpythontrabajoremotoref310725|uruguay",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Backend Software Engineer – Python - Trabajo Remoto | REF#310725"
   },
   "4491719063": {
     "company": "BairesDev",
@@ -1915,6 +1949,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Developer Tools for Cloud"
   },
+  "4492468625": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineerccsdkl2l3protocolsdataplane48years|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Software Engineer | C/C++, SDK, L2/L3 Protocols, Data Plane | 4-8 years"
+  },
   "4492553441": {
     "company": "NVIDIA",
     "first_seen": "2026-12-18",
@@ -1941,6 +1984,24 @@
     "skill_ratio": 0.36,
     "source": "skill search",
     "title": "Software Developer - Storage and Virtualization"
+  },
+  "4492738169": {
+    "company": "Netwrix Corporation",
+    "first_seen": "2026-12-23",
+    "key": "netwrixcorpo|seniorbackendengineer1secureplatform|pune",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Backend Engineer — 1Secure Platform"
+  },
+  "4492779712": {
+    "company": "Aurecon",
+    "first_seen": "2026-12-23",
+    "key": "aurecon|systemsengineercybersecurity|melbourne",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Systems Engineer - Cyber Security"
   },
   "4492923348": {
     "company": "ICEYE",
@@ -2065,6 +2126,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III - Java, React, Cloud"
+  },
+  "4494839324": {
+    "company": "IBM",
+    "first_seen": "2026-12-23",
+    "key": "ibm|softwaredeveloper|bengaluru",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Developer"
   },
   "4494925448": {
     "company": "Everpure",
@@ -2423,6 +2493,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer - Confluent, Product Security Access Management"
   },
+  "4499150554": {
+    "company": "Kelag Energie",
+    "first_seen": "2026-12-23",
+    "key": "kelagenergie|systemengineernetworksecurityallgenders|klagenfurt",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "System Engineer Network & Security (all genders)"
+  },
   "4499313947": {
     "company": "Dell Technologies",
     "first_seen": "2026-12-09",
@@ -2560,6 +2639,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer, Kong Identity"
   },
+  "4500129603": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-23",
+    "key": "epamsystems|fullstackpythonsoftwareengineer|greece",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Full Stack Python Software Engineer"
+  },
   "4500135828": {
     "company": "Nutanix",
     "first_seen": "2026-12-18",
@@ -2568,6 +2656,15 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "MTS 2 (Golang Development | Linux, gRPC & Distributed Systems+ Infra/System side)"
+  },
+  "4500140423": {
+    "company": "Tata Consultancy Services",
+    "first_seen": "2026-12-23",
+    "key": "tataconsulta|seniorforgerockiamjavadeveloper|toronto",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior ForgeRock IAM / Java Developer"
   },
   "4500143553": {
     "company": "Google",
@@ -2841,6 +2938,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Development Engineer, AWS Simple Storage Service, S3"
+  },
+  "4501349272": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwareengineercc|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer - C/C++"
   },
   "4501355156": {
     "company": "Cisco",
@@ -3514,6 +3620,33 @@
     "source": "skill search",
     "title": "Senior Systems/Software Engineer – Storage with C++ Expertise"
   },
+  "4503527482": {
+    "company": "IBM",
+    "first_seen": "2026-12-23",
+    "key": "ibm|applicationdeveloperawscloudfullstack|cebu",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "4503528695": {
+    "company": "Nava | Tech for Business",
+    "first_seen": "2026-12-23",
+    "key": "navatechforb|desenvolvedorbackendjavapythonseniorintegraeswhatsapp|sopaulo",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Desenvolvedor Backend Java/Python Senior | Integrações WhatsApp"
+  },
+  "4503541808": {
+    "company": "IBM",
+    "first_seen": "2026-12-23",
+    "key": "ibm|confluententrylevelsoftwareengineer|toronto",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Confluent Entry Level Software Engineer"
+  },
   "4503616538": {
     "company": "Trinity Mobile App Lab Pvt. Ltd.",
     "first_seen": "2026-12-21",
@@ -3673,6 +3806,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer (Java Full Stack)"
+  },
+  "4504095071": {
+    "company": "Gorilla Logic",
+    "first_seen": "2026-12-23",
+    "key": "gorillalogic|seniorsoftwareengineerpythonawsaaremotecolombiacostaricafulltime|colombia",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer – Python / AWS - AA, Remote: Colombia - Costa Rica, Fulltime."
   },
   "4504099440": {
     "company": "Google",
@@ -3972,6 +4114,15 @@
     "source": "skill search",
     "title": "System Engineer L2 - Linux Systems & Storage"
   },
+  "4505147727": {
+    "company": "Cisco",
+    "first_seen": "2026-12-23",
+    "key": "cisco|softwaredeveloper|toronto",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Developer"
+  },
   "4505149347": {
     "company": "Motorola Solutions",
     "first_seen": "2026-12-23",
@@ -3989,6 +4140,24 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer, Hybrid, Milpitas, CA"
+  },
+  "4505165591": {
+    "company": "Runmap Infotech Private Ltd.",
+    "first_seen": "2026-12-23",
+    "key": "runmapinfote|backenddeveloper|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Back End Developer"
+  },
+  "4505166792": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-23",
+    "key": "motorolasolu|backendfullstackwithc|cracow",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Back-End/Full-Stack with C++"
   },
   "4505181310": {
     "company": "JPMorganChase",
@@ -4016,6 +4185,22 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer, Content Experience - (Python, React) - Splunk"
+  },
+  "4505413110": {
+    "company": "SPD Technology",
+    "first_seen": "2026-12-23",
+    "key": "spdtechnolog|seniorpythonengineerdjangowebautomation|ukraine",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Python Engineer (Django & Web Automation)"
+  },
+  "4505417409": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-23",
+    "key": "microsoft|seniorsoftwareengineer|redmond",
+    "title": "Senior Software Engineer"
   },
   "4505444013": {
     "company": "Cisco",
@@ -5732,6 +5917,15 @@
     "source": "careers site",
     "title": "Sr. Software Development Engineer, Provisioning and Monitoring, Trainium Systems"
   },
+  "amzn-10634063": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineerserverplatformsoftwaretrainiumsystems|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Server Platform Software, Trainium Systems"
+  },
   "amzn-10634074": {
     "company": "Amazon",
     "first_seen": "2026-12-22",
@@ -5749,6 +5943,24 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Software Development Engineer II"
+  },
+  "amzn-10634417": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|srsoftwaredevelopmentengineerserverplatformsoftwaretrainiumsystems|us",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Sr. Software Development Engineer, Server Platform Software, Trainium Systems"
+  },
+  "amzn-10634487": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineerafxrai|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, AFX RAI"
   },
   "amzn-10634672": {
     "company": "Amazon",
@@ -5786,6 +5998,60 @@
     "source": "careers site",
     "title": "Sr. Software Dev Engineer"
   },
+  "amzn-10635269": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineeriiprimevideoresilienceprimevideoappexperience|in",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience"
+  },
+  "amzn-10635341": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevengineerkeymanagementservice|us",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Dev Engineer, Key Management Service"
+  },
+  "amzn-10635427": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineeralexakidsexperience|in",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "careers site",
+    "title": "Software Development Engineer, Alexa Kids Experience"
+  },
+  "amzn-10635999": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineeriiamazoncompensationtechnology|us",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Amazon Compensation Technology"
+  },
+  "amzn-10636036": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|softwaredevelopmentengineerawsdataservicesearlycareer2027us|us",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)"
+  },
+  "amzn-10636215": {
+    "company": "Amazon",
+    "first_seen": "2026-12-23",
+    "key": "amazon|seniorsoftwaredevelopmentengineersdndeliveryamazonleo|us",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, SDN Delivery, Amazon LEO"
+  },
   "ashby-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e": {
     "company": "Kong",
     "first_seen": "2026-12-20",
@@ -5803,6 +6069,15 @@
     "skill_ratio": 0.21,
     "source": "careers site",
     "title": "Senior Software Engineer"
+  },
+  "ashby-lambda-71f8e821-03ca-4740-94c6-85e38b063406": {
+    "company": "Lambda",
+    "first_seen": "2026-12-23",
+    "key": "lambda|softwareengineer|sanfranciscoofficefremontst",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "careers site",
+    "title": "Software Engineer"
   },
   "ashby-lambda-9f67b0c1-e5ff-4478-943a-f9d640bd0e1a": {
     "company": "Lambda",
@@ -5927,6 +6202,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Power BI Developer"
+  },
+  "lever-jobgether-089f4358-efd5-4c50-a372-09f1bd17e5ec": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|srfirmwaredeveloper|newyork",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr. Firmware Developer"
   },
   "lever-jobgether-0a104bec-b402-4352-9cac-eac25a41d9b5": {
     "company": "Jobgether",
@@ -6072,6 +6356,15 @@
     "source": "careers site",
     "title": "Member of Technical Staff, Security"
   },
+  "lever-jobgether-206814d2-b081-4df8-9a43-b1c0dc084fe4": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|healthcurriculumdeveloper|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Health Curriculum Developer"
+  },
   "lever-jobgether-20c51cd8-6fc2-41a5-ab47-fa5dd9b1f66c": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6197,6 +6490,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Software Engineer IV"
+  },
+  "lever-jobgether-420a674a-d195-40ee-80ac-010bf2e2f827": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|securitysoftwareengineerapplicationsecurity|newyork",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Security Software Engineer, Application Security"
   },
   "lever-jobgether-42e5e0cc-658b-4583-8584-2a4983b3026f": {
     "company": "Jobgether",
@@ -6774,6 +7076,15 @@
     "source": "careers site",
     "title": "Senior Java Software Engineer"
   },
+  "lever-jobgether-a1afce18-72c7-4273-ab86-79615e6c05b9": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|srfirmwaredeveloper|sanfranciscobayremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr. Firmware Developer"
+  },
   "lever-jobgether-a3e45443-6d57-4af7-962f-4c5d9b126779": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6828,6 +7139,15 @@
     "source": "careers site",
     "title": "Senior Mainframe I .Net Developer"
   },
+  "lever-jobgether-aa8b6997-da1f-4178-aaa3-70302f7f7808": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|softwaredeveloper|virginiaremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Developer"
+  },
   "lever-jobgether-abb75600-405b-4cde-bebf-68d69c506a52": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6872,6 +7192,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Software Engineer, Backend"
+  },
+  "lever-jobgether-b67b7057-5f31-4707-89b9-a39aee683762": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|palantirfoundryvantagedeveloper|usremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Palantir Foundry/Vantage Developer"
   },
   "lever-jobgether-b696602b-edb6-4cb7-98e4-e669fc52ca23": {
     "company": "Jobgether",
@@ -6963,6 +7292,15 @@
     "source": "careers site",
     "title": "Senior Software Developer, Search"
   },
+  "lever-jobgether-be170aa8-bd79-4377-9006-0e06feb2eb94": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|srfirmwaredeveloper|chicagoremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Sr. Firmware Developer"
+  },
   "lever-jobgether-be545900-b8fc-4423-9503-ded5c9b82167": {
     "company": "Jobgether",
     "first_seen": "2026-12-19",
@@ -6999,6 +7337,24 @@
     "source": "careers site",
     "title": "Senior Software Engineer, Design Systems"
   },
+  "lever-jobgether-c6ecaabd-5bde-4838-8f36-5bdb06ae4431": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|reactwebapplicationdeveloper|coloradoremote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "React Web Application Developer"
+  },
+  "lever-jobgether-c713f727-019a-4733-b607-81a819138fc2": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|ibmwebmethodsintegrationdeveloper|sanfranciscobayremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "IBM webMethods Integration Developer"
+  },
   "lever-jobgether-c7d8bef6-0ed2-4ce5-858e-221249bf9434": {
     "company": "Jobgether",
     "first_seen": "2026-12-22",
@@ -7016,6 +7372,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)"
+  },
+  "lever-jobgether-cc9f3d2e-4ed6-4c0d-a101-700d090abf26": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|ibmwebmethodsintegrationdeveloper|newyork",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "IBM webMethods Integration Developer"
   },
   "lever-jobgether-cd0a2996-6500-464b-b186-047336e14777": {
     "company": "Jobgether",
@@ -7125,6 +7490,15 @@
     "source": "careers site",
     "title": "Senior Full-Stack Developer (.NET, Angular)"
   },
+  "lever-jobgether-ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|seniorsoftwareengineeraiplatformandinfrastructure|usremote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Engineer, AI Platform and Infrastructure"
+  },
   "lever-jobgether-f06939f0-0aeb-4991-b0f3-077d9165cee8": {
     "company": "Jobgether",
     "first_seen": "2026-12-22",
@@ -7169,6 +7543,15 @@
     "skill_ratio": 0.0,
     "source": "careers site",
     "title": "Expert Systems Engineer (Robotic Process Automation)"
+  },
+  "lever-jobgether-f44a4043-ec2a-4d68-8431-b4926f5f8b63": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-23",
+    "key": "jobgether|ibmwebmethodsintegrationdeveloper|chicagoremote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "IBM webMethods Integration Developer"
   },
   "lever-jobgether-f50a568f-d776-4e09-a6cc-730d82d231f1": {
     "company": "Jobgether",
@@ -7504,6 +7887,15 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Engineer"
+  },
+  "wd-salesforce-JR373274": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-23",
+    "key": "salesforce|softwareengineersmts|californiasanfrancisco",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Engineer SMTS"
   },
   "wd-salesforce-JR373283": {
     "company": "Salesforce",
