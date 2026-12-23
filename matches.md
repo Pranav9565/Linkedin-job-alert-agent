@@ -2,6 +2,86 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-24 03:06 IST — 12 new matches
+
+### New matches
+- **Senior Juju Software Engineer (Go)** — Canonical (Dubai, Dubai, United Arab Emirates) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489639315 · posted 6 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior Software Engineer - Storage Control Plane** — Lambda (San Francisco, CA) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4450470044 · posted 1 day ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, Networking, domain: storage
+- **Senior Software Engineer - MAAS** — Canonical (Dar es-Salaam, Dar es Salaam, Tanzania) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489643160 · posted 5 hours ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Senior Software Developer (Java, network programming)** — LSEG (Cluj-Napoca, Cluj, Romania) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4416541542 · posted 6 hours ago
+  Why it fits: C++, Go, Python, Linux, Networking, domain: infrastructure
+- **Senior Software Developer (Java, network programming)** — LSEG (Bucharest, Bucharest, Romania) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4416537755 · posted 6 hours ago
+  Why it fits: C++, Go, Python, Linux, Networking, domain: infrastructure
+- **Software Engineer- Embedded Developer- C/C++** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4458781599
+  Why it fits: C++, Linux, Networking, Network security, Certificate management, domain: security
+- **Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 5 to 7 years** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4467970882
+  Why it fits: C++, Python, Networking, Certificate management, Generative AI, domain: platform
+- **Senior Software Engineer, Infrastructure Engineering** — Reddit, Inc. (Chicago, IL) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4484789908
+  Why it fits: C++, Go, Python, REST APIs, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer, Infrastructure Engineering** — Reddit, Inc. (Austin, TX) · score 10/10 · skills 6/14 (43%) · via skill search
+  https://www.linkedin.com/jobs/view/4484905376
+  Why it fits: C++, Go, Python, REST APIs, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Developer (C++)** — Autodesk (Toronto, Ontario, Canada) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4499782096 · posted 3 days ago
+  Why it fits: C++, Python, REST APIs, Distributed systems, Disaster recovery, Networking, domain: platform
+- **Senior Software Engineer - Recover Team, Platform Security** — Salesforce (Tel Aviv-Yafo, Tel Aviv District, Israel) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4505409697 · posted 22 hours ago
+  Why it fits: C++, Python, Distributed systems, domain: platform
+- **Software Engineer - Cloud Computer Platform Confluent** — IBM (Edinburgh, Scotland, United Kingdom) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4491633462
+  Why it fits: Go, Distributed systems, Networking, domain: cloud
+
+### Below threshold
+- SOFTWARE ENGINEER Pleno C# — Jobgether (Brazil) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504666296
+- Software Engineer (f/m/d) Kernel development (Storage, RDMA) — IONOS Group (Berlin, Berlin, Germany) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505442362
+- Software Engineer SMTS — Salesforce (Seattle, WA) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505610804
+- (Senior) Kotlin / Java Software Engineer - Banking Platform (m/f/x) — Scalable Capital (Berlin, Berlin, Germany) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4483551360
+- Senior C++ Developer (Linux) — Luxoft (Bucharest, Romania) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4492953225
+- Senior C++ Software Engineer – Real Time Trading — Wolverine Trading (Chicago, IL) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4487953186
+- Realtime Platform Software Engineer — VIAVI Solutions (Bengaluru East, Karnataka, India) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4498715496
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Atto Trading careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Sentry careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scality careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- SumUp careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Crusoe careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Jobgether careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Lambda careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Kong careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scaleway careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cerebras careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- MongoDB careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Canonical careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Zscaler careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Snowflake careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Workato careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Perplexity careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- 17 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): MongoDB (India), Perplexity (Remote), Scaleway (India), Hitachi Vantara (Remote), Cerebras (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 896 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 21 of 170 slots (43 picked this run): Atto Trading, Commvault, DDN, Datadog, Dell, Everpure, Fortinet, Invision AI, LSEG, Nutanix, Perplexity, Scality, SentinelOne, SumUp, Workato, skill search · LinkedIn requests: 42 ok, 11 refused · Careers sites read (jobs in look-back): Salesforce 5 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-23 19:54 IST — 11 new matches
 
 ### New matches

@@ -180,6 +180,24 @@
     "source": "watched company",
     "title": "C++ Software Engineer – SDK System & Performance"
   },
+  "4416537755": {
+    "company": "LSEG",
+    "first_seen": "2026-12-24",
+    "key": "lseg|seniorsoftwaredeveloperjavanetworkprogramming|bucharest",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Developer (Java, network programming)"
+  },
+  "4416541542": {
+    "company": "LSEG",
+    "first_seen": "2026-12-24",
+    "key": "lseg|seniorsoftwaredeveloperjavanetworkprogramming|clujnapoca",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Developer (Java, network programming)"
+  },
   "4418870315": {
     "company": "NVIDIA",
     "dropped": "asks for 12+ yrs (I have ~6)",
@@ -502,6 +520,15 @@
     "source": "watched company",
     "title": "Senior Full Stack Developer (Go + React.js)"
   },
+  "4450470044": {
+    "company": "Lambda",
+    "first_seen": "2026-12-24",
+    "key": "lambda|seniorsoftwareengineerstoragecontrolplane|sanfrancisco",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Storage Control Plane"
+  },
   "4450470158": {
     "company": "Oracle",
     "first_seen": "2026-12-20",
@@ -633,6 +660,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Platform Software Engineer (OCI - Developer Platform)"
+  },
+  "4458781599": {
+    "company": "Cisco",
+    "first_seen": "2026-12-24",
+    "key": "cisco|softwareengineerembeddeddevelopercc|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer- Embedded Developer- C/C++"
   },
   "4458907228": {
     "company": "NVIDIA",
@@ -843,6 +879,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Senior Software Engineer, Identity & Access Management (FedRamp)"
+  },
+  "4467970882": {
+    "company": "Cisco",
+    "first_seen": "2026-12-24",
+    "key": "cisco|softwareengineercorcpacketslowpathl2l3protocolsbangalore5to7years|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer | C or C++, Packet/Slow Path , L2& L3 Protocols | Bangalore | 5 to 7 years"
   },
   "4467983778": {
     "company": "Cisco",
@@ -1337,6 +1382,15 @@
     "key": "marvelltechn|networkplatformdevelopmentengineerphyswitchsainossdkl1l2developmentclinuxkernelmacsecserdes|bengaluru",
     "title": "Network Platform Development Engineer (PHY, Switch, SAI, NOS/SDK, L1/L2 Development, C, Linux Kernel, MACsec, SerDes)"
   },
+  "4483551360": {
+    "company": "Scalable Capital",
+    "first_seen": "2026-12-24",
+    "key": "scalablecapi|seniorkotlinjavasoftwareengineerbankingplatformmfx|berlin",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "(Senior) Kotlin / Java Software Engineer - Banking Platform (m/f/x)"
+  },
   "4483624725": {
     "company": "Teradata",
     "first_seen": "2026-12-19",
@@ -1429,6 +1483,15 @@
     "source": "skill search",
     "title": "Software Engineer C++ - Trading Platform"
   },
+  "4484789908": {
+    "company": "Reddit, Inc.",
+    "first_seen": "2026-12-24",
+    "key": "redditinc|seniorsoftwareengineerinfrastructureengineering|chicago",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Infrastructure Engineering"
+  },
   "4484834464": {
     "company": "Everpure",
     "first_seen": "2026-12-18",
@@ -1437,6 +1500,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Member of Technical Staff, Portworx - Backend (Go, Kubernetes)"
+  },
+  "4484905376": {
+    "company": "Reddit, Inc.",
+    "first_seen": "2026-12-24",
+    "key": "redditinc|seniorsoftwareengineerinfrastructureengineering|austin",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Infrastructure Engineering"
   },
   "4485802997": {
     "company": "IBM",
@@ -1703,6 +1775,15 @@
     "source": "watched company",
     "title": "Embedded Linux Senior Software Engineer - Optimisation"
   },
+  "4487953186": {
+    "company": "Wolverine Trading",
+    "first_seen": "2026-12-24",
+    "key": "wolverinetra|seniorcsoftwareengineerrealtimetrading|chicago",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior C++ Software Engineer – Real Time Trading"
+  },
   "4488130550": {
     "company": "Valtech",
     "first_seen": "2026-12-20",
@@ -1830,6 +1911,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - Python/Golang - Kubernetes"
   },
+  "4489639315": {
+    "company": "Canonical",
+    "first_seen": "2026-12-24",
+    "key": "canonical|seniorjujusoftwareengineergo|dubai",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
   "4489640471": {
     "company": "Canonical",
     "first_seen": "2026-12-23",
@@ -1838,6 +1928,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer - Python/MongoDB"
+  },
+  "4489643160": {
+    "company": "Canonical",
+    "first_seen": "2026-12-24",
+    "key": "canonical|seniorsoftwareengineermaas|daressalaam",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - MAAS"
   },
   "4489645114": {
     "company": "Canonical",
@@ -1917,6 +2016,15 @@
     "skill_ratio": 0.07,
     "source": "skill search",
     "title": "Senior Backend Engineer - Identity"
+  },
+  "4491633462": {
+    "company": "IBM",
+    "first_seen": "2026-12-24",
+    "key": "ibm|softwareengineercloudcomputerplatformconfluent|edinburgh",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Software Engineer - Cloud Computer Platform Confluent"
   },
   "4491641238": {
     "company": "IBM",
@@ -2131,6 +2239,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer"
+  },
+  "4492953225": {
+    "company": "Luxoft",
+    "first_seen": "2026-12-24",
+    "key": "luxoft|seniorcdeveloperlinux|bucharest",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior C++ Developer (Linux)"
   },
   "4493274444": {
     "company": "Cisco",
@@ -2638,6 +2755,22 @@
     "source": "watched company",
     "title": "Software Engineer III, Infrastructure, Google Distributed Cloud"
   },
+  "4498713872": {
+    "company": "JPMorganChase",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|softwareengineeriiiawsjavaangularreactcamunda|hyderabad",
+    "title": "Software Engineer III - AWS, Java, Angular/React, Camunda"
+  },
+  "4498715496": {
+    "company": "VIAVI Solutions",
+    "first_seen": "2026-12-24",
+    "key": "viavisolutio|realtimeplatformsoftwareengineer|bengalurueast",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Realtime Platform Software Engineer"
+  },
   "4498770189": {
     "company": "IBM",
     "first_seen": "2026-12-19",
@@ -2757,6 +2890,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Senior Software Engineer, Agentic Platform"
+  },
+  "4499782096": {
+    "company": "Autodesk",
+    "first_seen": "2026-12-24",
+    "key": "autodesk|seniorsoftwaredeveloperc|toronto",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Senior Software Developer (C++)"
   },
   "4499795580": {
     "company": "Autodesk",
@@ -3110,6 +3252,13 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Software Engineer (Networking protocols, Broadband Network Gateway (BNG), Linux, Pipeline Debugging | 4-9 years | Bangalore)"
+  },
+  "4501371693": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-24",
+    "key": "microsoft|seniorsoftwareengineerm365networkingteam|suzhou",
+    "title": "Senior Software Engineer--M365 Networking Team"
   },
   "4501372736": {
     "company": "STACKIT",
@@ -4320,6 +4469,15 @@
     "source": "watched company",
     "title": "SOFTWARE ENGINEER Pleno C# com React."
   },
+  "4504666296": {
+    "company": "Jobgether",
+    "first_seen": "2026-12-24",
+    "key": "jobgether|softwareengineerplenoc|brazil",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "SOFTWARE ENGINEER Pleno C#"
+  },
   "4504677105": {
     "company": "Jobgether",
     "first_seen": "2026-12-23",
@@ -4437,6 +4595,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Content Experience - (Python, React) - Splunk"
   },
+  "4505409697": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-24",
+    "key": "salesforce|seniorsoftwareengineerrecoverteamplatformsecurity|telavivyafo",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Recover Team, Platform Security"
+  },
   "4505413110": {
     "company": "SPD Technology",
     "first_seen": "2026-12-23",
@@ -4478,6 +4645,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer (Nutanix Cloud Database Service)"
   },
+  "4505442362": {
+    "company": "IONOS Group",
+    "first_seen": "2026-12-24",
+    "key": "ionosgroup|softwareengineerfmdkerneldevelopmentstoragerdma|berlin",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Software Engineer (f/m/d) Kernel development (Storage, RDMA)"
+  },
   "4505444013": {
     "company": "Cisco",
     "first_seen": "2026-12-23",
@@ -4495,6 +4671,15 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Development Engineer, Alexa Kids Experience"
+  },
+  "4505610804": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-24",
+    "key": "salesforce|softwareengineersmts|seattle",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer SMTS"
   },
   "4505616655": {
     "company": "Salesforce",
