@@ -2,6 +2,61 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-24 19:55 IST — 8 new matches
+
+### New matches
+- **Software Engineer III - Full-stack (Python, React)** — JPMorganChase (Hyderabad, Telangana, India) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4505913978 · posted 1 day ago
+  Why it fits: Python, Networking, Active Directory / LDAP, domain: security
+- **Member of Technical Staff, FA/FB** — Everpure (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4489086817 · posted 1 hour ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: storage
+- **Senior Golang Engineer** — Infosys (Bengaluru East, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4489067721 · posted 4 minutes ago
+  Why it fits: Go, Python, REST APIs, Generative AI, domain: cloud
+- **Senior C++ Engineer - SONiC** — Arista Networks (Bucharest, Bucharest, Romania) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4469466610 · posted 5 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, Networking, domain: cloud
+- **Software Engineer, C++** — Tower Research Capital (Hong Kong SAR) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4387265439 · posted 14 hours ago
+  Why it fits: C++, Python, Linux, Networking, domain: platform
+- **Senior C++ Developer** — Innova ESI (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4506159055 · posted 7 hours ago
+  Why it fits: C++, Linux, Networking
+- **C++ Developer** — Innova ESI (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4506153400 · posted 7 hours ago
+  Why it fits: C++, Linux, Networking
+- **CPU Firmware Developer** — Qualcomm (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4496921999 · posted 2 hours ago
+  Why it fits: C++, Python, REST APIs, domain: cloud
+
+### Below threshold
+- Software Engineer - Cloud Engineering (C++) — NetApp (Waltham, MA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503821774
+- Software Engineer (004) — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4506173142
+- Software Engineer III - Java Fullstack with Cloud, Insurance — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505929425
+- Software Engineer II - Java Spring Boot + React + AWS — JPMorganChase (Mumbai, Maharashtra, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4506173019
+- Software Engineer III - Java, AWS — JPMorganChase (Hyderabad, Telangana, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4506162430
+- Senior Software Engineer - C++ - Platform - Hungary — Arista Networks (Budapest, Hungary) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4469690771
+- Java Fullstack Software Engineer II - Kubernetes / React — JPMorganChase (Tampa, FL) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4489421005
+- Software Engineer III, Infrastructure — Google (Kirkland, WA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504652688
+- Software Dev Engineer, Amazon Leo  AI Foundations — Amazon (US, WA, Redmond) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations
+- Software Dev Engineer, Int'l TechnologyEURegionalfund — Amazon (Bengaluru, Karnataka, India) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4506163720
+- Senior Software Development Engineer, Network Operations — Amazon (US, WA, Redmond) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637337/senior-software-development-engineer-network-operations
+- Senior Platform Software Engineer — Oracle (Ahmedabad, Gujarat, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4495406834
+- Software Development Engineer II, Featured Merchant Algorithm — Amazon (IN, KA, Bengaluru) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): Nutanix (India), Microsoft (Remote), skill search 'software engineer C++ Linux' (India), HuntingCube (Remote), skill search 'backend engineer golang' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 952 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 23 of 131 slots (33 picked this run): AMD, Cisco, DDN, Eurofins, IBM, JPMorgan, Maersk, Marvell, Motorola Solutions, Oliver James, Qualcomm, Runmap Infotech Private Ltd., SentinelOne, SonicWall, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Salesforce 5, Rubrik 0, Pure Storage 0, Amazon 49, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-24 11:36 IST — 7 new matches
 
 ### New matches

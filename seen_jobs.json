@@ -62,6 +62,15 @@
     "source": "watched company",
     "title": "Software Engineer, PhD, Early Career, Networking, 2026 Start"
   },
+  "4387265439": {
+    "company": "Tower Research Capital",
+    "first_seen": "2026-12-24",
+    "key": "towerresearc|softwareengineerc|hongkongsar",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Software Engineer, C++"
+  },
   "4390629869": {
     "company": "ICE",
     "first_seen": "2026-12-10",
@@ -939,6 +948,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Infrastructure, Core"
   },
+  "4469466610": {
+    "company": "Arista Networks",
+    "first_seen": "2026-12-24",
+    "key": "aristanetwor|seniorcengineersonic|bucharest",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Senior C++ Engineer - SONiC"
+  },
   "4469633023": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -954,6 +972,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "#Software Engineer"
+  },
+  "4469690771": {
+    "company": "Arista Networks",
+    "first_seen": "2026-12-24",
+    "key": "aristanetwor|seniorsoftwareengineercplatformhungary|budapest",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "Senior Software Engineer - C++ - Platform - Hungary"
   },
   "4469714149": {
     "company": "Rakuten",
@@ -1907,6 +1934,24 @@
     "source": "watched company",
     "title": "C++ Senior Software Engineer for Silent Sentinel"
   },
+  "4489067721": {
+    "company": "Infosys",
+    "first_seen": "2026-12-24",
+    "key": "infosys|seniorgolangengineer|bengalurueast",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Golang Engineer"
+  },
+  "4489086817": {
+    "company": "Everpure",
+    "first_seen": "2026-12-24",
+    "key": "everpure|memberoftechnicalstafffafb|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Member of Technical Staff, FA/FB"
+  },
   "4489414138": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-24",
@@ -1915,6 +1960,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Software Engineer III - Java/Payments"
+  },
+  "4489421005": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|javafullstacksoftwareengineeriikubernetesreact|tampa",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Java Fullstack Software Engineer II - Kubernetes / React"
   },
   "4489424415": {
     "company": "NVIDIA",
@@ -2559,6 +2613,15 @@
     "key": "nvidia|seniorsoftwareengineerparkingforautonomousvehicles|hamburg",
     "title": "Senior Software Engineer — Parking for Autonomous Vehicles"
   },
+  "4495406834": {
+    "company": "Oracle",
+    "first_seen": "2026-12-24",
+    "key": "oracle|seniorplatformsoftwareengineer|ahmedabad",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Senior Platform Software Engineer"
+  },
   "4495584421": {
     "company": "Cisco",
     "first_seen": "2026-12-20",
@@ -2804,6 +2867,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III (Full-Stack Java/AWS)"
+  },
+  "4496921999": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-24",
+    "key": "qualcomm|cpufirmwaredeveloper|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "CPU Firmware Developer"
   },
   "4496994614": {
     "company": "Eames Consulting",
@@ -4260,6 +4332,15 @@
     "source": "skill search",
     "title": "Distributed Systems Engineer"
   },
+  "4503821774": {
+    "company": "NetApp",
+    "first_seen": "2026-12-24",
+    "key": "netapp|softwareengineercloudengineeringc|waltham",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer - Cloud Engineering (C++)"
+  },
   "4503839138": {
     "company": "Forterro",
     "first_seen": "2026-12-24",
@@ -4675,6 +4756,15 @@
     "source": "watched company",
     "title": "Cloud Services Software Engineer"
   },
+  "4504652688": {
+    "company": "Google",
+    "first_seen": "2026-12-24",
+    "key": "google|softwareengineeriiiinfrastructure|kirkland",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure"
+  },
   "4504654347": {
     "company": "NVIDIA",
     "first_seen": "2026-12-24",
@@ -5020,6 +5110,15 @@
     "source": "watched company",
     "title": "Software Engineer SMTS"
   },
+  "4505913978": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|softwareengineeriiifullstackpythonreact|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer III - Full-stack (Python, React)"
+  },
   "4505916865": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-24",
@@ -5064,6 +5163,15 @@
     "skill_ratio": 0.0,
     "source": "watched company",
     "title": "Software Engineer II - Java, Spring, React, AWS"
+  },
+  "4505929425": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|softwareengineeriiijavafullstackwithcloudinsurance|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Java Fullstack with Cloud, Insurance"
   },
   "4505929481": {
     "company": "JPMorganChase",
@@ -5127,6 +5235,60 @@
     "skill_ratio": 0.29,
     "source": "skill search",
     "title": "Senior C++ Software Engineer"
+  },
+  "4506153400": {
+    "company": "Innova ESI",
+    "first_seen": "2026-12-24",
+    "key": "innovaesi|cdeveloper|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "C++ Developer"
+  },
+  "4506159055": {
+    "company": "Innova ESI",
+    "first_seen": "2026-12-24",
+    "key": "innovaesi|seniorcdeveloper|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior C++ Developer"
+  },
+  "4506162430": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|softwareengineeriiijavaaws|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer III - Java, AWS"
+  },
+  "4506163720": {
+    "company": "Amazon",
+    "first_seen": "2026-12-24",
+    "key": "amazon|softwaredevengineerintltechnologyeuregionalfund|bengaluru",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Dev Engineer, Int'l TechnologyEURegionalfund"
+  },
+  "4506173019": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-24",
+    "key": "jpmorganchas|softwareengineeriijavaspringbootreactaws|mumbai",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Engineer II - Java Spring Boot + React + AWS"
+  },
+  "4506173142": {
+    "company": "Cisco",
+    "first_seen": "2026-12-24",
+    "key": "cisco|softwareengineer004|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer (004)"
   },
   "amzn-10593557": {
     "company": "Amazon",
@@ -6978,6 +7140,15 @@
     "source": "careers site",
     "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT"
   },
+  "amzn-10636714": {
+    "company": "Amazon",
+    "first_seen": "2026-12-24",
+    "key": "amazon|softwaredevelopmentengineeriifeaturedmerchantalgorithm|in",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "careers site",
+    "title": "Software Development Engineer II, Featured Merchant Algorithm"
+  },
   "amzn-10636899": {
     "company": "Amazon",
     "first_seen": "2026-12-24",
@@ -7049,6 +7220,24 @@
     "skill_ratio": 0.07,
     "source": "careers site",
     "title": "Software Development Engineer III, Controllership Engineering"
+  },
+  "amzn-10637096": {
+    "company": "Amazon",
+    "first_seen": "2026-12-24",
+    "key": "amazon|softwaredevengineeramazonleoaifoundations|us",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Software Dev Engineer, Amazon Leo  AI Foundations"
+  },
+  "amzn-10637337": {
+    "company": "Amazon",
+    "first_seen": "2026-12-24",
+    "key": "amazon|seniorsoftwaredevelopmentengineernetworkoperations|us",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "careers site",
+    "title": "Senior Software Development Engineer, Network Operations"
   },
   "ashby-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e": {
     "company": "Kong",
