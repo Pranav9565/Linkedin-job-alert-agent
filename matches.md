@@ -2,6 +2,89 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-24 11:36 IST — 7 new matches
+
+### New matches
+- **Senior Juju Software Engineer (Go)** — Canonical (Kuwait City, Al Asimah, Kuwait) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489642252 · posted 14 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior C++ Software Engineer** — WorldQuant (Singapore) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4506132124 · posted 4 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, domain: platform
+- **Senior C++ Software Engineer** — WorldQuant (Budapest, Budapest, Hungary) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4506114794 · posted 4 hours ago
+  Why it fits: C++, Python, Linux, Distributed systems, domain: platform
+- **Senior Video Software Engineer (C++/Rust) - Remote** — Kake (Pune District, Maharashtra, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4493824512 · posted 15 hours ago
+  Why it fits: C++, Python, Linux, High availability, domain: cloud
+- **Senior Video Software Engineer (C++/Rust) - Remote** — Kake (Hyderabad, Telangana, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4493830284 · posted 15 hours ago
+  Why it fits: C++, Python, Linux, High availability, domain: cloud
+- **Software Engineer - SDK Developer | C++, Networking, QoS (7+ yrs)** — Cisco (Bengaluru, Karnataka, India) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4497005464 · posted 14 hours ago
+  Why it fits: C++, Python, Networking, Certificate management, domain: infrastructure
+- **Software Engineer III, Google Payments, Growth** — Google (Singapore) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4504900001 · posted 15 hours ago
+  Why it fits: C++, Distributed systems, Networking, domain: distributed
+
+### Below threshold
+- Spclst , Infrastructure Engineering — MSD (Hyderabad, Telangana, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4505985021
+- Cloud Platform Engineer — Jobgether (Romania (Remote)) · score 8/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/9ba3f6ac-a527-49b6-942e-259ed2b33a47
+- Senior - Backend Java — Jobgether (Chile (Remote)) · score 8/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/5ed007d4-10e6-4ae6-893b-96650715f58a
+- Senior Infrastructure Engineer - Cloud Fabric — Jobgether (Czechia (Remote)) · score 8/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/2b165c8a-0bd7-48da-a97f-99d63392b8e4
+- Senior Software Engineer – C/C++ Linux & Database Systems — Forterro (Bengaluru, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503839138
+- Senior Software Engineer (C++, Qt) — Perforce Software (Pune Division, Maharashtra, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4506130403
+- Software Engineer 2 — Microsoft (Hyderabad, Telangana, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4490746107
+- (Senior) Software Engineer - Device Connectivity (Go) — Jobgether (Germany (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/f0e807d5-7ef4-4ef0-b4ad-f9b0d5663fd5
+- Full Stack Developer (Javascript) — Jobgether (Netherlands (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/55c2625d-1942-439d-8c7c-65b8911266bb
+- Platform Engineer — Jobgether (US (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da
+- Semi Senior Java/Python Developer — Jobgether (Chile (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/d88e0ef2-b4c4-48f2-bd0c-67e11aa9645d
+- Senior SharePoint Developer — Jobgether (US (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/7347863c-3264-4cba-94db-4ecdcab39ac6
+- Senior Software Developer — Jobgether (US (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/06ac8c14-f6cd-41b3-89d6-231a24c7f879
+- Senior Software Engineer — Jobgether (Portugal (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/6ffcfcf9-a603-42d1-9249-ade94a98474b
+- Senior Software Engineer — Jobgether (Ireland (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/7acf70f3-fa53-4689-bd98-71e0efbb9a39
+- Senior Software Engineer — Jobgether (Canada (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/ad5d4dbc-9e3a-49bc-a298-4d3a4bc5a9da
+- Senior Software Engineer – Java / AWS — Jobgether (Mexico (Remote)) · score 7/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/4c02be68-2bb8-4ec8-b525-63a955a890e2
+- Senior Software Engineer, Backend (Consumer - Growth Foundations) — Jobgether (Canada (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/5a60c034-0a67-4fb6-8be2-ed8f34ac8c67
+- C++ Software Engineer — BAH Partners (Singapore, Singapore) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4504962667
+- Python Developer | Tier 1 Hedge Funds & Trading Firms | Hong Kong & Singapore — BAH Partners (Hong Kong, Hong Kong SAR) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504963324
+- System Engineer – Backup & Disaster Recovery (m/w/d) — Rocken® (Andelfingen, Zurich, Switzerland) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504910693
+- Senior Infrastructure Engineer - Disaster Recovery — Client Server (Cambridge, England, United Kingdom) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505935819
+- Software Developer - C/C++ & Embedded Linux — Atlas Copco Group (Stockholm, Stockholm County, Sweden) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504682239
+- CSFE Instructional Developer for Seabee Engineering Aide (EA) — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/3504a699-1b0f-4a05-97b4-1c2cdb5f8d6e
+- Full Stack Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece
+- Roblox Developer — Jobgether (San Francisco Bay Area (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/14967e7b-8f80-48a2-961a-f9c8dc94e635
+- SAP SSFF Integration Suite Developer Sr. — Jobgether (United Arab Emirates (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/09430e18-1c8d-4cef-9ff4-67154bc090f3
+- SAP SSFF Integration Suite Developer Sr. — Jobgether (Switzerland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bceb56ae-855a-46b5-aee9-2f7436f7f71a
+- Senior .NET C# Application Developer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/fa081df0-a0b0-434d-9bde-d89d13f9969c
+- Senior Cisco UC Infrastructure Engineer — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/eb05f44d-b044-4e9c-b1b7-4e118eb78984
+- Senior Infrastructure Engineer — Jobgether (Italy (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0e65e324-5612-4228-b993-a1ee5aa29ad8
+- Senior IntelliMatch Developer — Jobgether (India (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/da7a9fc3-e542-4615-bb73-3b5b44385ef6
+- Senior Java Software Engineer with German — Jobgether (Greece (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0ce78960-fd0b-4f3d-a2bd-b4fcfef4622e
+- Senior Platform Engineer — Jobgether (Romania (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/0b6f3286-2621-412e-a020-324a087ce33e
+- Senior React Software Engineer — Jobgether (Michigan (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/74259572-9c2f-4f66-a9f6-3becb307c84c
+- Senior Software Engineer · AI & Content (Content Engineer) — Jobgether (Spain (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/bd032d3f-926f-4b08-a0cd-7aad7c302088
+- Senior Software Engineer (Java) - Carrier Enablers — Jobgether (Poland (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ae599c30-9068-4c95-a08a-1d0e72cd62c9
+- SOFTWARE ENGINEER Pleno C# — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/56cb3767-8d57-43e9-a5dc-5f2b04eb9550
+- SOFTWARE ENGINEER Pleno C# com React. — Jobgether (Brazil (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/51960e5f-68f5-4fea-a0a6-7cac0fd56476
+- Software Engineer, AI Expert — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/37923be6-7a34-4ae1-a193-21733188ca0a
+- Software Engineer, Test — Jobgether (India (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/4381b922-6825-49c6-b2a3-879879651167
+- Sr. Software Engineer- AI and PHP — Jobgether (Texas (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/c7560653-7030-4afe-9076-8e2ec3e44418
+- Systems Engineer — Jobgether (Ohio (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ea55252a-bb43-4722-8a22-b5224503197a
+- Software Engineer III - Java and Cloud — JPMorganChase (Columbus, OH) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505921672
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 2 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 3 searches (skipped, retried first next run): JPMorgan (India), Nutanix (India), skill search 'C++ developer' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 926 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 28 of 131 slots (33 picked this run): AMD, BAH Partners, Ciena, Coforge, Dell, FlexTrade, Google, Hitachi Vantara, ICE, JPMorgan, LSEG, Microsoft, NetApp, Runmap Infotech Private Ltd., Tardis Group, skill search · LinkedIn requests: 49 ok, 8 refused · Careers sites read (jobs in look-back): Jobgether 99 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-24 07:27 IST — 13 new matches
 
 ### New matches

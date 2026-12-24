@@ -458,6 +458,29 @@
     "title": "Senior Backend Software Engineer - Core Domain",
     "url": "https://www.linkedin.com/jobs/view/4386895217"
   },
+  "4387265439": {
+    "company": "Tower Research Capital",
+    "company_slug": "tower-research-capital",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4387265439",
+    "location": "Hong Kong SAR",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer, C++",
+    "url": "https://www.linkedin.com/jobs/view/4387265439"
+  },
   "4391940951": {
     "company": "Xsolla",
     "company_slug": "xsolla",
@@ -512,29 +535,6 @@
     "status": "match",
     "title": "Senior C/C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4395483228"
-  },
-  "4395484487": {
-    "company": "NVIDIA",
-    "company_slug": "nvidia",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-24T07:27:24.764125+05:30",
-    "id": "4395484487",
-    "location": "Bengaluru, Karnataka, India",
-    "posted": "2026-12-23",
-    "region": "India",
-    "score": 6,
-    "skill_ratio": 0.07,
-    "skills": [
-      "Linux"
-    ],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Senior System Software Engineer, DRIVE OS - Linux and QNX",
-    "url": "https://www.linkedin.com/jobs/view/4395484487"
   },
   "4395485435": {
     "company": "NVIDIA",
@@ -1940,6 +1940,29 @@
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4434658535"
   },
+  "4434664551": {
+    "company": "World Wide Technology",
+    "company_slug": "world-wide-technology",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4434664551",
+    "location": "Maryland Heights, MO",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Developer - Go Language (US Citizenship REQUIRED)",
+    "url": "https://www.linkedin.com/jobs/view/4434664551"
+  },
   "4434718520": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -2410,6 +2433,27 @@
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4441471581"
+  },
+  "4441879103": {
+    "company": "Nokia",
+    "company_slug": "nokia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4441879103",
+    "location": "Kanata, Ontario, Canada",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Embedded SW Developer - Synchronization and Timing",
+    "url": "https://www.linkedin.com/jobs/view/4441879103"
   },
   "4441908934": {
     "company": "JPMorganChase",
@@ -3673,6 +3717,52 @@
     "status": "pending",
     "title": "Software Engineer II - C# .Net",
     "url": "https://www.linkedin.com/jobs/view/4454551468"
+  },
+  "4454553466": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4454553466",
+    "location": "Tampa, FL",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "AWS Software Engineer III-Full Stack/Java/Spring Boot",
+    "url": "https://www.linkedin.com/jobs/view/4454553466"
+  },
+  "4454885576": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4454885576",
+    "location": "Wilmington, DE",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Experienced Software Engineer Java / Python (Full Stack or Back End)",
+    "url": "https://www.linkedin.com/jobs/view/4454885576"
   },
   "4454986706": {
     "company": "Scapia",
@@ -5515,6 +5605,27 @@
     "status": "match",
     "title": "Senior Software Engineer, Core Infrastructure (C++)",
     "url": "https://www.linkedin.com/jobs/view/4468179285"
+  },
+  "4468235354": {
+    "company": "Advance Auto Parts",
+    "company_slug": "advance-auto-parts",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4468235354",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Sr. Systems Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4468235354"
   },
   "4468273121": {
     "company": "Amazon",
@@ -11659,6 +11770,29 @@
     "title": "Software Engineer II, AWS DynamoDB",
     "url": "https://www.linkedin.com/jobs/view/4487866275"
   },
+  "4487929243": {
+    "company": "Wolverine Trading",
+    "company_slug": "wolverine-trading",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4487929243",
+    "location": "Chicago, IL",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "New Grad C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4487929243"
+  },
   "4487953186": {
     "company": "Wolverine Trading",
     "company_slug": "wolverine-trading",
@@ -12086,6 +12220,29 @@
     "title": "Software Engineer III - Java/Payments",
     "url": "https://www.linkedin.com/jobs/view/4489414138"
   },
+  "4489415284": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4489415284",
+    "location": "Tampa, FL",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Java Backend Software Engineer III Kafka / Oracle / AWS",
+    "url": "https://www.linkedin.com/jobs/view/4489415284"
+  },
   "4489419591": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
@@ -12106,6 +12263,27 @@
     "status": "pending",
     "title": "Senior Software Engineer, World Model - Autonomous Vehicles",
     "url": "https://www.linkedin.com/jobs/view/4489419591"
+  },
+  "4489421005": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "kubernetes",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4489421005",
+    "location": "Tampa, FL",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Java Fullstack Software Engineer II - Kubernetes / React",
+    "url": "https://www.linkedin.com/jobs/view/4489421005"
   },
   "4489424409": {
     "company": "NVIDIA",
@@ -12417,6 +12595,40 @@
     "title": "Senior Software Engineer - Python/MongoDB",
     "url": "https://www.linkedin.com/jobs/view/4489640471"
   },
+  "4489642252": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4489642252",
+    "location": "Kuwait City, Al Asimah, Kuwait",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489642252"
+  },
   "4489643160": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -12620,6 +12832,36 @@
     "status": "pending",
     "title": "Software Dev Engineer",
     "url": "https://www.linkedin.com/jobs/view/4490322786"
+  },
+  "4490746107": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nMicrosoft is a company where passionate innovators come to collaborate, envision what can be and take their careers further. This is a world of more possibilities, more innovation, more openness, and the sky is the limit thinking in a cloud-enabled world.\nMicrosoft’s Azure Data engineering team is leading the transformation of analytics in the world of data with products like databases, data integration, big data analytics, messaging & real-time analytics, and business intelligence. The products our portfolio include Microsoft Fabric, Azure SQL DB, Azure Cosmos DB, Azure PostgreSQL, Azure Data Factory, Azure Synapse Analytics, Azure Service Bus, Azure Event Grid, and Power BI. Our mission is to build the data platform for the age of AI, powering a new class of data-first applications and driving a data culture.\nWithin Microsoft Fabric, the Platform team builds and operates the…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4490746107",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Engineer 2",
+    "url": "https://www.linkedin.com/jobs/view/4490746107"
   },
   "4490746541": {
     "company": "CGI",
@@ -15086,6 +15328,70 @@
     "title": "Software Engineer / Embedded Linux Developer",
     "url": "https://www.linkedin.com/jobs/view/4493802199"
   },
+  "4493824512": {
+    "company": "Kake",
+    "company_slug": "kake",
+    "criteria": {
+      "Employment type": "Contract",
+      "Industries": "IT Services and IT Consulting, Engineering Services, and IT System Custom Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Senior Video Software Engineer (C++/Rust) - Remote\nKake is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world’s most innovative products (Brands you’ve heard!), from Fortune 500 to fast-growing companies. We believe it’s not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).\nWe’re looking for Senior Video Software Engineers with strong expertise in C++ and Rust , skilled in building low-latency, high-availability real-time video pipelines across cloud and on-premises environments. It's a great fit for people who enjoy working across the entire video processing stack, from image processing and encoding/decoding to transport, and solving complex technical…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4493824512",
+    "location": "Pune District, Maharashtra, India",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "High availability"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Video Software Engineer (C++/Rust) - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4493824512"
+  },
+  "4493830284": {
+    "company": "Kake",
+    "company_slug": "kake",
+    "criteria": {
+      "Employment type": "Contract",
+      "Industries": "IT Services and IT Consulting, Engineering Services, and IT System Custom Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Senior Video Software Engineer (C++/Rust) - Remote\nKake is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world’s most innovative products (Brands you’ve heard!), from Fortune 500 to fast-growing companies. We believe it’s not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).\nWe’re looking for Senior Video Software Engineers with strong expertise in C++ and Rust , skilled in building low-latency, high-availability real-time video pipelines across cloud and on-premises environments. It's a great fit for people who enjoy working across the entire video processing stack, from image processing and encoding/decoding to transport, and solving complex technical…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4493830284",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "High availability"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Video Software Engineer (C++/Rust) - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4493830284"
+  },
   "4493865601": {
     "company": "IBM",
     "company_slug": "ibm",
@@ -16581,6 +16887,27 @@
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4495350125"
   },
+  "4495406834": {
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4495406834",
+    "location": "Ahmedabad, Gujarat, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Platform Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4495406834"
+  },
   "4495583086": {
     "company": "Traveloka",
     "company_slug": "traveloka",
@@ -17784,6 +18111,36 @@
     "status": "pending",
     "title": "Backend Software Engineer - Fintech Marketplace",
     "url": "https://www.linkedin.com/jobs/view/4496963993"
+  },
+  "4497005464": {
+    "company": "Cisco",
+    "company_slug": "cisco",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Meet The Team\nWe are thrilled to announce an exciting opportunity joining Silicon One as a Senior C++ SW Engineer. Join our rapidly growing SDK Silicon One team at Cisco.\nThe Cisco Silicon-One team develops breakthrough next-generation silicon products, at the heart of the most important activities of Cisco. If you want to work with amazing people, developing leading world-class products changing the Internet, join us!\nYour Impact\nYou'll develop core software technologies at the heart of tomorrow's leading infrastructure solutions, tackling the entire range of challenges from user-facing API-s, through high-level algorithms, all the way down to firmware.\nCraft and develop software driving the world's most complex infrastructures\nGain intimate knowledge of world-class silicon and programming models\nWork with architecture and design teams to define the next generation of ASIC products…",
+    "exp": "7+ yrs",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4497005464",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Networking",
+      "Certificate management"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer - SDK Developer | C++, Networking, QoS (7+ yrs)",
+    "url": "https://www.linkedin.com/jobs/view/4497005464"
   },
   "4497013565": {
     "company": "BairesDev",
@@ -28966,6 +29323,29 @@
     "title": "Application Developer-Cloud FullStack",
     "url": "https://www.linkedin.com/jobs/view/4503117080"
   },
+  "4503146916": {
+    "company": "LearnTube.ai",
+    "company_slug": "careerninja",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4503146916",
+    "location": "Mumbai, Maharashtra, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior C / C++ / C# (.NET) Developer - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4503146916"
+  },
   "4503162852": {
     "company": "Atlassian",
     "company_slug": "atlassian",
@@ -29094,6 +29474,27 @@
     "status": "pending",
     "title": "Senior Platform Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4503185702"
+  },
+  "4503191300": {
+    "company": "Mobility Global",
+    "company_slug": "mbtygl",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4503191300",
+    "location": "Gurugram, Haryana, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4503191300"
   },
   "4503193505": {
     "company": "Hunter Bond",
@@ -31178,6 +31579,29 @@
     "title": "Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4503795932"
   },
+  "4503821774": {
+    "company": "NetApp",
+    "company_slug": "netapp",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4503821774",
+    "location": "Waltham, MA",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer - Cloud Engineering (C++)",
+    "url": "https://www.linkedin.com/jobs/view/4503821774"
+  },
   "4503832159": {
     "company": "F24",
     "company_slug": "f24-ag",
@@ -31198,6 +31622,36 @@
     "status": "pending",
     "title": "Senior Software Engineer - Java (ENS/Portal) (All Genders)",
     "url": "https://www.linkedin.com/jobs/view/4503832159"
+  },
+  "4503839138": {
+    "company": "Forterro",
+    "company_slug": "forterro",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "storage",
+    "excerpt": "Department: Product Research & Development\nLocation: India, Bangalore\nDescription\nThe Role\nYou take ownership of the core data backbone of our ERP system.\nThis is not typical backend work. You design and evolve database internals, storage mechanisms, and system-level components, solving\nproblems in performance, concurrency, and data consistency.\nYou combine systems programming with strong computer science fundamentals and shape how our platform operates for the next decade.\nTogether with the development team, you will ensure that the technical foundation of our ERP system is further developed and maintained. We work closely with our application developers and provide them with a stable platform in the form of the database engine. As a team, we are successful when our ERP system runs smoothly for our customers worldwide!\nResponsibilities\nDatabase and Storage Engine\nEvolve database APIs,…",
+    "exp": "",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4503839138",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Linux"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Senior Software Engineer – C/C++ Linux & Database Systems",
+    "url": "https://www.linkedin.com/jobs/view/4503839138"
   },
   "4503854916": {
     "company": "Oracle",
@@ -33747,6 +34201,29 @@
     "title": "Senior Software Engineer, AI/ML Infrastructure, Ads Safety",
     "url": "https://www.linkedin.com/jobs/view/4504435922"
   },
+  "4504437935": {
+    "company": "Aristocrat",
+    "company_slug": "aristocratcorporate",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504437935",
+    "location": "Noida, Uttar Pradesh, India",
+    "posted": "2026-12-22",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Engineer II - C++ developer",
+    "url": "https://www.linkedin.com/jobs/view/4504437935"
+  },
   "4504438913": {
     "company": "Aristocrat",
     "company_slug": "aristocratcorporate",
@@ -34641,6 +35118,34 @@
     "title": "Software Engineer, BigQuery Workload Management",
     "url": "https://www.linkedin.com/jobs/view/4504677331"
   },
+  "4504682239": {
+    "company": "Atlas Copco Group",
+    "company_slug": "atlas-copco-group",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Machinery Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Your role\nAre you passionate about software development and interested in working close to the hardware? Do you enjoy solving technical challenges and developing software that other developers and products depend on?\nAt Atlas Copco, we develop innovative industrial solutions used by customers around the world. Our software plays an important role in making manufacturing more efficient, reliable and sustainable.\nWe are now looking for a Software Developer to join our Infrastructure Office team within Research & Development.\nOur team develops and maintains the software platforms and infrastructure that form the foundation of our industrial controllers. We work with embedded Linux, C/C++ and system-level software, providing essential building blocks for other development teams.\nWhether you are an experienced developer or at an earlier stage of your career, this is an opportunity to work…",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504682239",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Linux"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Software Developer - C/C++ & Embedded Linux",
+    "url": "https://www.linkedin.com/jobs/view/4504682239"
+  },
   "4504684090": {
     "company": "Google",
     "company_slug": "google",
@@ -34821,6 +35326,125 @@
     "status": "pending",
     "title": "Senior Backend Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504898817"
+  },
+  "4504900001": {
+    "company": "Google",
+    "company_slug": "google",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "distributed",
+    "excerpt": "Google will be prioritizing applicants who have a current right to work in Singapore, and do not require Google's sponsorship of a visa. Minimum qualifications:\nBachelor's degree in Computer Science, or a related technical field, or equivalent practical experience.\n2 years of experience with software development in one or more programming languages.\n2 years of experience designing, building, and operating back-end distributed systems, microservices architectures, or APIs.\nExperience in consumer payments, loyalty/reward platforms, promotional voucher systems, or large-scale growth/conversion funnel optimization.\nPreferred qualifications:\nExperience with event-motivated architectures, pub/sub messaging queues, and real-time stream processing pipelines.\nExperience with distributed relational databases (e.g., Spanner, SQL), schema lifecycle management, transaction isolation, and idempotency…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504900001",
+    "location": "Singapore",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer III, Google Payments, Growth",
+    "url": "https://www.linkedin.com/jobs/view/4504900001"
+  },
+  "4504910693": {
+    "company": "Rocken®",
+    "company_slug": "rockenjobs",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Associate"
+    },
+    "domain": "backup",
+    "excerpt": "Lohn - CHF115'000 - 125'000\nRocken® ist in der Rekrutierung von Talenten und Experten aus der IT Plattform Entwicklung spezialisiert. Wir kollaborieren mit den spannendsten Schweizer Service Provider, decken aber auch mit grossem Erfolg sämtliche Inhouse Positionen ab. Wir stellen einhergehend ein Netz an etablierten Unternehmungen digital und transparent durch unsere geschlossene Rocken® Talent Plattform zur Verfügung.\nDamit unsere Partner ihre Projekte erfolgreich stemmen können, braucht es ein Zusammenspiel verschiedener Fachspezialisten aus der gesamten Plattform Architektur, ob Datenbanken, Server, Netzwerk oder Security, Onprem, Cloud oder Hybrid.\nHast du Lust auf eine neue Herausforderung? Dann profitiere als Rocken® Talent von unserer breiten Vernetzung und lass dir spannende Jobs vorstellen.\nRolle\nEin Backup ist erst dann wertvoll, wenn eine Wiederherstellung tatsächlich…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504910693",
+    "location": "Andelfingen, Zurich, Switzerland",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Disaster recovery"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "System Engineer – Backup & Disaster Recovery (m/w/d)",
+    "url": "https://www.linkedin.com/jobs/view/4504910693"
+  },
+  "4504962667": {
+    "company": "BAH Partners",
+    "company_slug": "bah",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Staffing and Recruiting",
+      "Seniority level": "Director"
+    },
+    "domain": "",
+    "excerpt": "Senior C++ Engineer | Global Multi-Strategy Hedge Fund - Singapore\nWe’re hiring a Senior C++ Engineer for a global multi-strategy hedge fund with a presence across the Americas, Europe and Asia-Pacific. You’ll work with traders and engineers across regions to build and optimise performance-critical technology that supports multiple trading strategies.\nWhat you’ll do\nDesign and build modern C++ systems for market data, order execution and exchange connectivity.\nProfile production systems and improve latency, throughput and reliability.\nOwn projects from design through production and contribute to architecture and code reviews.\nWhat we’re looking for\nStrong hands-on experience with modern C++ on Linux.\nDeep knowledge of multithreading, concurrency, memory management and networking.\nExperience building and tuning low-latency or high-throughput production systems.\nTrading systems experience…",
+    "exp": "",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504962667",
+    "location": "Singapore, Singapore",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Linux",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4504962667"
+  },
+  "4504963324": {
+    "company": "BAH Partners",
+    "company_slug": "bah",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Staffing and Recruiting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Python Developer | Tier 1 Hedge Funds & Trading Firms | Hong Kong & Singapore\nLooking to take your Python engineering career to the buy-side?\nI'm partnering with several leading global hedge funds and trading firms expanding their core technology teams in Hong Kong and Singapore.\nYou'll build business-critical platforms supporting portfolio managers, quantitative researchers and traders across research, pricing, risk and execution.\nDevelopers from sell-side banks, electronic trading firms, crypto exchanges or fintech businesses are highly encouraged to apply.\nWhat We're Looking For\n2+ years of professional software development experience in Python.\nStrong backend engineering skills across APIs, databases and distributed systems.\nExperience building scalable, production-quality software.\nExposure to financial markets or trading systems is highly desirable.\nStrong communication and…",
+    "exp": "2+ yrs",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4504963324",
+    "location": "Hong Kong, Hong Kong SAR",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Python Developer | Tier 1 Hedge Funds & Trading Firms | Hong Kong & Singapore",
+    "url": "https://www.linkedin.com/jobs/view/4504963324"
   },
   "4505129947": {
     "company": "Neysa",
@@ -35639,6 +36263,52 @@
     "title": "Software Engineering PMTS",
     "url": "https://www.linkedin.com/jobs/view/4505483020"
   },
+  "4505486729": {
+    "company": "BairesDev",
+    "company_slug": "bairesdev",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505486729",
+    "location": "São Paulo, São Paulo, Brazil",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Embedded C++ Developer - Remote Work | REF#308606",
+    "url": "https://www.linkedin.com/jobs/view/4505486729"
+  },
+  "4505487734": {
+    "company": "BairesDev",
+    "company_slug": "bairesdev",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505487734",
+    "location": "Santiago Metropolitan Region, Chile",
+    "posted": "2026-12-22",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "C++ Systems Engineer - Remote Work | REF#302081",
+    "url": "https://www.linkedin.com/jobs/view/4505487734"
+  },
   "4505487998": {
     "company": "Amazon",
     "company_slug": "amazon",
@@ -35940,6 +36610,60 @@
     "title": "Senior Software Engineer - Kubernetes",
     "url": "https://www.linkedin.com/jobs/view/4505921625"
   },
+  "4505921672": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Financial Services",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Job Description\nWe have an exciting and rewarding opportunity for you to take your software engineering career to the next level.\nAs a Software Engineer III at JPMorganChase within the Teller Modernization Technology team in Branch Operations of Consumer & Community Banking , you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support of the firm's business objectives.\nJob Responsibilities\nExecutes software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or breakdown technical problems\nCreates secure and high-quality production code and maintains algorithms…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Backup & data protection",
+      "Unit testing (GTest/Pytest)",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505921672",
+    "location": "Columbus, OH",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Engineer III - Java and Cloud",
+    "url": "https://www.linkedin.com/jobs/view/4505921672"
+  },
+  "4505922596": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505922596",
+    "location": "Jersey City, NJ",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Python Software Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4505922596"
+  },
   "4505924966": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "amazon-web-services",
@@ -35962,6 +36686,27 @@
     "status": "pending",
     "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
     "url": "https://www.linkedin.com/jobs/view/4505924966"
+  },
+  "4505928482": {
+    "company": "JPMorganChase",
+    "company_slug": "jpmorganchase",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505928482",
+    "location": "New York, NY",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Full-Stack Java React Software Engineer III",
+    "url": "https://www.linkedin.com/jobs/view/4505928482"
   },
   "4505928488": {
     "company": "JPMorganChase",
@@ -36078,6 +36823,35 @@
     "title": "Backend Software Engineer III - JAVA/Springboot",
     "url": "https://www.linkedin.com/jobs/view/4505934359"
   },
+  "4505935819": {
+    "company": "Client Server",
+    "company_slug": "client-server",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development and Technology, Information and Media",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Senior Infrastructure Engineer (Disaster Recovery BCDR) Cambridge / WFH to £90k\nDo you have expertise with Disaster Recovery?\nYou could be progressing your career at the world's most advanced cybersecurity technology business that uses AI technology to protect clients across the globe from advanced cyber threats, working alongside a team of friendly and supportive people and enjoying a host of perks and benefits alongside continual learning and development opportunities.\nAs a Senior Infrastructure Engineer specialising in Business Continuity and Disaster Recovery (BCDR), you'll take end-to-end ownership of resilience across two main UK sites, including the disaster recovery infrastructure, backup platforms (Veeam and Rubrik) and associated physical infrastructure.\nYou'll lead the development and delivery of the DR strategy, ensuring recovery capabilities meet agreed RTO and RPO targets…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505935819",
+    "location": "Cambridge, England, United Kingdom",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Disaster recovery"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Senior Infrastructure Engineer - Disaster Recovery",
+    "url": "https://www.linkedin.com/jobs/view/4505935819"
+  },
   "4505945143": {
     "company": "Amazon Web Services (AWS)",
     "company_slug": "amazon-web-services",
@@ -36120,6 +36894,27 @@
     "title": "Senior Backend Engineer III (.NET)",
     "url": "https://www.linkedin.com/jobs/view/4505975193"
   },
+  "4505977174": {
+    "company": "Manhattan Associates",
+    "company_slug": "manhattan-associates",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505977174",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer - Java",
+    "url": "https://www.linkedin.com/jobs/view/4505977174"
+  },
   "4505979061": {
     "company": "M-KOPA",
     "company_slug": "m-kopa",
@@ -36161,6 +36956,132 @@
     "status": "pending",
     "title": "Senior Backend Engineer III (.NET)",
     "url": "https://www.linkedin.com/jobs/view/4505979062"
+  },
+  "4505985021": {
+    "company": "MSD",
+    "company_slug": "msd-global",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Biotechnology Research, Pharmaceutical Manufacturing, and Veterinary Services",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Job Description\nThe Opportunity\nBased in Hyderabad, join a global healthcare biopharma company and be part of a 130- year legacy of success backed by ethical integrity, forward momentum, and an inspiring mission to achieve new milestones in global healthcare.\nBe part of an organisation driven by digital technology and data-backed approaches that support a diversified portfolio of prescription medicines, vaccines, and animal health products.\nDrive innovation and execution excellence. Be a part of a team with passion for using data, analytics, and insights to drive decision-making, and which creates custom software, allowing us to tackle some of the world's greatest health threats.\nOur Technology Centers focus on creating a space where teams can come together to deliver business solutions that save and improve lives. An integral part of our company’s IT operating model, Tech Centers are…",
+    "exp": "5–7 yrs",
+    "extras": [
+      "Object storage / S3",
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4505985021",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "Disaster recovery"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Spclst , Infrastructure Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4505985021"
+  },
+  "4506114794": {
+    "company": "WorldQuant",
+    "company_slug": "worldquant",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Financial Services",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.\nWorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.\nOur goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and…",
+    "exp": "",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4506114794",
+    "location": "Budapest, Budapest, Hungary",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506114794"
+  },
+  "4506130403": {
+    "company": "Perforce Software",
+    "company_slug": "perforce",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Transportation, Logistics, Supply Chain and Storage",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Perforce is a community of collaborative experts, problem solvers, and possibility seekers who believe work should be both challenging and fun. We are proud to inspire creativity, foster belonging, support collaboration, and encourage wellness. At Perforce, you’ll work with and learn from some of the best and brightest in business. Before you know it, you’ll be in the middle of a rewarding career at a company headed in one direction: upward.\nWith a global footprint spanning more than 80 countries and including over 75% of the Fortune 100, Perforce Software, Inc. is trusted by the world’s leading brands to deliver solutions for the toughest challenges. The best run DevOps teams in the world choose Perforce.\nPosition Summary:\nAs a member of the ALM Engineering team, you will be responsible for designing, developing, and maintaining Perforce ALM, a comprehensive Application Lifecycle…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4506130403",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Linux"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Senior Software Engineer (C++, Qt)",
+    "url": "https://www.linkedin.com/jobs/view/4506130403"
+  },
+  "4506132124": {
+    "company": "WorldQuant",
+    "company_slug": "worldquant",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Financial Services",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.\nWorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.\nOur goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and…",
+    "exp": "",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "4506132124",
+    "location": "Singapore",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior C++ Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506132124"
   },
   "amzn-10609445": {
     "company": "Amazon",
@@ -41008,6 +41929,30 @@
     "title": "Senior Platform Engineer (Crossplane)",
     "url": "https://jobs.lever.co/jobgether/06885142-da47-4aed-82a0-9b21efd9ca99"
   },
+  "lever-jobgether-06ac8c14-f6cd-41b3-89d6-231a24c7f879": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Developer based in the United States .\nThe Senior Software Developer will contribute to the design, development, and enhancement of advanced cybersecurity capabilities supporting government-focused missions. Working closely with cybersecurity professionals, subject matter experts, and researchers, you will transform manual analytical processes into automated, scalable solutions. You will develop sophisticated analytics and software platforms that help identify threats, improve detection, and strengthen defensive capabilities. The role involves building and supporting production systems within a Continuous Integration/Continuous Delivery (CI/CD) environment, as well as optimizing solutions throughout their lifecycle. You will also provide…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-06ac8c14-f6cd-41b3-89d6-231a24c7f879",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Developer",
+    "url": "https://jobs.lever.co/jobgether/06ac8c14-f6cd-41b3-89d6-231a24c7f879"
+  },
   "lever-jobgether-07367271-4197-44e8-86be-c243b520894e": {
     "company": "Jobgether",
     "company_slug": "",
@@ -41077,6 +42022,29 @@
     "title": "Sr. Firmware Developer",
     "url": "https://jobs.lever.co/jobgether/089f4358-efd5-4c50-a372-09f1bd17e5ec"
   },
+  "lever-jobgether-09430e18-1c8d-4cef-9ff4-67154bc090f3": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a SAP SSFF Integration Suite Developer Sr. based in United Arab Emirates.\nWe are seeking a Senior SAP SuccessFactors Integration Suite Developer to lead the design, development, and implementation of enterprise-level integration solutions. In this role, you will drive interoperability between SAP SuccessFactors and other critical business systems, including SAP S/4HANA. You will leverage your expertise in SAP BTP Integration Suite to build reliable, scalable, and high-performing integration architectures. Working closely with multidisciplinary teams, you will contribute to strategic technical decisions and continuous improvement initiatives. This position also offers the opportunity to provide technical leadership, mentor colleagues, and share expertise. The…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-09430e18-1c8d-4cef-9ff4-67154bc090f3",
+    "location": "United Arab Emirates (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "SAP SSFF Integration Suite Developer Sr.",
+    "url": "https://jobs.lever.co/jobgether/09430e18-1c8d-4cef-9ff4-67154bc090f3"
+  },
   "lever-jobgether-0a104bec-b402-4352-9cac-eac25a41d9b5": {
     "company": "Jobgether",
     "company_slug": "",
@@ -41123,6 +42091,52 @@
     "title": "Senior React Native / React Developer",
     "url": "https://jobs.lever.co/jobgether/0b01d057-4314-4de2-8993-d243e55aab53"
   },
+  "lever-jobgether-0b6f3286-2621-412e-a020-324a087ce33e": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Platform Engineer based in Romania.\nWe are seeking an experienced Senior Platform Engineer to design, implement, and maintain secure, scalable, and cost-effective cloud infrastructure. In this role, you will work primarily with Google Cloud Platform, helping customers solve complex technical challenges and deliver reliable cloud solutions. You will combine hands-on engineering with infrastructure automation, security, monitoring, and operational excellence. Beyond technical delivery, you will contribute to customer projects by shaping requirements, estimating workloads, and advising on technical decisions. You will also mentor junior engineers and share expertise across the team. This remote opportunity offers exposure to challenging projects,…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-0b6f3286-2621-412e-a020-324a087ce33e",
+    "location": "Romania (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Platform Engineer",
+    "url": "https://jobs.lever.co/jobgether/0b6f3286-2621-412e-a020-324a087ce33e"
+  },
+  "lever-jobgether-0ce78960-fd0b-4f3d-a2bd-b4fcfef4622e": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Java Software Engineer with German based in Greece.\nWe are seeking an experienced Senior Java Software Engineer to design, develop, and maintain sophisticated enterprise applications for major public sector organisations across German-speaking Europe. In this role, you will take technical ownership of backend services and integrations within distributed, containerised environments. You will contribute to architectural decisions, optimise application and database performance, and ensure the delivery of secure, scalable, and maintainable software solutions. Working with modern technologies and experienced engineering teams, you will have the opportunity to influence technical direction and drive continuous improvement. The position offers full remote…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-0ce78960-fd0b-4f3d-a2bd-b4fcfef4622e",
+    "location": "Greece (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Java Software Engineer with German",
+    "url": "https://jobs.lever.co/jobgether/0ce78960-fd0b-4f3d-a2bd-b4fcfef4622e"
+  },
   "lever-jobgether-0d833fdf-78c8-4666-a8ab-9c75fb8513fe": {
     "company": "Jobgether",
     "company_slug": "",
@@ -41168,6 +42182,29 @@
     "status": "below",
     "title": "Full-Stack Software Engineer",
     "url": "https://jobs.lever.co/jobgether/0d9474b5-2ba2-449d-850e-0f03e79c8d3d"
+  },
+  "lever-jobgether-0e65e324-5612-4228-b993-a1ee5aa29ad8": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Infrastructure Engineer based in Italy.\nWe are looking for an experienced Senior Infrastructure Engineer to design, scale, and maintain reliable, high-performance cloud and on-premise infrastructure. In this role, you will work across major cloud platforms and modern infrastructure technologies to support business-critical services. You will play a key part in strengthening system reliability, security, and operational efficiency. Working closely with software engineering teams, you will help build scalable solutions and improve infrastructure performance. You will also contribute to incident management, automation, and continuous improvement initiatives. This is an opportunity to make a meaningful impact in a remote, international, and fast-evolving…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-0e65e324-5612-4228-b993-a1ee5aa29ad8",
+    "location": "Italy (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Infrastructure Engineer",
+    "url": "https://jobs.lever.co/jobgether/0e65e324-5612-4228-b993-a1ee5aa29ad8"
   },
   "lever-jobgether-0f637531-d3d6-4eb3-bac4-e953a78ef86a": {
     "company": "Jobgether",
@@ -41313,6 +42350,29 @@
     "status": "below",
     "title": "Data Warehouse Developer",
     "url": "https://jobs.lever.co/jobgether/14330652-a4a7-4aa3-9c7f-56c6aa367cb7"
+  },
+  "lever-jobgether-14967e7b-8f80-48a2-961a-f9c8dc94e635": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Roblox Developer based in San Francisco Bay Area, CA.\nWe are looking for a technically skilled and creative Roblox Developer to build high-quality, immersive interactive gaming experiences for leading entertainment and consumer brands. In this role, you will collaborate with designers, artists, product teams, and engineers to transform creative concepts into engaging, scalable gameplay. You will take ownership of development projects from initial concept through implementation, using advanced Luau scripting and the latest Roblox technologies. Your work will focus on delivering polished gameplay mechanics, interactive features, and optimized experiences across PC, mobile, and console platforms. This opportunity is ideal for an experienced developer who enjoys…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-14967e7b-8f80-48a2-961a-f9c8dc94e635",
+    "location": "San Francisco Bay Area (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Roblox Developer",
+    "url": "https://jobs.lever.co/jobgether/14967e7b-8f80-48a2-961a-f9c8dc94e635"
   },
   "lever-jobgether-14969bfb-b42b-44bd-8524-9c3a3b76831a": {
     "company": "Jobgether",
@@ -41502,6 +42562,29 @@
     "title": "Senior Software Engineer - Rust - Consumer Growth",
     "url": "https://jobs.lever.co/jobgether/20c51cd8-6fc2-41a5-ab47-fa5dd9b1f66c"
   },
+  "lever-jobgether-210ec97a-6dcd-4d00-9820-980d5d002ece": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Full Stack Developer based in the United States.\nAs a Full Stack Developer, you will contribute your software engineering expertise to an innovative AI research and evaluation project. You will use your knowledge of frontend and backend development to assess AI-generated code, documents, and practical workflows, helping improve the quality and capabilities of next-generation AI systems. The role involves working with Claude alongside Google Workspace, Microsoft Office, and Claude Cowork to evaluate real-world applications and use cases. You will provide structured feedback, document technical observations, and help identify opportunities for improvement. This opportunity is particularly suited to developers who enjoy combining hands-on coding knowledge with…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-210ec97a-6dcd-4d00-9820-980d5d002ece",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Full Stack Developer",
+    "url": "https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece"
+  },
   "lever-jobgether-219cfa2f-204e-4ae8-bb0e-ca875bd7e36d": {
     "company": "Jobgether",
     "company_slug": "",
@@ -41640,6 +42723,32 @@
     "title": "Senior Software Engineer, Design Systems",
     "url": "https://jobs.lever.co/jobgether/2991e07f-0ebc-4de0-821b-b0a220f7c49c"
   },
+  "lever-jobgether-2b165c8a-0bd7-48da-a97f-99d63392b8e4": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Infrastructure Engineer - Cloud Fabric based in Czechia.\nAs a Senior Infrastructure Engineer, you will design, build, and operate highly available multi-cloud infrastructure and global edge networking. You will help secure and optimize the systems that connect customers to critical cloud-based services across AWS and GCP. Working across networking, Kubernetes, automation, and platform engineering, you will ensure high performance, reliability, and scalability. You will also contribute to shared infrastructure capabilities that empower engineering teams to deploy services and expand into new regions efficiently. This is a hands-on opportunity to solve complex networking challenges in a collaborative, security-focused environment while supporting…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-2b165c8a-0bd7-48da-a97f-99d63392b8e4",
+    "location": "Czechia (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Networking"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Infrastructure Engineer - Cloud Fabric",
+    "url": "https://jobs.lever.co/jobgether/2b165c8a-0bd7-48da-a97f-99d63392b8e4"
+  },
   "lever-jobgether-2d51b860-4775-4cfd-a681-166830c59f02": {
     "company": "Jobgether",
     "company_slug": "",
@@ -41710,6 +42819,52 @@
     "status": "below",
     "title": "Senior Software Engineer",
     "url": "https://jobs.lever.co/jobgether/30fd5b47-3c59-4cf5-b043-888478c6224e"
+  },
+  "lever-jobgether-3504a699-1b0f-4a05-97b4-1c2cdb5f8d6e": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a CSFE Instructional Developer for Seabee Engineering Aide (EA) based in the United States.\nThe Instructional Developer will design, develop, and maintain specialized training programs and curriculum supporting Seabee Engineering Aide personnel. This role combines extensive operational knowledge of the Naval Construction Force with instructional design expertise to deliver accurate, effective, and mission-focused learning solutions. You will collaborate with subject matter experts and training stakeholders to translate complex technical requirements into structured educational content. Your work will include developing training objectives, assessments, course materials, and technology-based learning solutions. As a remote member of a dedicated instructional…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-3504a699-1b0f-4a05-97b4-1c2cdb5f8d6e",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "CSFE Instructional Developer for Seabee Engineering Aide (EA)",
+    "url": "https://jobs.lever.co/jobgether/3504a699-1b0f-4a05-97b4-1c2cdb5f8d6e"
+  },
+  "lever-jobgether-37923be6-7a34-4ae1-a193-21733188ca0a": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer, AI Expert based in the United States.\nWe are seeking an experienced Software Engineer to help build and maintain realistic simulated business environments used to test and evaluate next-generation AI assistants. In this role, you will develop a simulated hair salon and head spa business environment, ensuring its records, services, operational data, and connected tools accurately reflect defined business scenarios. You will translate technical specifications into reliable, reproducible systems and workflows, with a strong focus on data integrity and system consistency. Working independently in a remote project environment, you will also troubleshoot issues, validate outputs, and maintain clear technical documentation. Your work will directly…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-37923be6-7a34-4ae1-a193-21733188ca0a",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Engineer, AI Expert",
+    "url": "https://jobs.lever.co/jobgether/37923be6-7a34-4ae1-a193-21733188ca0a"
   },
   "lever-jobgether-38eba909-27ea-4e28-be46-2bf721961aa5": {
     "company": "Jobgether",
@@ -41876,6 +43031,29 @@
     "status": "below",
     "title": "Senior Software Engineer - Full Stack development",
     "url": "https://jobs.lever.co/jobgether/42fe5836-d01b-4cf8-a1d4-a26836f908f8"
+  },
+  "lever-jobgether-4381b922-6825-49c6-b2a3-879879651167": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer, Test based in India.\nJoin a technology-driven engineering team focused on building reliable, high-quality digital products in the insurance technology space. As a Software Engineer, Test, you will design and develop automated testing solutions from the ground up. You will help establish scalable testing frameworks that improve software quality, execution speed, and release confidence. Working closely with engineers, designers, and product managers, you will contribute to delivering dependable features and a seamless user experience. This role combines hands-on automation development, risk-based testing, and continuous quality improvement. You will have the opportunity to influence engineering practices and strengthen testing standards…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-4381b922-6825-49c6-b2a3-879879651167",
+    "location": "India (Remote)",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Engineer, Test",
+    "url": "https://jobs.lever.co/jobgether/4381b922-6825-49c6-b2a3-879879651167"
   },
   "lever-jobgether-440fbe5d-1271-42eb-b65a-fd59b067808c": {
     "company": "Jobgether",
@@ -42048,6 +43226,30 @@
     "title": "C# .Net Application Developer",
     "url": "https://jobs.lever.co/jobgether/4b0a7e5a-129a-46dc-87ad-4d8b63bbbc28"
   },
+  "lever-jobgether-4c02be68-2bb8-4ec8-b525-63a955a890e2": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer – Java / AWS based in Mexico.\nWe are seeking an experienced Senior Software Engineer to design and deliver complex, high-impact enterprise applications. In this fully remote position, you will leverage your expertise in Java, Spring Framework, and cloud technologies to build scalable, secure, and resilient software solutions. You will take ownership of key architectural decisions and guide features throughout their entire development lifecycle, from initial design to production deployment. Working within an Agile environment, you will collaborate with international engineering and product teams while contributing to technical excellence. This role also offers opportunities to explore emerging technologies, including AI-powered tools…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-4c02be68-2bb8-4ec8-b525-63a955a890e2",
+    "location": "Mexico (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer – Java / AWS",
+    "url": "https://jobs.lever.co/jobgether/4c02be68-2bb8-4ec8-b525-63a955a890e2"
+  },
   "lever-jobgether-4dc812ba-8533-450e-8141-07b86fe6cd27": {
     "company": "Jobgether",
     "company_slug": "",
@@ -42097,6 +43299,54 @@
     "title": "Systems Engineer (L1.5–L2 - Microsoft 365)",
     "url": "https://jobs.lever.co/jobgether/5105c285-3346-476d-b938-b223cb7a12c0"
   },
+  "lever-jobgether-51960e5f-68f5-4fea-a0a6-7cac0fd56476": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer Pleno C# com React based in Brazil.\nWe are looking for a talented Mid-Level Software Engineer with strong back-end development skills in C# and experience working with React. In this role, you will contribute to the development and maintenance of critical financial technology systems. You will design and build robust APIs, integrations, and scalable applications while supporting front-end development initiatives. Working within a collaborative engineering team, you will help ensure system performance, security, reliability, and availability. This is an opportunity to tackle complex technical challenges, influence architectural decisions, and contribute to solutions that support essential financial operations.\nHow Jobgether works:\nWe use an…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-51960e5f-68f5-4fea-a0a6-7cac0fd56476",
+    "location": "Brazil (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "SOFTWARE ENGINEER Pleno C# com React.",
+    "url": "https://jobs.lever.co/jobgether/51960e5f-68f5-4fea-a0a6-7cac0fd56476"
+  },
+  "lever-jobgether-55c2625d-1942-439d-8c7c-65b8911266bb": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Full Stack Developer (JavaScript) based in the Netherlands.\nAs a Full Stack Developer, you will contribute to building and improving a scalable software platform in the software escrow and disaster recovery space. You will use your JavaScript expertise to develop reliable, efficient, and user-focused applications across the front end and back end. Working with modern technologies such as React, Next.js, GraphQL, and TypeScript, you will help deliver high-quality features and maintainable solutions. You will collaborate closely with a remote-first team that values open communication, feedback, and continuous improvement. This role offers the opportunity to influence product development while working in a dynamic startup environment. You will also have the…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-55c2625d-1942-439d-8c7c-65b8911266bb",
+    "location": "Netherlands (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Disaster recovery"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Full Stack Developer (Javascript)",
+    "url": "https://jobs.lever.co/jobgether/55c2625d-1942-439d-8c7c-65b8911266bb"
+  },
   "lever-jobgether-55e7212d-5e18-4d26-977b-d1b86ca7ec18": {
     "company": "Jobgether",
     "company_slug": "",
@@ -42144,6 +43394,29 @@
     "status": "below",
     "title": "Desenvolvedor Backend Pleno - NodeJS/Java/Python",
     "url": "https://jobs.lever.co/jobgether/56a3bf98-e0aa-4d04-91de-4e1a46020843"
+  },
+  "lever-jobgether-56cb3767-8d57-43e9-a5dc-5f2b04eb9550": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer Pleno C# com React based in Brazil.\nWe are looking for a Mid-Level Software Engineer with strong back-end development skills and experience working with C# and React. In this role, you will contribute to the development and maintenance of critical financial technology systems, building reliable and scalable solutions. You will primarily focus on back-end architecture while also contributing to front-end development and user-facing applications. Working within a collaborative engineering team, you will help design robust APIs, improve system performance, and ensure high standards of software quality. You will also contribute to the evolution of financial infrastructure, supporting essential treasury and credit funding operations. This is an…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-56cb3767-8d57-43e9-a5dc-5f2b04eb9550",
+    "location": "Brazil (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "SOFTWARE ENGINEER Pleno C#",
+    "url": "https://jobs.lever.co/jobgether/56cb3767-8d57-43e9-a5dc-5f2b04eb9550"
   },
   "lever-jobgether-57ff0e0f-43a2-49fc-9ca7-a34d4de99b5d": {
     "company": "Jobgether",
@@ -42193,6 +43466,31 @@
     "status": "below",
     "title": "Senior Java Software Engineer (Security Engineering)",
     "url": "https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa"
+  },
+  "lever-jobgether-5a60c034-0a67-4fb6-8be2-ed8f34ac8c67": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer, Backend (Consumer - Growth Foundations) based in Canada.\nWe are seeking an experienced Senior Backend Software Engineer to build and scale the foundational infrastructure that powers large-scale user growth initiatives. In this role, you will design high-performance distributed systems supporting notifications, referral programs, incentives, user segmentation, and personalized communications. You will contribute to critical backend services and machine learning-powered capabilities used across multiple products and international markets. Working closely with engineering, product, design, and leadership teams, you will help shape technical roadmaps and deliver impactful solutions. This position offers the opportunity to drive rapid…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-5a60c034-0a67-4fb6-8be2-ed8f34ac8c67",
+    "location": "Canada (Remote)",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Distributed systems"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer, Backend (Consumer - Growth Foundations)",
+    "url": "https://jobs.lever.co/jobgether/5a60c034-0a67-4fb6-8be2-ed8f34ac8c67"
   },
   "lever-jobgether-5a63ada3-3dca-40ec-ae76-f78e2c9b0de4": {
     "company": "Jobgether",
@@ -42287,6 +43585,32 @@
     "status": "below",
     "title": "Software Engineer II (ServiceNow Developer)",
     "url": "https://jobs.lever.co/jobgether/5ec7c5df-edd0-468a-badc-f51d86a893c8"
+  },
+  "lever-jobgether-5ed007d4-10e6-4ae6-893b-96650715f58a": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Backend Java Developer based in Chile.\nAs a Senior Backend Java Developer, you will design, develop, and maintain robust, scalable backend services that support high-impact digital transformation projects. You will contribute to building reliable applications, developing APIs, and integrating relational databases and cloud-based infrastructure. Working with modern technologies such as Java, Spring, Quarkus, Python, and AWS, you will help deliver secure, high-performance solutions. You will participate in technical discussions, code reviews, and continuous improvement initiatives to ensure software quality and maintainability. This fully remote opportunity offers the chance to work on challenging projects across industries in a collaborative, agile, and…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-5ed007d4-10e6-4ae6-893b-96650715f58a",
+    "location": "Chile (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior - Backend Java",
+    "url": "https://jobs.lever.co/jobgether/5ed007d4-10e6-4ae6-893b-96650715f58a"
   },
   "lever-jobgether-609096b6-cebe-4729-ab36-06f85c47fa23": {
     "company": "Jobgether",
@@ -42692,6 +44016,31 @@
     "title": "Senior Agentic Software Engineer",
     "url": "https://jobs.lever.co/jobgether/6e84ab9b-62da-4de6-af0e-5fc6e20646c9"
   },
+  "lever-jobgether-6ffcfcf9-a603-42d1-9249-ade94a98474b": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer based in Portugal.\nJoin a fast-growing technology environment focused on building innovative, secure, and scalable endpoint management solutions. As a Senior Software Engineer, you will play a key role in developing and delivering product capabilities that help organizations manage devices and strengthen their cybersecurity posture. You will work primarily with Windows systems while contributing to expanding support for macOS and Linux. The role combines software engineering, system-level development, performance optimization, and security improvements. You will have the opportunity to influence technical decisions, improve development practices, and solve complex engineering challenges. Working alongside experienced professionals,…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-6ffcfcf9-a603-42d1-9249-ade94a98474b",
+    "location": "Portugal (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Linux"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer",
+    "url": "https://jobs.lever.co/jobgether/6ffcfcf9-a603-42d1-9249-ade94a98474b"
+  },
   "lever-jobgether-719d4612-5385-4d6c-a67d-c107bdc20377": {
     "company": "Jobgether",
     "company_slug": "",
@@ -42742,6 +44091,30 @@
     "title": "Full-Stack Software Engineer",
     "url": "https://jobs.lever.co/jobgether/72ecca1d-2bdf-4b15-a89e-e3cda69087fb"
   },
+  "lever-jobgether-7347863c-3264-4cba-94db-4ecdcab39ac6": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior SharePoint Developer based in the United States.\nWe are seeking an experienced Senior SharePoint Developer to design, build, and scale advanced solutions across Microsoft 365, SharePoint Online, and the Power Platform ecosystem. This hands-on engineering role combines modern front-end development, back-end services, and enterprise integrations to extend the capabilities of Microsoft technologies. You will develop sophisticated SPFx applications, custom Power Apps, and scalable APIs while applying strong software engineering principles. Working with cross-functional teams, you will translate business needs into reliable technical solutions. You will also help strengthen engineering standards through automated testing, CI/CD, and modular architecture.…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-7347863c-3264-4cba-94db-4ecdcab39ac6",
+    "location": "US (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior SharePoint Developer",
+    "url": "https://jobs.lever.co/jobgether/7347863c-3264-4cba-94db-4ecdcab39ac6"
+  },
   "lever-jobgether-73b5a52e-6e6a-4c64-9af6-be7927b64a37": {
     "company": "Jobgether",
     "company_slug": "",
@@ -42764,6 +44137,29 @@
     "status": "below",
     "title": "Senior Systems Engineer Belgium & Luxembourg",
     "url": "https://jobs.lever.co/jobgether/73b5a52e-6e6a-4c64-9af6-be7927b64a37"
+  },
+  "lever-jobgether-74259572-9c2f-4f66-a9f6-3becb307c84c": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior React Software Engineer based in Michigan.\nAs a Senior React Software Engineer, you will help build and evolve modern digital experiences within a technology-driven engineering organization. You will develop scalable, high-performance front-end applications that make complex services simpler and more accessible for customers. Working closely with designers, back-end developers, and fellow engineers, you will translate product requirements and visual concepts into reliable, responsive user interfaces. You will contribute to technical quality through reusable components, thoughtful testing, and continuous performance improvements. Joining a collaborative, international engineering environment, you will have opportunities to share ideas, explore emerging…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-74259572-9c2f-4f66-a9f6-3becb307c84c",
+    "location": "Michigan (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior React Software Engineer",
+    "url": "https://jobs.lever.co/jobgether/74259572-9c2f-4f66-a9f6-3becb307c84c"
   },
   "lever-jobgether-75aee500-d8fe-4bfd-84a5-9174d48ceb22": {
     "company": "Jobgether",
@@ -42810,6 +44206,31 @@
     "status": "below",
     "title": "Senior Specialist, Application Developer",
     "url": "https://jobs.lever.co/jobgether/7a69aaad-d6fe-4bd6-94b1-c0956ac9ac56"
+  },
+  "lever-jobgether-7acf70f3-fa53-4689-bd98-71e0efbb9a39": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer based in Ireland.\nJoin a fast-growing technology environment focused on building innovative, secure, and scalable endpoint management solutions. As a Senior Software Engineer, you will play a key role in developing and delivering product capabilities that help organizations manage devices and strengthen their cybersecurity posture. You will work primarily with Windows systems while contributing to expanding support for macOS and Linux. The role combines software engineering, system-level development, performance optimization, and security improvements. You will have the opportunity to influence technical decisions, improve development practices, and solve complex engineering challenges. Working alongside experienced professionals, you…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-7acf70f3-fa53-4689-bd98-71e0efbb9a39",
+    "location": "Ireland (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Linux"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer",
+    "url": "https://jobs.lever.co/jobgether/7acf70f3-fa53-4689-bd98-71e0efbb9a39"
   },
   "lever-jobgether-7e2b20d3-a92b-4523-8d79-22eb70f32619": {
     "company": "Jobgether",
@@ -43219,6 +44640,32 @@
     "title": "Senior Software Engineer - Payments",
     "url": "https://jobs.lever.co/jobgether/972c5c6d-b5db-42a1-9753-27ecdf4299e7"
   },
+  "lever-jobgether-9ba3f6ac-a527-49b6-942e-259ed2b33a47": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cloud Platform Engineer based in Romania.\nWe are seeking a Cloud Platform Engineer to design, build, and operate secure, scalable cloud infrastructure on Microsoft Azure. In this role, you will develop and maintain infrastructure-as-code solutions that enable engineering teams to deploy and manage services efficiently. You will contribute to cloud landing zones, networking, identity management, security policies, and automated deployment pipelines. Working within a collaborative engineering environment, you will help ensure platform reliability, resilience, and regulatory compliance. You will drive automation, improve operational processes, and promote secure-by-default practices across cloud environments. This is an opportunity to contribute to a critical…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-9ba3f6ac-a527-49b6-942e-259ed2b33a47",
+    "location": "Romania (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Networking"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Cloud Platform Engineer",
+    "url": "https://jobs.lever.co/jobgether/9ba3f6ac-a527-49b6-942e-259ed2b33a47"
+  },
   "lever-jobgether-9bddd88a-8ccc-4353-a35a-a5121910b239": {
     "company": "Jobgether",
     "company_slug": "",
@@ -43592,6 +45039,31 @@
     "title": "Senior Backend Engineer, Payroll Core & Experience",
     "url": "https://jobs.lever.co/jobgether/ac07ded7-cdf6-4685-a5cc-68e316ca4163"
   },
+  "lever-jobgether-ad5d4dbc-9e3a-49bc-a298-4d3a4bc5a9da": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer based in Canada.\nWe are seeking an experienced Senior Software Engineer with strong technical leadership skills to design, build, and maintain modern full-stack applications. In this role, you will contribute to the development of scalable web services, APIs, and data processing workflows using Python, React, and cloud-based technologies. You will collaborate closely with product and engineering teams to translate business needs into reliable technical solutions. A key focus will be leveraging AI-powered development tools and agentic workflows to improve engineering productivity and software quality. You will also guide junior developers, lead technical discussions, and actively participate in collaborative programming sessions. This…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-ad5d4dbc-9e3a-49bc-a298-4d3a4bc5a9da",
+    "location": "Canada (Remote)",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer",
+    "url": "https://jobs.lever.co/jobgether/ad5d4dbc-9e3a-49bc-a298-4d3a4bc5a9da"
+  },
   "lever-jobgether-ad8c4b79-18bc-4367-a383-b322be9220f7": {
     "company": "Jobgether",
     "company_slug": "",
@@ -43618,6 +45090,29 @@
     "status": "below",
     "title": "EverHealth - Software Engineer",
     "url": "https://jobs.lever.co/jobgether/ad8c4b79-18bc-4367-a383-b322be9220f7"
+  },
+  "lever-jobgether-ae599c30-9068-4c95-a08a-1d0e72cd62c9": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer (Java) – Carrier Enablers based in Poland.\nAs a Senior Software Engineer, you will play a key role in building and evolving scalable software solutions that connect logistics platforms with external carrier networks across international markets. You will design reliable, event-driven microservices that support the seamless exchange of tracking events, shipment manifests, parcel identifiers, and other critical logistics data. Working within a collaborative engineering environment, you will tackle complex integration challenges and contribute to architectural decisions with a strong focus on performance and scalability. You will take ownership of technical initiatives from initial design through deployment while helping maintain high…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-ae599c30-9068-4c95-a08a-1d0e72cd62c9",
+    "location": "Poland (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer (Java) - Carrier Enablers",
+    "url": "https://jobs.lever.co/jobgether/ae599c30-9068-4c95-a08a-1d0e72cd62c9"
   },
   "lever-jobgether-b3d9c393-4a6e-4d71-9569-0a3ee4ffb581": {
     "company": "Jobgether",
@@ -43901,6 +45396,52 @@
     "title": "Senior Consultant / Software Engineer Java m/w/d",
     "url": "https://jobs.lever.co/jobgether/bc75bf08-ab5e-4354-b0b1-60bba8f98ff9"
   },
+  "lever-jobgether-bceb56ae-855a-46b5-aee9-2f7436f7f71a": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a SAP SSFF Integration Suite Developer Sr. based in Switzerland.\nWe are seeking a Senior SAP SuccessFactors Integration Suite Developer to lead the design, development, and implementation of enterprise-level integration solutions. In this role, you will drive interoperability between SAP SuccessFactors and other critical business systems, including SAP S/4HANA. You will leverage your expertise in SAP BTP Integration Suite to build reliable, scalable, and high-performing integration architectures. Working closely with multidisciplinary teams, you will contribute to strategic technical decisions and continuous improvement initiatives. This position also offers the opportunity to provide technical leadership, mentor colleagues, and share expertise. The engagement…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-bceb56ae-855a-46b5-aee9-2f7436f7f71a",
+    "location": "Switzerland (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "SAP SSFF Integration Suite Developer Sr.",
+    "url": "https://jobs.lever.co/jobgether/bceb56ae-855a-46b5-aee9-2f7436f7f71a"
+  },
+  "lever-jobgether-bd032d3f-926f-4b08-a0cd-7aad7c302088": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Software Engineer – AI & Content (Content Engineer) based in Spain.\nAre you passionate about exploring emerging AI technologies and turning technical discoveries into practical engineering solutions?\nIn this role, AI research and experimentation will be a core part of your everyday work, not just a side project.\nYou will investigate new large language models, AI agents, and developer tools, evaluating their real-world potential through hands-on experiments and benchmarks.\nYou will transform your findings into technical courses, workshops, and live sessions for an experienced developer audience.\nAlongside research and content creation, you will contribute directly to a proprietary software platform and help engineering teams adopt AI effectively.\nThis…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-bd032d3f-926f-4b08-a0cd-7aad7c302088",
+    "location": "Spain (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Engineer · AI & Content (Content Engineer)",
+    "url": "https://jobs.lever.co/jobgether/bd032d3f-926f-4b08-a0cd-7aad7c302088"
+  },
   "lever-jobgether-bd1ea402-2142-4481-936a-bf535ff5128a": {
     "company": "Jobgether",
     "company_slug": "",
@@ -44090,6 +45631,29 @@
     "title": "IBM webMethods Integration Developer",
     "url": "https://jobs.lever.co/jobgether/c713f727-019a-4733-b607-81a819138fc2"
   },
+  "lever-jobgether-c7560653-7030-4afe-9076-8e2ec3e44418": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "security",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sr. Software Engineer – AI and PHP based in Texas.\nThis is an opportunity for a senior software engineer to shape the future of software development within a team building solutions for mental and behavioral healthcare professionals. The role combines deep PHP and object-oriented programming expertise with a forward-thinking approach to integrating AI into the software development lifecycle. You will lead technical initiatives, modernize development practices, and explore ways to use AI to improve coding, testing, debugging, and delivery. Working closely with leadership and product partners, you will influence architecture decisions and translate business needs into scalable technical solutions. You will also mentor engineers, champion code quality and…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-c7560653-7030-4afe-9076-8e2ec3e44418",
+    "location": "Texas (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Sr. Software Engineer- AI and PHP",
+    "url": "https://jobs.lever.co/jobgether/c7560653-7030-4afe-9076-8e2ec3e44418"
+  },
   "lever-jobgether-c7d8bef6-0ed2-4ce5-858e-221249bf9434": {
     "company": "Jobgether",
     "company_slug": "",
@@ -44187,6 +45751,30 @@
     "title": "Senior Backend Engineer (.NET / SQL Server)",
     "url": "https://jobs.lever.co/jobgether/cd0a2996-6500-464b-b186-047336e14777"
   },
+  "lever-jobgether-cf312b5d-0506-4470-b2cf-b577b14466da": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Platform Engineer based in the United States .\nThis role offers the opportunity to shape the core technology foundation behind a growing SaaS platform. You will design and maintain shared infrastructure, backend services, and developer tools that enable product teams to build and deliver reliable experiences. Working across cloud infrastructure, security, identity, search, and AI systems, you will take ownership of complex technical initiatives from initial design through production deployment. You will have significant autonomy to identify challenges, define solutions, and influence engineering standards and long-term technical strategy. Collaborating across teams, you will improve platform reliability, scalability, security, and developer experience. This…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-cf312b5d-0506-4470-b2cf-b577b14466da",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Platform Engineer",
+    "url": "https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da"
+  },
   "lever-jobgether-cfd83b6a-1072-4063-9789-e1be21ebcf78": {
     "company": "Jobgether",
     "company_slug": "",
@@ -44232,6 +45820,54 @@
     "status": "below",
     "title": "Looker Developer",
     "url": "https://jobs.lever.co/jobgether/d49bf191-0ca3-4aad-a50f-be83eb694ea9"
+  },
+  "lever-jobgether-d88e0ef2-b4c4-48f2-bd0c-67e11aa9645d": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "cloud",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Semi Senior Java/Python Developer based in Chile.\nJoin a dynamic technology team contributing to the development and evolution of innovative cloud-based products. In this role, you will work with Python and Java to build, enhance, and optimize technological solutions with global reach. You will be part of a collaborative engineering environment focused on technical excellence, continuous improvement, and innovation. Working within a team responsible for developing critical data-driven solutions, you will help deliver new functionalities and improve existing products. This opportunity offers exposure to large-scale technology initiatives and the chance to contribute to solutions that support smarter financial and business decisions worldwide.\nHow Jobgether…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-d88e0ef2-b4c4-48f2-bd0c-67e11aa9645d",
+    "location": "Chile (Remote)",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Semi Senior Java/Python Developer",
+    "url": "https://jobs.lever.co/jobgether/d88e0ef2-b4c4-48f2-bd0c-67e11aa9645d"
+  },
+  "lever-jobgether-da7a9fc3-e542-4615-bb73-3b5b44385ef6": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior IntelliMatch Developer based in India.\nWe are seeking an experienced Senior IntelliMatch Developer to support the development and optimization of financial reconciliation systems. In this role, you will customize and configure IntelliMatch solutions to meet complex business and client requirements. You will contribute to automating reconciliation processes, improving system performance, and ensuring reliable application operations. Working alongside international professionals and financial-sector stakeholders, you will help deliver effective technical solutions across different environments. The position combines hands-on development, application support, data analysis, and collaboration within an Agile framework. This is an opportunity to work on…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-da7a9fc3-e542-4615-bb73-3b5b44385ef6",
+    "location": "India (Remote)",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior IntelliMatch Developer",
+    "url": "https://jobs.lever.co/jobgether/da7a9fc3-e542-4615-bb73-3b5b44385ef6"
   },
   "lever-jobgether-dc5ed77f-d92a-44ef-b33f-01794e529e36": {
     "company": "Jobgether",
@@ -44374,6 +46010,52 @@
     "title": "Software Engineer II",
     "url": "https://jobs.lever.co/jobgether/e476260c-f14f-4948-bfa0-353c0525e4c4"
   },
+  "lever-jobgether-ea55252a-bb43-4722-8a22-b5224503197a": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Systems Engineer based in Ohio.\nAs a Systems Engineer, you will play a key role in designing, integrating, and optimizing complex systems to ensure successful project delivery and operational performance. You will work across multidisciplinary teams, bringing together technical specialists, stakeholders, and customers to develop cohesive solutions that meet both business and technical requirements. From requirements management and system architecture to risk assessment and quality engineering, you will oversee critical aspects of the system development lifecycle. You will help translate complex needs into structured engineering solutions, ensuring systems are reliable, scalable, and fit for real-world applications. Working in a collaborative and…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-ea55252a-bb43-4722-8a22-b5224503197a",
+    "location": "Ohio (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Systems Engineer",
+    "url": "https://jobs.lever.co/jobgether/ea55252a-bb43-4722-8a22-b5224503197a"
+  },
+  "lever-jobgether-eb05f44d-b044-4e9c-b1b7-4e118eb78984": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Cisco UC Infrastructure Engineer based in the United States.\nIn this remote, 12-month contract role, you will support a major infrastructure refresh for a federal healthcare agency, modernizing the server environment behind its Cisco Unified Communications platform. You will combine hands-on infrastructure engineering with advanced production support to ensure critical voice services remain reliable throughout the transition. Your work will span Cisco UCS server deployment and upgrades, VMware administration, automation, and Tier 3 troubleshooting. You will help improve operational efficiency by developing Ansible playbooks, strengthening backup practices, and maintaining technical documentation. Working within a defined modernization project, you will…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-eb05f44d-b044-4e9c-b1b7-4e118eb78984",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Cisco UC Infrastructure Engineer",
+    "url": "https://jobs.lever.co/jobgether/eb05f44d-b044-4e9c-b1b7-4e118eb78984"
+  },
   "lever-jobgether-ec5bbeed-fabb-40f4-99fb-4d55bcf5b503": {
     "company": "Jobgether",
     "company_slug": "",
@@ -44493,6 +46175,31 @@
     "status": "below",
     "title": "Senior Systems Engineer Belgium & Luxembourg",
     "url": "https://jobs.lever.co/jobgether/f06939f0-0aeb-4991-b0f3-077d9165cee8"
+  },
+  "lever-jobgether-f0e807d5-7ef4-4ef0-b4ad-f9b0d5663fd5": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) Software Engineer - Device Connectivity (Go) (m/f/d) based in Germany.\nAs a (Senior) Software Engineer specializing in Device Connectivity, you will help build and scale the technology connecting distributed energy devices to an intelligent energy management platform. You will be responsible for integrating equipment such as solar inverters, batteries, electric vehicle charging infrastructure, and heat pumps into a unified system. Working primarily with Go and IoT technologies, you will develop reliable edge services and ensure seamless communication across devices from different manufacturers. You will contribute throughout the product lifecycle, from technical integration and implementation to testing and support. In close collaboration with…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-f0e807d5-7ef4-4ef0-b4ad-f9b0d5663fd5",
+    "location": "Germany (Remote)",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "(Senior) Software Engineer - Device Connectivity (Go)",
+    "url": "https://jobs.lever.co/jobgether/f0e807d5-7ef4-4ef0-b4ad-f9b0d5663fd5"
   },
   "lever-jobgether-f1662ecb-aa69-484d-9c24-e524981ec244": {
     "company": "Jobgether",
@@ -44678,6 +46385,29 @@
     "status": "below",
     "title": "Backend Engineer - Payroll Country Expansion team (GMT O TO GMT+2)",
     "url": "https://jobs.lever.co/jobgether/f9b5d965-b944-4bbf-a779-98884bd6d023"
+  },
+  "lever-jobgether-fa081df0-a0b0-434d-9bde-d89d13f9969c": {
+    "company": "Jobgether",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "data protection",
+    "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior .NET C# Application Developer based in the United States.\nWe are looking for an experienced application developer to design, enhance, and maintain technology solutions supporting critical healthcare and human services programs. In this senior role, you will use your expertise in .NET technologies, databases, APIs, and frontend development to build reliable, scalable applications. You will help ensure system availability, resolve production issues, and translate complex business requirements into effective technical solutions. Working closely with engineering teams and project managers, you will contribute to application modernization, performance improvements, and successful deployments. The role also involves providing technical leadership and…",
+    "exp": "",
+    "extras": [
+      "Backup & data protection"
+    ],
+    "found_at": "2026-12-24T11:36:36.951093+05:30",
+    "id": "lever-jobgether-fa081df0-a0b0-434d-9bde-d89d13f9969c",
+    "location": "US (Remote)",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior .NET C# Application Developer",
+    "url": "https://jobs.lever.co/jobgether/fa081df0-a0b0-434d-9bde-d89d13f9969c"
   },
   "lever-jobgether-fb4c6d54-3434-4d42-aa4b-1d7c68eeb266": {
     "company": "Jobgether",
