@@ -2,6 +2,68 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-25 03:06 IST — 9 new matches
+
+### New matches
+- **Senior Software Engineer, Windows Systems, Google Cloud M2VM** — Google (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496922981 · posted 9 hours ago
+  Why it fits: C++, Go, Disaster recovery, Networking, Active Directory / LDAP, domain: cloud
+- **Senior AI Infrastructure Engineer** — Teradata (Hyderabad, Telangana, India) · score 10/10 · skills 7/14 (50%) · via skill search
+  https://www.linkedin.com/jobs/view/4505207587 · posted 3 hours ago
+  Why it fits: C++, Go, Python, REST APIs, Distributed systems, Networking, Generative AI, domain: infrastructure
+- **Senior Software Engineer, AI Platform** — Cisco (San Jose, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4505619778 · posted 1 day ago
+  Why it fits: Python, REST APIs, Distributed systems, Generative AI, domain: platform
+- **Senior Software Engineer (Go Lang)** — SailPoint (Pune Division, Maharashtra, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4506170025 · posted 3 hours ago
+  Why it fits: Go, REST APIs, Distributed systems, domain: identity
+- **Senior Software Engineer, Full Stack** — Google (Hyderabad, Telangana, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4504991814 · posted 7 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: distributed
+- **Senior Software Engineer, AI/ML, Google Cloud** — Google (Hyderabad, Telangana, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4497135798 · posted 9 hours ago
+  Why it fits: C++, Python, Networking, domain: cloud
+- **Software Engineer II - Azure Intelligent Container Platform** — Microsoft (Beijing, Beijing, China) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4478049524 · posted 1 day ago
+  Why it fits: Go, Python, Distributed systems, Generative AI, domain: platform
+- **Senior Python Developer** — Bounteous (Singapore, Singapore) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4491799465 · posted 16 hours ago
+  Why it fits: Python, REST APIs, Distributed systems, domain: platform
+- **Engineer, Staff-Machine Learning-Embedded,C++** — Qualcomm (Greater Hyderabad Area) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4495994245 · posted 2 days ago
+  Why it fits: C++, Python, Linux, REST APIs, Generative AI, domain: cloud
+
+### Below threshold
+- Platform Software Engineer 2 — Oracle (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4495422274
+- Sr. Software Engineer, Real-Time Storage — SpaceX Super Intelligence (Palo Alto, CA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497692308
+- Developer III - Software Engineering - C++ — UST (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4488215296
+- Golang Developer — Fractal (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4496937437
+- Senior Software Engineer - Python — Venmo (Austin, TX) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497855611
+- Senior Software Engineer - Python — Venmo (San Jose, CA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497853697
+- Senior Python Engineer (ML/AI, Cloud-Native) — Jobgether (Brazil (Remote)) · score 8/10 · skills 2/14 (14%) · https://jobs.lever.co/jobgether/829cecce-fd55-4f7d-ac91-73d263246a00
+- Senior Software Engineer, Core Infrastructure- OCI — Oracle (Bengaluru, Karnataka, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504201724
+- Software Engineer III, Networking, Google Cloud — Google (Bengaluru, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4496925883
+- Senior C++ Engineer - EU-Lisa / Starsbourg — SEIDOR (Strasbourg, Grand Est, France) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4506156858
+- Senior Networking Systems Engineer- Scanning — Jobgether (Canada (Remote)) · score 7/10 · skills 1/14 (7%) · https://jobs.lever.co/jobgether/aa900c2f-0eaa-422b-801e-c4816cfce7ab
+- Senior Platform Software Engineer — Oracle (Noida, Uttar Pradesh, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4495404909
+- Advisor .NET Full Stack Developer (C#, ASP.NET, SQL) — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/d51e6c14-1f2f-47d9-b27e-7f9cca580ee0
+- EMS Application Developer (Gridgeo & RTOC) — Jobgether (US (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/f4894e1f-f07a-48ff-9406-af706ac7858c
+- ETL Developer — Jobgether (Atlanta (Remote)) · score 6/10 · skills 0/14 (0%) · https://jobs.lever.co/jobgether/ff81233e-7abf-416c-b62d-bf18d5f37e18
+- Senior Platform Software Engineer — Oracle (Chennai, Tamil Nadu, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4495415483
+- Senior Platform Software Engineer — Oracle (Trivandrum, Kerala, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4495423232
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 8 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 7 searches (skipped, retried first next run): skill search 'software engineer C++ Linux' (India), Marvell (Remote), NetApp (United States), SonicWall (India), Everpure (India), HuntingCube (Remote), Oliver James (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 875 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 18 of 131 slots (33 picked this run): Adobe, Autodesk, Commvault, Google, HuntingCube, ICE, Microsoft, NatWest Group, Nutanix, Oracle, skill search · LinkedIn requests: 40 ok, 11 refused · Careers sites read (jobs in look-back): Jobgether 71 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-24 19:55 IST — 8 new matches
 
 ### New matches
