@@ -2,6 +2,87 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-24 07:27 IST — 13 new matches
+
+### New matches
+- **Software Development Engineer** — Lambda (Bellevue Office (Remote)) · score 10/10 · skills 5/14 (36%) · via careers site
+  https://jobs.ashbyhq.com/Lambda/0233ed0a-7fcb-4bf9-bbac-2b253395b681
+  Why it fits: Go, Python, Linux, Distributed systems, Networking, domain: cloud
+- **Senior Software Engineer - Identity & Access Management** — Lambda (Bellevue, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4494844192 · posted 1 day ago
+  Why it fits: Go, Python, Distributed systems, High availability, Certificate management, domain: identity
+- **Senior Software Engineer (Golang)** — DigiCert (Western Cape, South Africa) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4480226972 · posted 14 hours ago
+  Why it fits: C++, Go, REST APIs, Distributed systems, Networking, Network security, Certificate management, domain: security
+- **Quant Developer (C++) - Fast Growing Company (~HKD 1.2Mil)** — Michael Page (Hong Kong SAR) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4504658764 · posted 11 hours ago
+  Why it fits: C++, Linux, Distributed systems, Networking, domain: platform
+- **Python Developer** — Talentmatics (Bengaluru, Karnataka, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504676370 · posted 15 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: platform
+- **GCR Others - AI Python Developer Service Delivery Transformation - Senior** — EY (Bengaluru, Karnataka, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4503587878 · posted 14 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: security
+- **Software Engineer III - Java/Payments** — JPMorganChase (Dublin, County Dublin, Ireland) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4489414138 · posted 16 hours ago
+  Why it fits: REST APIs, Distributed systems, High availability, domain: cloud
+- **Senior Software Engineer - HPC & Cloud Native Platforms R&D (H/F)** — Bull (Échirolles, Auvergne-Rhône-Alpes, France) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4496370378 · posted 1 day ago
+  Why it fits: Go, Python, Linux, Distributed systems, Networking, domain: cloud
+- **Software Development Engineer, AWS Central SDE Team** — Amazon (US, WA, Seattle) · score 9/10 · skills 3/14 (21%) · via careers site
+  https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team
+  Why it fits: C++, Python, Distributed systems, domain: infrastructure
+- **Cloud Services Software Engineer** — NVIDIA (Seattle, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4504654347 · posted 19 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: cloud
+- **Cloud Services Software Engineer** — NVIDIA (Redmond, WA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4504661015 · posted 19 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: cloud
+- **Cloud Services Software Engineer** — NVIDIA (Santa Clara, CA) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4504645792 · posted 19 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: cloud
+- **Senior Software Engineer, Infrastructure** — Google (Kirkland, WA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4504684090 · posted 14 hours ago
+  Why it fits: C++, Distributed systems, Networking, domain: infrastructure
+
+### Below threshold
+- Software Engineer III - Java Fullstack / AWS — JPMorganChase (Austin, TX) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4455597270
+- Software Developer 2 — Oracle (Austin, TX) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503854916
+- Senior Golang Engineer - Remote — Kake (Cairo, Egypt) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4494201352
+- Software Dev Engineer II - AMZ9956913 — Amazon (US, AZ, Tempe) · score 8/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10637003/software-dev-engineer-ii-amz9956913
+- Software Engineer III (Full-Stack Java/AWS) — JPMorganChase (New York, NY) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4496774621
+- Software Developer 3 — Oracle (Kansas City, MO) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4503862581
+- Middle/Senior Backend Engineer (Go) — Xsolla (Baku, Baku Ekonomic Zone, Azerbaijan) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4478603472
+- Software Engineer III - Java — JPMorganChase (Bengaluru, Karnataka, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505929481
+- Backend Software Engineer III - JAVA/Springboot — JPMorganChase (Chicago, IL) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505934359
+- Software Engineer III — JPMorganChase (Bengaluru, Karnataka, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505916865
+- Software Development Engineer II, Amazon Security Data Engineering, BOAT — Amazon (US, VA, Herndon) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat
+- Software Dev Engineer II - AMZ10564033 — Amazon (US, CO, Denver) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637002/software-dev-engineer-ii-amz10564033
+- Software Dev Engineer II - AMZ10563863 — Amazon (US, AZ, Tempe) · score 7/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637004/software-dev-engineer-ii-amz10563863
+- Senior AI Platform Engineer — NVIDIA (Pune City, Maharashtra, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497601416
+- Software Engineer II - Java, Spring, React, AWS — JPMorganChase (Bengaluru, Karnataka, India) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505928488
+- Software Developer 3 — Oracle (Austin, TX) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4503873140
+- Software Development Engineer III, Controllership Engineering — Amazon (US, WA, Seattle) · score 6/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637092/software-development-engineer-iii-controllership-engineering
+- Senior Identity Platform Engineer - Remote Work | REF#302775 — BairesDev (Santiago Metropolitan Region, Chile) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4491706868
+- IAM Software Engineer (m/w/d) — Raiffeisen Informatik GmbH & Co KG (Vienna, Vienna, Austria) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4505919622
+- Sr. Robotics Software Engineer, Fauna — Amazon (US, NY, New York) · score 5/10 · skills 1/14 (7%) · https://www.amazon.jobs/en/jobs/10637039/sr-robotics-software-engineer-fauna
+- Senior C++ Engineer - Remote Work | REF#311539 — BairesDev (Argentina) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4497013565
+- Senior Software Development Engineer, AtoZ Learn — Amazon (US, WA, Seattle) · score 4/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10637064/senior-software-development-engineer-atoz-learn
+- Software Development Engineer II, Relay Fleet Technology — Amazon (IN, HR, Gurugram) · score 3/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Jobgether careers feed failed (The read operation timed out from api.lever.co); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 4 searches (skipped, retried first next run): Runmap Infotech Private Ltd. (India), Tardis Group (Remote), skill search 'senior C++ engineer' (India), skill search 'systems engineer network security' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 911 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 25 of 133 slots (34 picked this run): Ciena, Coforge, DDN, EPAM Systems, Ericsson, FlexTrade, Google, Hitachi Vantara, Hunter Bond, IBM, Invision AI, JPMorgan, Maersk, NVIDIA, Nutanix, Oracle, SonicWall, skill search · LinkedIn requests: 53 ok, 7 refused · Careers sites read (jobs in look-back): Amazon 39, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0, Rubrik 0, Pure Storage 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-24 03:06 IST — 12 new matches
 
 ### New matches
