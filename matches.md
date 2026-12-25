@@ -2,6 +2,72 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-26 03:08 IST — 13 new matches
+
+### New matches
+- **Platform Software Engineer - GoLang, Kubernetes (4 - 8 yrs)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4490585088 · posted 3 hours ago
+  Why it fits: Go, Python, Linux, Distributed systems, Networking, Certificate management, domain: platform
+- **Software Engineer-Python, Cloud, Kafka, Exp: 6-10 Yrs, Bangalore** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 8/14 (57%) · via watched company
+  https://www.linkedin.com/jobs/view/4497635415 · posted 2 days ago
+  Why it fits: Go, Python, REST APIs, Distributed systems, High availability, Networking, Certificate management, Generative AI, domain: cloud
+- **Software Engineer, Identity Infrastructure** — OpenAI (Seattle, WA) · score 10/10 · skills 5/14 (36%) · via skill search
+  https://www.linkedin.com/jobs/view/4481377718 · posted 8 hours ago
+  Why it fits: Go, Python, Distributed systems, Networking, Network security, domain: identity
+- **Senior Full-Stack Software Engineer** — EPAM Systems (Colombia) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4505253141 · posted 10 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: platform
+- **Senior Full-Stack Software Engineer** — EPAM Systems (Mexico) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4505242610 · posted 10 hours ago
+  Why it fits: Python, REST APIs, Generative AI, domain: platform
+- **Senior Juju Software Engineer (Go)** — Canonical (Dar es-Salaam, Dar es Salaam, Tanzania) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489633635 · posted 1 day ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **(IND) SENIOR, SOFTWARE ENGINEER** — Walmart Global Tech India (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4488549463 · posted 11 hours ago
+  Why it fits: C++, Python, Linux, REST APIs, domain: platform
+- **Software Engineer (5-8 years | CASB & DLP)** — Cisco (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4498156056 · posted 1 day ago
+  Why it fits: Go, Python, REST APIs, Networking, Certificate management, domain: security
+- **Senior Software Engineer - Python/Java** — LSEG (St Louis, MO) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4471928466 · posted 1 day ago
+  Why it fits: Python, Linux, Networking, domain: platform
+- **Software Engineer III, Infrastructure, Google Cloud AI** — Google (Sunnyvale, CA) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4496911732 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer III, Infrastructure, Platforms Infrastructure Engineering** — Google (New York, United States) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4486970210 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Software Engineer - Intersight Software and Product Security** — Cisco (Bengaluru, Karnataka, India) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4489942242 · posted 1 day ago
+  Why it fits: Go, Python, Certificate management, domain: security
+- **Graphics Software Engineer, Staff** — Qualcomm (Boxborough, MA) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4488378728 · posted 1 day ago
+  Why it fits: C++, Python, REST APIs, domain: platform
+
+### Below threshold
+- Senior Backend Engineer (Golang) - Business Account — SumUp (Berlin, Berlin, Germany) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4495712036
+- Senior Software Developer — LSEG (Charlotte, NC) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4481127948
+- Software Developer - TXSeries — IBM (Bengaluru, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4496137188
+- Backend Engineer (Go) — Xsolla (Baku, Baku Ekonomic Zone, Azerbaijan) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4495478735
+- Senior Software Engineer - Storefront Services Team — Commerce (Austin, TX) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4481157490
+- Senior Python Developer — LSEG (Edinburgh, Scotland, United Kingdom) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4481118163
+- C++ Developer (3-20 years), Low Latency, Hedge Fund — BAH Partners (Hong Kong, Hong Kong SAR) · score 6/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4495061436
+- AI Developer Technology Engineer — NVIDIA (Pune Division, Maharashtra, India) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4395474484
+- Senior System Software Engineer - GPU MODS — NVIDIA (Pune City, Maharashtra, India) · score 5/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4471583113
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): JPMorgan (Remote), skill search 'software engineer python REST API' (India), DDN (United States), Invision AI (India), Oracle (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 807 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 23 of 131 slots (33 picked this run): AMD, Adobe, Cisco, Coforge, Commvault, DDN, EPAM Systems, Google, Hunter Bond, IBM, LSEG, Maersk, NVIDIA, Nutanix, Oliver James, SonicWall, skill search · LinkedIn requests: 49 ok, 8 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-25 19:49 IST — 15 new matches
 
 ### New matches

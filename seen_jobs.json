@@ -53,6 +53,13 @@
     "source": "skill search",
     "title": "Middle/ Senior Backend Engineer (Golang&PHP)"
   },
+  "4359100600": {
+    "company": "LSEG",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "lseg|seniorjavadeveloper|charlotte",
+    "title": "Senior Java Developer"
+  },
   "4365584225": {
     "company": "Google",
     "first_seen": "2026-12-21",
@@ -99,6 +106,15 @@
     "first_seen": "2026-12-25",
     "key": "nvidia|seniorsoftwareengineernetworking|santaclara",
     "title": "Senior Software Engineer, Networking"
+  },
+  "4395474484": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-26",
+    "key": "nvidia|aidevelopertechnologyengineer|pune",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "AI Developer Technology Engineer"
   },
   "4395482243": {
     "company": "NVIDIA",
@@ -171,6 +187,13 @@
     "skill_ratio": 0.36,
     "source": "watched company",
     "title": "Senior Software Engineer, Infrastructure, Platforms Infrastructure Engineering"
+  },
+  "4406728155": {
+    "company": "Susquehanna International Group",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "susquehannai|seniorcdevelopertradinginfrastructureexperiencedhire|newyork",
+    "title": "Senior C++ Developer | Trading Infrastructure | Experienced Hire"
   },
   "4406979300": {
     "company": "Millennium",
@@ -1132,6 +1155,15 @@
     "source": "watched company",
     "title": "Software Engineer III - Trading Platform Development"
   },
+  "4471583113": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-26",
+    "key": "nvidia|seniorsystemsoftwareengineergpumods|punecity",
+    "score": 5,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior System Software Engineer - GPU MODS"
+  },
   "4471609761": {
     "company": "Cisco",
     "first_seen": "2026-12-20",
@@ -1164,6 +1196,15 @@
     "first_seen": "2026-12-20",
     "key": "microsoft|seniorsoftwareengineer|bengaluru",
     "title": "Senior Software Engineer"
+  },
+  "4471928466": {
+    "company": "LSEG",
+    "first_seen": "2026-12-26",
+    "key": "lseg|seniorsoftwareengineerpythonjava|stlouis",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Python/Java"
   },
   "4473234674": {
     "company": "Amazon",
@@ -1501,6 +1542,42 @@
     "source": "watched company",
     "title": "Software Engineer II, Azure Intelligent Container Platform - CoreAI"
   },
+  "4481118163": {
+    "company": "LSEG",
+    "first_seen": "2026-12-26",
+    "key": "lseg|seniorpythondeveloper|edinburgh",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Python Developer"
+  },
+  "4481127948": {
+    "company": "LSEG",
+    "first_seen": "2026-12-26",
+    "key": "lseg|seniorsoftwaredeveloper|charlotte",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Developer"
+  },
+  "4481157490": {
+    "company": "Commerce",
+    "first_seen": "2026-12-26",
+    "key": "commerce|seniorsoftwareengineerstorefrontservicesteam|austin",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Software Engineer - Storefront Services Team"
+  },
+  "4481377718": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-26",
+    "key": "openai|softwareengineeridentityinfrastructure|seattle",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "skill search",
+    "title": "Software Engineer, Identity Infrastructure"
+  },
   "4482465941": {
     "company": "Microsoft",
     "first_seen": "2026-12-09",
@@ -1818,6 +1895,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer, AI Infrastructure Solutions"
   },
+  "4486970210": {
+    "company": "Google",
+    "first_seen": "2026-12-26",
+    "key": "google|softwareengineeriiiinfrastructureplatformsinfrastructureengineering|newyork",
+    "score": 9,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Platforms Infrastructure Engineering"
+  },
   "4486983280": {
     "company": "Teradata",
     "first_seen": "2026-12-21",
@@ -2018,6 +2104,15 @@
     "source": "watched company",
     "title": "Senior Application Software Engineer"
   },
+  "4488378728": {
+    "company": "Qualcomm",
+    "first_seen": "2026-12-26",
+    "key": "qualcomm|graphicssoftwareengineerstaff|boxborough",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Graphics Software Engineer, Staff"
+  },
   "4488383510": {
     "company": "Qualcomm",
     "first_seen": "2026-12-25",
@@ -2062,6 +2157,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer – Java & Network Management or Networking from 4+ Years"
+  },
+  "4488549463": {
+    "company": "Walmart Global Tech India",
+    "first_seen": "2026-12-26",
+    "key": "walmartgloba|indseniorsoftwareengineer|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "(IND) SENIOR, SOFTWARE ENGINEER"
   },
   "4488719877": {
     "company": "Microsoft",
@@ -2203,6 +2307,15 @@
     "company": "Canonical",
     "first_seen": "2026-12-25",
     "key": "canonical|seniorjujusoftwareengineergo|tallinn",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
+  "4489633635": {
+    "company": "Canonical",
+    "first_seen": "2026-12-26",
+    "key": "canonical|seniorjujusoftwareengineergo|daressalaam",
     "score": 10,
     "skill_ratio": 0.36,
     "source": "watched company",
@@ -2352,6 +2465,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - MAAS"
   },
+  "4489942242": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|softwareengineerintersightsoftwareandproductsecurity|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer - Intersight Software and Product Security"
+  },
   "4489982872": {
     "company": "Snowflake",
     "first_seen": "2026-12-25",
@@ -2369,6 +2491,15 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Sr. Software Development Engineer (Backend Dev - C)"
+  },
+  "4490585088": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|platformsoftwareengineergolangkubernetes48yrs|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Platform Software Engineer - GoLang, Kubernetes (4 - 8 yrs)"
   },
   "4490746107": {
     "company": "Microsoft",
@@ -2893,6 +3024,15 @@
     "source": "watched company",
     "title": "Software Engineer III, Infrastructure, Google Cloud Platforms"
   },
+  "4495061436": {
+    "company": "BAH Partners",
+    "first_seen": "2026-12-26",
+    "key": "bahpartners|cdeveloper320yearslowlatencyhedgefund|hongkong",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "C++ Developer (3-20 years), Low Latency, Hedge Fund"
+  },
   "4495092459": {
     "company": "Autodesk",
     "first_seen": "2026-12-19",
@@ -2954,6 +3094,15 @@
     "source": "watched company",
     "title": "Senior Platform Software Engineer"
   },
+  "4495478735": {
+    "company": "Xsolla",
+    "first_seen": "2026-12-26",
+    "key": "xsolla|backendengineergo|baku",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Backend Engineer (Go)"
+  },
   "4495584421": {
     "company": "Cisco",
     "first_seen": "2026-12-20",
@@ -2971,6 +3120,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "IT Systems Engineer, Network & Security Operations"
+  },
+  "4495712036": {
+    "company": "SumUp",
+    "first_seen": "2026-12-26",
+    "key": "sumup|seniorbackendengineergolangbusinessaccount|berlin",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Backend Engineer (Golang) - Business Account"
   },
   "4495806402": {
     "company": "Cisco",
@@ -3088,6 +3246,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer II"
+  },
+  "4496137188": {
+    "company": "IBM",
+    "first_seen": "2026-12-26",
+    "key": "ibm|softwaredevelopertxseries|bengaluru",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Developer - TXSeries"
   },
   "4496287845": {
     "company": "Google",
@@ -3217,6 +3384,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III (Full-Stack Java/AWS)"
+  },
+  "4496911732": {
+    "company": "Google",
+    "first_seen": "2026-12-26",
+    "key": "google|softwareengineeriiiinfrastructuregooglecloudai|sunnyvale",
+    "score": 9,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer III, Infrastructure, Google Cloud AI"
   },
   "4496921999": {
     "company": "Qualcomm",
@@ -3384,6 +3560,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer- Openflow"
   },
+  "4497635415": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|softwareengineerpythoncloudkafkaexp610yrsbangalore|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.57,
+    "source": "watched company",
+    "title": "Software Engineer-Python, Cloud, Kafka, Exp: 6-10 Yrs, Bangalore"
+  },
   "4497681179": {
     "company": "Microsoft",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -3443,6 +3628,15 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Medior Software Engineer on Hybrid Cloud DataStore"
+  },
+  "4498156056": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|softwareengineer58yearscasbdlp|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer (5-8 years | CASB & DLP)"
   },
   "4498164981": {
     "company": "Microsoft",
@@ -4921,6 +5115,13 @@
     "source": "skill search",
     "title": "Software Engineer CVP Backend"
   },
+  "4503896527": {
+    "company": "MyCareernet",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "mycareernet|seniorcsoftwareengineer107861|bengaluru",
+    "title": "Senior C++ Software Engineer_107861"
+  },
   "4503909002": {
     "company": "Cisco",
     "first_seen": "2026-12-18",
@@ -5585,6 +5786,31 @@
     "skill_ratio": 0.5,
     "source": "skill search",
     "title": "Senior AI Infrastructure Engineer"
+  },
+  "4505233827": {
+    "company": "Persistent Systems",
+    "dropped": "asks for 8–12 yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "persistentsy|oaadeveloper|hyderabad",
+    "title": "OAA Developer"
+  },
+  "4505242610": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-26",
+    "key": "epamsystems|seniorfullstacksoftwareengineer|mexico",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Full-Stack Software Engineer"
+  },
+  "4505253141": {
+    "company": "EPAM Systems",
+    "first_seen": "2026-12-26",
+    "key": "epamsystems|seniorfullstacksoftwareengineer|colombia",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Senior Full-Stack Software Engineer"
   },
   "4505409697": {
     "company": "Salesforce",
