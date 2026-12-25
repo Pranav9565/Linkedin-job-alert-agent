@@ -2,6 +2,77 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-25 19:49 IST — 15 new matches
+
+### New matches
+- **Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)** — Amazon (US, WA, Seattle) · score 10/10 · skills 4/14 (29%) · via careers site
+  https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us
+  Why it fits: C++, Go, Python, Generative AI, domain: platform
+- **Senior software Engineer(C, C++, Python, Node, C#, SIP/RTP/RTCP)** — Motorola Solutions (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4473261616 · posted 23 hours ago
+  Why it fits: C++, Python, Networking, Network security, domain: platform
+- **GenAI Software Engineer** — Qualcomm (Xi'an, Shaanxi, China) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4417890252 · posted 2 hours ago
+  Why it fits: C++, Python, REST APIs, Generative AI, domain: security
+- **Senior Juju Software Engineer (Go)** — Canonical (Kigali, Kigali City, Rwanda) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489644104 · posted 23 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Sr. C++ Engineer** — Harmonic (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4497517449 · posted 1 hour ago
+  Why it fits: C++, Python, Linux, Networking, domain: kubernetes
+- **Golang Engineer** — Infosys (Bengaluru East, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4489073639 · posted 26 minutes ago
+  Why it fits: Go, Python, REST APIs, Generative AI, domain: kubernetes
+- **Senior Software Engineer - MAAS** — Canonical (Gaborone, Botswana) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489644158 · posted 11 hours ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)** — Canonical (Bengaluru, Karnataka, India) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4487862668 · posted 1 day ago
+  Why it fits: C++, Python, Linux, REST APIs, Networking, domain: platform
+- **Software Engineer CVP Backend** — Arista Networks (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4503885779 · posted 6 hours ago
+  Why it fits: Go, Python, Distributed systems, Networking, domain: cloud
+- **AI SDK Software Engineer** — Qualcomm (Shanghai, Shanghai, China) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4462974213 · posted 2 hours ago
+  Why it fits: C++, Python, REST APIs, Generative AI, domain: platform
+- **Senior C++ Software Engineer – Order Management & Pre-Trade Risk Controls** — Millennium (New York, NY) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4496949334 · posted 7 hours ago
+  Why it fits: C++, Linux, Distributed systems, domain: platform
+- **Graphics Software Engineer, Staff** — Qualcomm (San Diego, CA) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4488383510 · posted 1 day ago
+  Why it fits: C++, Python, REST APIs, domain: platform
+- **Senior Graphics Software Engineer** — Qualcomm (Boxborough, MA) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4496925837 · posted 1 day ago
+  Why it fits: C++, Python, REST APIs, domain: platform
+- **AI SDK Software Engineer** — Qualcomm (Chengdu, Sichuan, China) · score 9/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4462956338 · posted 1 day ago
+  Why it fits: C++, Python, REST APIs, Generative AI, domain: platform
+- **Member of Technical Staff, Backend** — Coram AI (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4455772850 · posted 3 hours ago
+  Why it fits: Go, Python, Generative AI, domain: security
+
+### Below threshold
+- Software Engineer – Context Graph /AI Search — Autodesk (Toronto, Ontario, Canada) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4496983338
+- Senior Software Developer (Context Graph /AI Search) — Autodesk (Toronto, Ontario, Canada) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4496972958
+- Senior Software Engineer - Backend (Java)) — PayPal (Bengaluru, Karnataka, India) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497839891
+- Senior Software Engineer — cuEquivariance — NVIDIA (Santa Clara, CA) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4417504875
+- Senior Software Engineer - C — Ericsson (Bengaluru, Karnataka, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497114305
+- Software Dev Engineer II - AMZ10646202 — Amazon (US, TX, Dallas) · score 7/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10637086/software-dev-engineer-ii-amz10646202
+- Senior Software Development Engineer, Software Defined Network Agent  — Amazon (US, WA, Redmond) · score 6/10 · skills 2/14 (14%) · https://www.amazon.jobs/en/jobs/10637587/senior-software-development-engineer-software-defined-network-agent
+- Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models) — Amazon (US, NY, New York) · score 2/10 · skills 0/14 (0%) · https://www.amazon.jobs/en/jobs/10637544/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 9 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 8 searches (skipped, retried first next run): LSEG (Remote), DDN (United States), Nutanix (United States), skill search 'C++ developer' (Remote), skill search 'C++ engineer' (India), Coforge (India), Google (United States), Commvault (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 868 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 16 of 131 slots (33 picked this run): Autodesk, Ciena, Commvault, EPAM Systems, Ericsson, FlexTrade, Fortinet, Hitachi Vantara, Marvell, NVIDIA, Nutanix, Qualcomm, SentinelOne, skill search · LinkedIn requests: 39 ok, 12 refused · Careers sites read (jobs in look-back): Salesforce 2, Amazon 37, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0, Jobgether 46, Rubrik 0, Pure Storage 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-25 11:21 IST — 9 new matches
 
 ### New matches

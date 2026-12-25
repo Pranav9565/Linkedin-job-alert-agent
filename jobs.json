@@ -458,6 +458,27 @@
     "title": "Senior Backend Software Engineer - Core Domain",
     "url": "https://www.linkedin.com/jobs/view/4386895217"
   },
+  "4387258813": {
+    "company": "Tower Research Capital",
+    "company_slug": "tower-research-capital",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4387258813",
+    "location": "Gurgaon, Haryana, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Low Latency Developer",
+    "url": "https://www.linkedin.com/jobs/view/4387258813"
+  },
   "4387265439": {
     "company": "Tower Research Capital",
     "company_slug": "tower-research-capital",
@@ -514,26 +535,26 @@
     "title": "Backend Engineer (Go)",
     "url": "https://www.linkedin.com/jobs/view/4391940951"
   },
-  "4395472405": {
+  "4395477266": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
     "criteria": {},
-    "domain": "storage",
+    "domain": "",
     "excerpt": "",
     "exp": "",
     "extras": [],
-    "found_at": "2026-12-25T11:21:36.100524+05:30",
-    "id": "4395472405",
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4395477266",
     "location": "Santa Clara, CA",
     "posted": "2026-12-24",
-    "region": "Remote",
-    "score": 7,
+    "region": "United States",
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
     "status": "pending",
-    "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-    "url": "https://www.linkedin.com/jobs/view/4395472405"
+    "title": "Senior Software Engineer, NCCL",
+    "url": "https://www.linkedin.com/jobs/view/4395477266"
   },
   "4395483228": {
     "company": "NVIDIA",
@@ -1266,23 +1287,64 @@
   "4417504875": {
     "company": "NVIDIA",
     "company_slug": "nvidia",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer Hardware Manufacturing",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "infrastructure",
+    "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Join our group and discover how you can develop a lasting impact on the world.\nNVIDIA BioNeMo is building the computational foundation for the next generation of biological discovery. We are looking for a Senior Software Engineer to join the cuEquivariance team — an NVIDIA…",
+    "exp": "6+ yrs",
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-25T11:21:36.100524+05:30",
     "id": "4417504875",
     "location": "Santa Clara, CA",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Python"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "below",
     "title": "Senior Software Engineer — cuEquivariance",
     "url": "https://www.linkedin.com/jobs/view/4417504875"
+  },
+  "4417890252": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "Company\nQualcomm China\nJob Area\nEngineering Group, Engineering Group > Machine Learning Engineering\nGeneral Summary\nAbout us:\nWe are Qualcomm AI Research that are advancing AI to make its core capabilities – perception, reasoning, and action – ubiquitous across devices. Our mission is to make breakthroughs in fundamental AI research and scale them across industries. By bringing together some of the best minds in the field, we're pushing the boundaries of what's possible and shaping the future of AI. Welcome to visit our website at AI Research Areas | Intelligence on Devices | Qualcomm\nKey Responsibilities\nDesign and develop end-to-end AI tools, models, and software to enable efficient deployment of quantized neural networks on cutting-edge Qualcomm hardware, with a strong focus on optimizing performance for speed, latency, memory, and power consumption\nDeploy AI models to Qualcomm…",
+    "exp": "",
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4417890252",
+    "location": "Xi'an, Shaanxi, China",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "GenAI Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4417890252"
   },
   "4418872232": {
     "company": "NVIDIA",
@@ -2028,6 +2090,27 @@
     "title": "Senior C++ Engineer – Multithreading (f/m/d)",
     "url": "https://www.linkedin.com/jobs/view/4435209636"
   },
+  "4435452618": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4435452618",
+    "location": "Guyancourt, Île-de-France, France",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Engineer - Qualcomm - Guyancourt, France",
+    "url": "https://www.linkedin.com/jobs/view/4435452618"
+  },
   "4436321594": {
     "company": "Inter",
     "company_slug": "inter",
@@ -2104,6 +2187,27 @@
     "status": "pending",
     "title": "Senior Software Engineer - Java Full Stack (M/F/D)*",
     "url": "https://www.linkedin.com/jobs/view/4438796907"
+  },
+  "4439152756": {
+    "company": "Grab",
+    "company_slug": "grabapp",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4439152756",
+    "location": "Petaling Jaya, Selangor, Malaysia",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer, Fullstack",
+    "url": "https://www.linkedin.com/jobs/view/4439152756"
   },
   "4439400883": {
     "company": "Google",
@@ -2383,6 +2487,27 @@
     "status": "below",
     "title": "Full Stack Developer Senior Specialist - Applied AI and Engineering",
     "url": "https://www.linkedin.com/jobs/view/4441148923"
+  },
+  "4441169632": {
+    "company": "OKX",
+    "company_slug": "okxofficial",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4441169632",
+    "location": "Hong Kong, Hong Kong SAR",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Java Backend Engineer — Asset & Earn",
+    "url": "https://www.linkedin.com/jobs/view/4441169632"
   },
   "4441471581": {
     "company": "Microsoft",
@@ -3790,6 +3915,37 @@
     "title": "Software Engineer III - Java Fullstack / AWS",
     "url": "https://www.linkedin.com/jobs/view/4455597270"
   },
+  "4455772850": {
+    "company": "Coram AI",
+    "company_slug": "coram-ai",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "At Coram AI, we’re reimagining video security for the modern world. Our cloud-native platform uses computer vision and AI to help businesses stay safe, make smarter decisions, and move faster; from real-time alerts to seamless clip sharing and multi-site visibility.\nYou’ll be joining an ambitious, fast-moving team that values clarity, craftsmanship, and impact. Every person here has a voice, ships meaningful work, and helps shape how AI can make the world safer and more connected.\nThe Role\nOur platform spans front-end, backend, ML, and real-time edge systems. In this role, you’ll design and maintain core backend services that drive data flows, reliability, and performance across the stack.\nResponsibilities\nDesign and implementation of the APIs, databases and data pipelines\nEnsure the system can scale to the growing traffic, have full observability and drive down the cost\nTaking…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4455772850",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-25",
+    "region": "India",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Member of Technical Staff, Backend",
+    "url": "https://www.linkedin.com/jobs/view/4455772850"
+  },
   "4457944863": {
     "company": "Harmonic",
     "company_slug": "harmonic",
@@ -4641,6 +4797,66 @@
     "status": "pending",
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4462814378"
+  },
+  "4462956338": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company:\nQualcomm China\nJob Area:\nEngineering Group, Engineering Group > Software Engineering\nGeneral Summary:\nJob overview:\nAs a member of Qualcomm China's engineering team dedicated to automotive infotainment and ADAS platforms, you will play a pivotal role in advancing embedded deep learning solutions. We are seeking skilled engineers with expertise in machine learning to drive innovation and development in this dynamic domain.\nOur objective is to seamlessly integrate high-performance software with advanced hardware, enabling rapid execution of deep neural networks. This approach is designed to optimize and enrich the driving experience—particularly in ADAS and GenAI applications—by leveraging the full potential of Snapdragon chipsets embedded within modern vehicles.\nIn this position, you will work extensively with neural network frameworks such as PyTorch and ONNX, contributing to…",
+    "exp": "5–6 yrs",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4462956338",
+    "location": "Chengdu, Sichuan, China",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "AI SDK Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4462956338"
+  },
+  "4462974213": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company:\nQualcomm China\nJob Area:\nEngineering Group, Engineering Group > Software Engineering\nGeneral Summary:\nJob overview:\nAs a member of Qualcomm China's engineering team dedicated to automotive infotainment and ADAS platforms, you will play a pivotal role in advancing embedded deep learning solutions. We are seeking skilled engineers with expertise in machine learning to drive innovation and development in this dynamic domain.\nOur objective is to seamlessly integrate high-performance software with advanced hardware, enabling rapid execution of deep neural networks. This approach is designed to optimize and enrich the driving experience—particularly in ADAS and GenAI applications—by leveraging the full potential of Snapdragon chipsets embedded within modern vehicles.\nIn this position, you will work extensively with neural network frameworks such as PyTorch and ONNX, contributing to…",
+    "exp": "5–6 yrs",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4462974213",
+    "location": "Shanghai, Shanghai, China",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "AI SDK Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4462974213"
   },
   "4463349813": {
     "company": "Microsoft",
@@ -6355,6 +6571,38 @@
     "title": "Senior II Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4472234387"
   },
+  "4473261616": {
+    "company": "Motorola Solutions",
+    "company_slug": "motorolasolutions",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company Overview\nAt Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\nDepartment Overview\nPush To Talk Over Cellular is the next generation PTT application which is deployed on multiple platforms like Android, iOS, Embedded Devices and Windows. The client application is build on top of a cross platform library which serves as the heart of the application. This library which is known as the Core Development Engine (CDE) is written on top of PJSIP Stack with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4473261616",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Networking",
+      "Network security"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior software Engineer(C, C++, Python, Node, C#, SIP/RTP/RTCP)",
+    "url": "https://www.linkedin.com/jobs/view/4473261616"
+  },
   "4474983492": {
     "company": "Ciena",
     "company_slug": "",
@@ -7888,6 +8136,27 @@
     "status": "match",
     "title": "Senior Software Engineer (Golang)",
     "url": "https://www.linkedin.com/jobs/view/4480226972"
+  },
+  "4480293629": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4480293629",
+    "location": "Illinois, United States",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Systems Software Engineer - Accelerated Spark Applications",
+    "url": "https://www.linkedin.com/jobs/view/4480293629"
   },
   "4480304611": {
     "company": "SAIC",
@@ -11101,6 +11370,39 @@
     "title": "Software Engineer II(s) + Senior Software Engineer(s)",
     "url": "https://www.linkedin.com/jobs/view/4487787081"
   },
+  "4487862668": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nCanonical’s Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4487862668",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-23",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "REST APIs",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+    "url": "https://www.linkedin.com/jobs/view/4487862668"
+  },
   "4487865561": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -11378,6 +11680,58 @@
     "title": "Senior Software Engineer (Authentication & Authorization (OAuth/OIDC)",
     "url": "https://www.linkedin.com/jobs/view/4488303471"
   },
+  "4488378728": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4488378728",
+    "location": "Boxborough, MA",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Graphics Software Engineer, Staff",
+    "url": "https://www.linkedin.com/jobs/view/4488378728"
+  },
+  "4488383510": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company\nQualcomm Technologies, Inc.\nJob Area\nEngineering Group, Engineering Group > Graphics Software Engineering\nGeneral Summary\nAs a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation gaming, XR, and AI experiences. Qualcomm Graphics Software Engineers architect, design, implement, verify, and optimize the structure and performance of GPU hardware, drivers, features, applications, and tools. Qualcomm Engineers collaborate with cross-functional teams to meet and exceed customer needs.\nMinimum Qualifications\nBachelor's degree in Applied Mathematics, Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, or related field and 4+ years of Software Engineering, Hardware Engineering, Systems Engineering, Electrical Engineering, Game Rendering, or related work experience.\nOR\nMaster's degree in Applied…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4488383510",
+    "location": "San Diego, CA",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Graphics Software Engineer, Staff",
+    "url": "https://www.linkedin.com/jobs/view/4488383510"
+  },
   "4488408723": {
     "company": "MongoDB",
     "company_slug": "mongodbinc",
@@ -11549,6 +11903,27 @@
     "title": "Senior Software Developer, Forma Admin - Back End",
     "url": "https://www.linkedin.com/jobs/view/4488649248"
   },
+  "4488658700": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4488658700",
+    "location": "Westford, MA",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer, AI Compute Scheduling",
+    "url": "https://www.linkedin.com/jobs/view/4488658700"
+  },
   "4488768813": {
     "company": "Dodge Construction Network",
     "company_slug": "dodge-construction-network",
@@ -11634,6 +12009,39 @@
     "status": "match",
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4489067721"
+  },
+  "4489073639": {
+    "company": "Infosys",
+    "company_slug": "infosys",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "kubernetes",
+    "excerpt": "Required Skills Strong development experience in GoLang (Primary) Good experience in Java Airline domain experience REST APIs and Microservices architecture Database design and optimization CI/CD pipelines Responsibilities Design and develop scalable airline applications and services. Build high-performance APIs and microservices using GoLang. Collaborate with product, architecture, and operations teams. Implement secure, resilient, and scalable solutions. Troubleshoot production issues and optimize performance. Participate in code reviews and technical design discussions. Preferred Skills Docker and Kubernetes Cloud platforms (Azure/AWS/GCP) Event-driven architecture\nAbout the Role We are looking for a Golang Engineer to design, develop and maintain scalable, reliable and high-performance backend products and services. The role works across the software development lifecycle and…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4489073639",
+    "location": "Bengaluru East, Karnataka, India",
+    "posted": "2026-12-25",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Python",
+      "REST APIs",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Golang Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4489073639"
   },
   "4489086817": {
     "company": "Everpure",
@@ -12204,6 +12612,29 @@
     "title": "Senior Juju Software Engineer (Go)",
     "url": "https://www.linkedin.com/jobs/view/4489632639"
   },
+  "4489633635": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4489633635",
+    "location": "Dar es-Salaam, Dar es Salaam, Tanzania",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489633635"
+  },
   "4489635456": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -12586,24 +13017,69 @@
     "title": "Senior Software Engineer - MAAS",
     "url": "https://www.linkedin.com/jobs/view/4489643160"
   },
+  "4489644104": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4489644104",
+    "location": "Kigali, Kigali City, Rwanda",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489644104"
+  },
   "4489644158": {
     "company": "Canonical",
     "company_slug": "canonical",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nThe Canonical MAAS team is responsible for delivering our Metal As A Service hyperscale provisioning technology. Ubuntu strives to be the most scalable, cloud ready server distribution and…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-25T07:23:13.978238+05:30",
     "id": "4489644158",
     "location": "Gaborone, Botswana",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Python",
+      "Linux",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer - MAAS",
     "url": "https://www.linkedin.com/jobs/view/4489644158"
   },
@@ -17992,6 +18468,37 @@
     "title": "Senior Software Engineer, Windows Systems, Google Cloud M2VM",
     "url": "https://www.linkedin.com/jobs/view/4496923917"
   },
+  "4496925837": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Semiconductor Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Company\nQualcomm Technologies, Inc.\nJob Area\nEngineering Group, Engineering Group > Graphics Software Engineering\nGeneral Summary\nAs a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation gaming, XR, and AI experiences. Qualcomm Graphics Software Engineers architect, design, implement, verify, and optimize the structure and performance of GPU hardware, drivers, features, applications, and tools. Qualcomm Engineers collaborate with cross-functional teams to meet and exceed customer needs.\nMinimum Qualifications\nBachelor's degree in Applied Mathematics, Computer Science, Computer Engineering, Electrical Engineering, Software Engineering, or related field and 2+ years of Software Engineering, Hardware Engineering, Systems Engineering, Electrical Engineering, Game Rendering, or related work experience.\nOR\nMaster's degree in Applied…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4496925837",
+    "location": "Boxborough, MA",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Graphics Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496925837"
+  },
   "4496925883": {
     "company": "Google",
     "company_slug": "google",
@@ -18056,23 +18563,31 @@
   "4496949334": {
     "company": "Millennium",
     "company_slug": "millennium-partners",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Investment Management",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "About Millennium\nMillennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium's mission is to deliver results for our investors.\nOur people are empowered with both independence and support: the autonomy to pursue ideas with conviction and the backing of a global network committed to collaboration, disciplined risk management and continuous learning. With opportunities to deepen expertise and accelerate development, talent at Millennium is equipped to adapt, evolve and build lasting impact over time. Discover how transformative growth accelerates impact.\nMeet the Team\nTechnology is core to the health and growth of our business; the firm's active, multi-manager business model demands flexible, scalable technology and advanced proprietary systems, including the development of the next generation of analytical and…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-25T07:23:13.978238+05:30",
     "id": "4496949334",
     "location": "New York, NY",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 9,
+    "skill_ratio": 0.21,
     "skills": [
-      "C++"
+      "C++",
+      "Linux",
+      "Distributed systems"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Senior C++ Software Engineer – Order Management & Pre-Trade Risk Controls",
     "url": "https://www.linkedin.com/jobs/view/4496949334"
   },
@@ -18096,6 +18611,71 @@
     "status": "pending",
     "title": "Backend Software Engineer - Fintech Marketplace",
     "url": "https://www.linkedin.com/jobs/view/4496963993"
+  },
+  "4496972958": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Job Requisition ID #\n26WD102562\nFrench job description to follow!/La description de poste en français se trouve plus bas!\nPosition Overview\nAutodesk, the leading Design and Make Software Company, is looking for a Senior Software Developer to join the Knowledge Retrieval - Context Graph Team within Autodesk Platform Services Engineering team in Toronto, Canada. On this position, you will report to Manager, Software Development in Toronto, Ontario, and you will play a significant role in building core components and services for the next generation of APS (Autodesk Platform Services), which powers Autodesk SaaS applications in industries of manufacturing, architecture, engineering and construction, media and entertainment with efficient and flexible data management capabilities.\nThis role is hybrid. Autodesk supports FLEX working model.\nOver 10 million professionals in 185 countries are…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4496972958",
+    "location": "Toronto, Ontario, Canada",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "REST APIs",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Senior Software Developer (Context Graph /AI Search)",
+    "url": "https://www.linkedin.com/jobs/view/4496972958"
+  },
+  "4496983338": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development, Design Services, and IT Services and IT Consulting",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Job Requisition ID #\n26WD102589\nFrench job description to follow!/La description de poste en français se trouve plus bas!\nPosition Overview\nAutodesk, the leading Design and Make Software Company, is looking for a Software Developer to join the Knowledge Retrieval - Context Graph Team within Autodesk Platform Services Engineering team in Toronto, Canada. On this position, you will report to Manager, Software Development in Toronto, Ontario, and you will play a significant role in building core components and services for the next generation of APS (Autodesk Platform Services), which powers Autodesk SaaS applications in industries of manufacturing, architecture, engineering and construction, media and entertainment with efficient and flexible data management capabilities.\nThis role is hybrid. Autodesk supports FLEX working model.\nOver 10 million professionals in 185 countries are using…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4496983338",
+    "location": "Toronto, Ontario, Canada",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "REST APIs",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Engineer – Context Graph /AI Search",
+    "url": "https://www.linkedin.com/jobs/view/4496983338"
   },
   "4497005464": {
     "company": "Cisco",
@@ -18183,26 +18763,77 @@
     "title": "Senior Backend Engineer – Identity Platform - Remote Work | REF#303828",
     "url": "https://www.linkedin.com/jobs/view/4497031666"
   },
-  "4497114305": {
-    "company": "Ericsson",
-    "company_slug": "ericsson",
+  "4497108951": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
     "criteria": {},
     "domain": "",
     "excerpt": "",
     "exp": "",
     "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4497108951",
+    "location": "Santa Clara, CA",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - Local AI",
+    "url": "https://www.linkedin.com/jobs/view/4497108951"
+  },
+  "4497114305": {
+    "company": "Ericsson",
+    "company_slug": "ericsson",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "infrastructure",
+    "excerpt": "Join our Team\nAbout This Opportunity\nLooking for Candidates with Expertise in Routing / Infrastructure / OAM Background. We are seeking highly skilled professionals with strong networking fundamentals and practical experience in system-level infrastructure and operations/management capabilities. The ideal candidate with 5+ years of hands-on experience building and supporting robust network systems and platform-level services can apply.\nWhat You Will Do\nDevelop & test switch router products.\nWork in an agile team as both developer and tester.\nResponsible for feature designing, coding, unit Test, feature test, regression test, automation test scripts, document writing, product maintenance, etc.\nNetworking & Routing Expertise:\nStrong understanding of networking and distributed computing concepts.\nProficient in Layer 2/Layer 3 protocols, including: MPLS, Multicast, OSPF, BGP, VLAN/VTP,…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Unit testing (GTest/Pytest)"
+    ],
     "found_at": "2026-12-25T11:21:36.100524+05:30",
     "id": "4497114305",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Senior Software Engineer - C",
+    "url": "https://www.linkedin.com/jobs/view/4497114305"
+  },
+  "4497129160": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4497129160",
+    "location": "Santa Clara, CA",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 4,
     "skill_ratio": 0.0,
     "skills": [],
     "source": "watched company",
     "status": "pending",
-    "title": "Senior Software Engineer - C",
-    "url": "https://www.linkedin.com/jobs/view/4497114305"
+    "title": "Senior System Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497129160"
   },
   "4497135798": {
     "company": "Google",
@@ -18278,6 +18909,38 @@
     "status": "pending",
     "title": "Member of Technical Staff 4",
     "url": "https://www.linkedin.com/jobs/view/4497347986"
+  },
+  "4497517449": {
+    "company": "Harmonic",
+    "company_slug": "harmonic",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Telecommunications",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "kubernetes",
+    "excerpt": "Job Description\nSr. C++ Engineer\nHarmonic is the worldwide leader in virtualized broadband solutions, shaping the next generation of multigigabit connectivity. We revolutionized broadband networking via the industry’s first virtualized broadband solution, enabling broadband operators to deploy gigabit internet service more flexibly to consumers’ homes and mobile devices.\nLearn more at www.harmonicinc.com .\nRole Description\nWe are looking for a Sr. C++ Engineer to join our team.\nYou will be based in Bengaluru, India.\nLocation\nHybrid work with at least 3 times a week from the office in Bengaluru.\nWhat You Will Be Doing\nAs a member of one of our global Agile SW Scrum teams, you will contribute to the development of cutting-edge, cable industry-leading products and services.\nYour Work Will Involve\nC/C++ Software Development: Design and implement features within the MAC and upper layer…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4497517449",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-25",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Networking"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Sr. C++ Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4497517449"
   },
   "4497601416": {
     "company": "NVIDIA",
@@ -18418,21 +19081,31 @@
   "4497839891": {
     "company": "PayPal",
     "company_slug": "paypal",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "The Company\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-24T19:55:29.896256+05:30",
     "id": "4497839891",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-24",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "Senior Software Engineer - Backend (Java))",
     "url": "https://www.linkedin.com/jobs/view/4497839891"
   },
@@ -18638,6 +19311,27 @@
     "status": "pending",
     "title": "Senior Software Engineer, App Service Environment - CoreAI",
     "url": "https://www.linkedin.com/jobs/view/4498187008"
+  },
+  "4498206126": {
+    "company": "Cloudbees",
+    "company_slug": "cloudbees",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4498206126",
+    "location": "Greater Chennai Area",
+    "posted": "2026-12-25",
+    "region": "India",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4498206126"
   },
   "4498315604": {
     "company": "Ivanti",
@@ -30551,21 +31245,32 @@
   "4503885779": {
     "company": "Arista Networks",
     "company_slug": "arista-networks-inc",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer Networking Products",
+      "Seniority level": "Associate"
+    },
+    "domain": "cloud",
+    "excerpt": "Company Description\nArista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. Arista is a well-established and profitable company with over $8 billion in revenue. Arista’s award-winning platforms, ranging in Ethernet speeds up to 800G bits per second, redefine scalability, agility, and resilience. Arista is a founding member of the Ultra Ethernet consortium. We have shipped over 20 million cloud networking ports worldwide with CloudVision and EOS, an advanced network operating system. Arista is committed to open standards, and its products are available worldwide directly and through partners.\nAt Arista, we value the diversity of thought and perspectives each employee brings. We believe fostering an inclusive environment where individuals from various backgrounds and experiences feel welcome is essential for…",
+    "exp": "5+ yrs",
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-24T19:55:29.896256+05:30",
     "id": "4503885779",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-24",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer CVP Backend",
     "url": "https://www.linkedin.com/jobs/view/4503885779"
   },
@@ -34102,6 +34807,27 @@
     "title": "Senior Software Engineer, Infrastructure",
     "url": "https://www.linkedin.com/jobs/view/4504684090"
   },
+  "4504692803": {
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4504692803",
+    "location": "San Diego, CA",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Embedded Software Engineer, Senior",
+    "url": "https://www.linkedin.com/jobs/view/4504692803"
+  },
   "4504826115": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -34304,6 +35030,27 @@
     "title": "Backend Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504906913"
   },
+  "4504907503": {
+    "company": "Autodesk",
+    "company_slug": "autodesk",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4504907503",
+    "location": "Toronto, Ontario, Canada",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Developer",
+    "url": "https://www.linkedin.com/jobs/view/4504907503"
+  },
   "4504910693": {
     "company": "Rocken®",
     "company_slug": "rockenjobs",
@@ -34353,6 +35100,27 @@
     "status": "pending",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504936553"
+  },
+  "4504938541": {
+    "company": "F24 Service Notifications & Alerts",
+    "company_slug": "f24sn",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4504938541",
+    "location": "Zagreb, Zagreb, Croatia",
+    "posted": "2026-12-23",
+    "region": "Remote",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - Java (ENS/Portal) (All Genders)",
+    "url": "https://www.linkedin.com/jobs/view/4504938541"
   },
   "4504962667": {
     "company": "BAH Partners",
@@ -36286,6 +37054,27 @@
     "title": "Senior C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4506114794"
   },
+  "4506128200": {
+    "company": "SG Fleet AU",
+    "company_slug": "sgfleet",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4506128200",
+    "location": "Auckland, Auckland, New Zealand",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506128200"
+  },
   "4506130403": {
     "company": "Perforce Software",
     "company_slug": "perforce",
@@ -36347,6 +37136,27 @@
     "status": "match",
     "title": "Senior C++ Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4506132124"
+  },
+  "4506149180": {
+    "company": "Sea",
+    "company_slug": "seagrp",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4506149180",
+    "location": "Jakarta, Indonesia",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Back End Engineer (Enterprise Efficiency) - Sea Labs",
+    "url": "https://www.linkedin.com/jobs/view/4506149180"
   },
   "4506153400": {
     "company": "Innova ESI",
@@ -36720,6 +37530,29 @@
     "status": "match",
     "title": "Low-Latency Developer",
     "url": "https://www.linkedin.com/jobs/view/4506175094"
+  },
+  "4506181722": {
+    "company": "Flexiple",
+    "company_slug": "flexipletech",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "4506181722",
+    "location": "India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Golang Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4506181722"
   },
   "4506190873": {
     "company": "Amazon",
@@ -41045,6 +41878,33 @@
     "title": "Senior Software Development Engineer, AtoZ Learn",
     "url": "https://www.amazon.jobs/en/jobs/10637064/senior-software-development-engineer-atoz-learn"
   },
+  "amzn-10637086": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "distributed",
+    "excerpt": "MULTIPLE POSITIONS AVAILABLE\nEmployer: AMAZON.COM SERVICES LLC\nOffered Position: Software Dev Engineer II\nJob Location: Dallas, Texas\nJob Number: AMZ10646202\nPosition Responsibilities:\nDesign, develop, implement, test, and document embedded or distributed software applications, tools, systems and services. Translate functional requirements into robust, efficient, supportable solutions that work well within the overall system architecture. Participate in the full development cycle, end-to-end, from design, implementation, and testing to documentation, delivery and maintenance. Produce comprehensive, usable software documentation. Evaluate and make decisions around the use of new or existing software products and tools. Mentor junior development engineers.\nPosition Requirements:\nBachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field and…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "amzn-10637086",
+    "location": "US, TX, Dallas",
+    "posted": "2026-12-23",
+    "region": "United States",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "skills": [
+      "C++",
+      "Python"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Software Dev Engineer II - AMZ10646202",
+    "url": "https://www.amazon.jobs/en/jobs/10637086/software-dev-engineer-ii-amz10646202"
+  },
   "amzn-10637092": {
     "company": "Amazon",
     "company_slug": "",
@@ -41117,6 +41977,80 @@
     "status": "below",
     "title": "Senior Software Development Engineer, Network Operations",
     "url": "https://www.amazon.jobs/en/jobs/10637337/senior-software-development-engineer-network-operations"
+  },
+  "amzn-10637544": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "Build the evaluation system that measures every agentic capability Amazon Ads puts in front of advertisers. You'll lead the effort to create comprehensive evaluations for the Ads Foundational Model. That means running a federated suite of online evaluations against every conversation advertisers have with the Ads agent, and turning production traffic directly into offline evaluations.\nYou'll join a greenfield startup team building AI-powered vertical advertising products, which simplify full-funnel solutions at internet scale with agentic AI models across strategic verticals including financial services, automotive and local businesses. There is no known answer or existing pattern to follow, and the team is defining the space from the ground up. As a senior individual contributor, you'll own the engineering vision for agent evaluations and work closely with senior and principal…",
+    "exp": "5+ yrs",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "amzn-10637544",
+    "location": "US, NY, New York",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 2,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models)",
+    "url": "https://www.amazon.jobs/en/jobs/10637544/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models"
+  },
+  "amzn-10637561": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "platform",
+    "excerpt": "There’s a universe of opportunity at Amazon.\nAt Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.\nYou’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?\nWith teams across the Amazon universe, you don’t have to choose…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "amzn-10637561",
+    "location": "US, WA, Seattle",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "careers site",
+    "status": "match",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+    "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us"
+  },
+  "amzn-10637587": {
+    "company": "Amazon",
+    "company_slug": "",
+    "criteria": {},
+    "domain": "infrastructure",
+    "excerpt": "Amazon Leo is building a constellation of Low Earth Orbit (LEO) satellites to deliver low-latency, high-speed broadband connectivity to unserved and underserved communities around the world. With hundreds of satellites already in orbit and the service now in beta, we are scaling rapidly and building new features across the network.\nAs a Senior Software Development Engineer on the Software Defined Networking (SDN) Control Plane team, you will lead the design and development of the Agents that runs in all the devices including satellites, customer terminals, gateways, and terrestrial infrastructure to drive network plans. You will tackle multi-dimensional problems at global, set technical direction for your team, and collaborate closely with hardware teams, scientists, embedded software engineers, and mission operations to shape how our network performs and grows.\nExport Control…",
+    "exp": "5+ yrs",
+    "extras": [],
+    "found_at": "2026-12-25T19:49:47.561301+05:30",
+    "id": "amzn-10637587",
+    "location": "US, WA, Redmond",
+    "posted": "2026-12-24",
+    "region": "United States",
+    "score": 6,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "careers site",
+    "status": "below",
+    "title": "Senior Software Development Engineer, Software Defined Network Agent ",
+    "url": "https://www.amazon.jobs/en/jobs/10637587/senior-software-development-engineer-software-defined-network-agent"
   },
   "ashby-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e": {
     "company": "Kong",
