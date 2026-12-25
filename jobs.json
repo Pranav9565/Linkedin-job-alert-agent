@@ -11082,6 +11082,38 @@
     "title": "Embedded Linux Senior Software Engineer - Optimisation",
     "url": "https://www.linkedin.com/jobs/view/4487865561"
   },
+  "4487876041": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Work across the full Linux stack from kernel through GUI to optimise Ubuntu, the world’s most widely used Linux desktop and server, for the latest silicon.\nThe role is a fast-paced, problem-solving role that’s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-generation features and performance enhancements for upcoming hardware.\nLocation: This is a Globally remote role\nWhat your day will look like\nDesign and implement the best Ubuntu integration for the latest IoT and server-class hardware platforms and software stacks\nWork with partners to deliver a delightful, optimised, first class Ubuntu experience on their platforms\nTake a holistic approach to the Ubuntu experience on partner…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4487876041",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Linux",
+      "REST APIs",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Embedded Linux Senior Software Engineer - Optimisation",
+    "url": "https://www.linkedin.com/jobs/view/4487876041"
+  },
   "4487929243": {
     "company": "Wolverine Trading",
     "company_slug": "wolverine-trading",
@@ -11240,21 +11272,35 @@
   "4488290241": {
     "company": "Oracle",
     "company_slug": "oracle",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Job Description\nJoin the ECPRT engineering team within Oracle Cloud Infrastructure (OCI) Networking to build distributed software spanning monitoring, AI-driven workflows, and media capabilities. Our platform supports evolving use cases across data center monitoring, remote operations, and media streaming. We are looking for a software engineer with strong system design skills and hands-on experience building services primarily in Go and Python. In this role, you will own features end-to-end, make architectural decisions, and solve problems across application services, asynchronous workflows, and underlying infrastructure. You will work closely with engineering and operations teams to deliver reliable, scalable, and maintainable software. This role offers the opportunity to influence the architecture of an evolving platform and contribute across both new development and production…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "CI/CD (Jenkins)",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-25T03:06:36.618381+05:30",
     "id": "4488290241",
     "location": "Noida, Uttar Pradesh, India",
     "posted": "2026-12-24",
     "region": "India",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "Go",
+      "Python",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Application Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4488290241"
   },
@@ -11961,6 +12007,74 @@
     "title": "Senior Software Engineer (Backend)",
     "url": "https://www.linkedin.com/jobs/view/4489626994"
   },
+  "4489627914": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489627914",
+    "location": "Windhoek, Khomas, Namibia",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489627914"
+  },
+  "4489629879": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489629879",
+    "location": "Copenhagen, Capital Region of Denmark, Denmark",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489629879"
+  },
   "4489629926": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -11992,6 +12106,61 @@
     "status": "match",
     "title": "Senior Software Engineer - MAAS",
     "url": "https://www.linkedin.com/jobs/view/4489629926"
+  },
+  "4489632639": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489632639",
+    "location": "Tallinn, Harjumaa, Estonia",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489632639"
+  },
+  "4489635456": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489635456",
+    "location": "Maputo, Cidade de Maputo, Mozambique",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - MAAS",
+    "url": "https://www.linkedin.com/jobs/view/4489635456"
   },
   "4489636533": {
     "company": "Canonical",
@@ -12058,6 +12227,40 @@
     "title": "Senior Software Engineer - Python/Golang - Kubernetes",
     "url": "https://www.linkedin.com/jobs/view/4489637345"
   },
+  "4489637351": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489637351",
+    "location": "Lisbon, Lisbon, Portugal",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489637351"
+  },
   "4489637362": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -12078,6 +12281,29 @@
     "status": "pending",
     "title": "Senior Software Engineer (Backend)",
     "url": "https://www.linkedin.com/jobs/view/4489637362"
+  },
+  "4489639295": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489639295",
+    "location": "Paris, Île-de-France, France",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489639295"
   },
   "4489639315": {
     "company": "Canonical",
@@ -12113,6 +12339,40 @@
     "title": "Senior Juju Software Engineer (Go)",
     "url": "https://www.linkedin.com/jobs/view/4489639315"
   },
+  "4489640328": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489640328",
+    "location": "Luxembourg, Luxembourg, Luxembourg",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489640328"
+  },
   "4489640471": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -12140,6 +12400,29 @@
     "status": "below",
     "title": "Senior Software Engineer - Python/MongoDB",
     "url": "https://www.linkedin.com/jobs/view/4489640471"
+  },
+  "4489641300": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489641300",
+    "location": "Vienna, Vienna, Austria",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "Go"
+    ],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Juju Software Engineer (Go)",
+    "url": "https://www.linkedin.com/jobs/view/4489641300"
   },
   "4489642252": {
     "company": "Canonical",
@@ -12207,6 +12490,27 @@
     "title": "Senior Software Engineer - MAAS",
     "url": "https://www.linkedin.com/jobs/view/4489643160"
   },
+  "4489644158": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489644158",
+    "location": "Gaborone, Botswana",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - MAAS",
+    "url": "https://www.linkedin.com/jobs/view/4489644158"
+  },
   "4489645114": {
     "company": "Canonical",
     "company_slug": "canonical",
@@ -12237,6 +12541,27 @@
     "status": "below",
     "title": "Senior Software Engineer (Backend)",
     "url": "https://www.linkedin.com/jobs/view/4489645114"
+  },
+  "4489646150": {
+    "company": "Canonical",
+    "company_slug": "canonical",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489646150",
+    "location": "Abidjan, Côte d'Ivoire",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - MAAS",
+    "url": "https://www.linkedin.com/jobs/view/4489646150"
   },
   "4489651121": {
     "company": "Canonical",
@@ -12291,6 +12616,35 @@
     "title": "Software Engineering Technical Leader",
     "url": "https://www.linkedin.com/jobs/view/4489654664"
   },
+  "4489982872": {
+    "company": "Snowflake",
+    "company_slug": "snowflake-computing",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\nAbout Database Search\nWithin this broader Berlin engineering team, Database Search focuses on workload optimization: building core database-engine capabilities that help customer queries run…",
+    "exp": "",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4489982872",
+    "location": "Berlin, Berlin, Germany",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Engineer - Database Search",
+    "url": "https://www.linkedin.com/jobs/view/4489982872"
+  },
   "4490001209": {
     "company": "Alpaca",
     "company_slug": "alpacamarkets",
@@ -12311,6 +12665,27 @@
     "status": "pending",
     "title": "Software Engineer, Securities Finance",
     "url": "https://www.linkedin.com/jobs/view/4490001209"
+  },
+  "4490095149": {
+    "company": "Zscaler",
+    "company_slug": "zscaler",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4490095149",
+    "location": "Bengaluru East, Karnataka, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Sr. Software Development Engineer (Backend Dev - C)",
+    "url": "https://www.linkedin.com/jobs/view/4490095149"
   },
   "4490107216": {
     "company": "JPMorganChase",
@@ -17460,21 +17835,35 @@
   "4496923917": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "cloud",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process.\nNote: By applying to this position you will have an opportunity to share your preferred working location from the following: Pune, Maharashtra, India; Bengaluru, Karnataka, India . Minimum qualifications:\nBachelor's degree in Computer Science or a related technical field, or equivalent practical experience.\n5 years of experience with software engineering in Go, C++, or C building Windows system services, storage/backup agents, or OS-level infrastructure on Windows server.\nExperience with Windows Storage Stack APIs and Volume Shadow Copy Service (VSS) COM interfaces.\nPreferred qualifications:\nExperience building enterprise Windows backup, disaster recovery (DR), or VM migration agents (e.g., Changed Block Tracking, Windows Storage Filter Drivers).\nExperience with application-consistent…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Security hardening (STIG/FIPS)",
+      "Backup & data protection"
+    ],
     "found_at": "2026-12-25T03:06:36.618381+05:30",
     "id": "4496923917",
     "location": "Pune Division, Maharashtra, India",
     "posted": "2026-12-24",
     "region": "India",
-    "score": 7,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Disaster recovery",
+      "Networking",
+      "Active Directory / LDAP"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer, Windows Systems, Google Cloud M2VM",
     "url": "https://www.linkedin.com/jobs/view/4496923917"
   },
@@ -17538,6 +17927,29 @@
     "status": "below",
     "title": "Golang Developer",
     "url": "https://www.linkedin.com/jobs/view/4496937437"
+  },
+  "4496949334": {
+    "company": "Millennium",
+    "company_slug": "millennium-partners",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4496949334",
+    "location": "New York, NY",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior C++ Software Engineer – Order Management & Pre-Trade Risk Controls",
+    "url": "https://www.linkedin.com/jobs/view/4496949334"
   },
   "4496963993": {
     "company": "Skyrocket Ventures",
@@ -17748,6 +18160,27 @@
     "status": "below",
     "title": "Senior AI Platform Engineer",
     "url": "https://www.linkedin.com/jobs/view/4497601416"
+  },
+  "4497608266": {
+    "company": "Snowflake",
+    "company_slug": "snowflake-computing",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4497608266",
+    "location": "Menlo Park, CA",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer- Openflow",
+    "url": "https://www.linkedin.com/jobs/view/4497608266"
   },
   "4497677306": {
     "company": "Microsoft",
@@ -29928,21 +30361,31 @@
   "4503879627": {
     "company": "IBM",
     "company_slug": "ibm",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Introduction\nAt IBM Software, we transform client challenges into solutions. Building the world's leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You'll work with diverse technologies, partners, and industries to design, develop, and deliver solutions that power digital transformation. With a culture that values innovation, growth, and continuous learning, IBM Software places you at the heart of IBM's product and technology landscape. Here, you'l have the tools and opportunities to advance your career while creating software that changes the world.\nYour Role And Responsibilities\nKORA is the cloud native kafka engine. More about KORA…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-24T19:55:29.896256+05:30",
     "id": "4503879627",
     "location": "Bengaluru, Karnataka, India",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Developer - Confluent",
     "url": "https://www.linkedin.com/jobs/view/4503879627"
   },
@@ -35758,6 +36201,40 @@
     "title": "C++ Developer",
     "url": "https://www.linkedin.com/jobs/view/4506153400"
   },
+  "4506154975": {
+    "company": "Atto Trading",
+    "company_slug": "atto-trading",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Capital Markets",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "About Us\nAtto Trading is a dynamic quantitative trading firm at the forefront of global high-frequency strategies. We are seeking a C++ Software Engineer to join our growing team. We are expanding an international, diverse team, with experts in trading, statistics, engineering, and technology. Our disciplined approach combined with rapid market feedback allows us to quickly turn ideas into profit. Our environment of learning and collaboration allows us to solve some of the world’s hardest problems, together. As a small firm, we remain nimble and hold ourselves to the highest standards of integrity, ingenuity, and effort.\nPosition Highlights\nWe are modernizing our trading and research platform to scale our alpha trading business. The platform will enable researchers to explore, test, and deploy sophisticated signals, models, and strategies across asset classes, in a robust, fully…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Shell scripting",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506154975",
+    "location": "Lisbon, Lisbon, Portugal",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Networking",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer C++ - Trading Platform",
+    "url": "https://www.linkedin.com/jobs/view/4506154975"
+  },
   "4506156858": {
     "company": "SEIDOR",
     "company_slug": "seidor",
@@ -35850,6 +36327,27 @@
     "status": "below",
     "title": "Software Engineer III - Java, AWS",
     "url": "https://www.linkedin.com/jobs/view/4506162430"
+  },
+  "4506162816": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506162816",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Development Engineer II, Featured Merchant Algorithm",
+    "url": "https://www.linkedin.com/jobs/view/4506162816"
   },
   "4506163720": {
     "company": "Amazon",
@@ -35972,6 +36470,284 @@
     "status": "below",
     "title": "Software Engineer (004)",
     "url": "https://www.linkedin.com/jobs/view/4506173142"
+  },
+  "4506173160": {
+    "company": "Atto Trading",
+    "company_slug": "atto-trading",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Capital Markets",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "About Us\nAtto Trading is a dynamic quantitative trading firm at the forefront of global high-frequency strategies. We are seeking a C++ Software Engineer to join our growing team. We are expanding an international, diverse team, with experts in trading, statistics, engineering, and technology. Our disciplined approach combined with rapid market feedback allows us to quickly turn ideas into profit. Our environment of learning and collaboration allows us to solve some of the world’s hardest problems, together. As a small firm, we remain nimble and hold ourselves to the highest standards of integrity, ingenuity, and effort.\nPosition Highlights\nWe are modernizing our trading and research platform to scale our alpha trading business. The platform will enable researchers to explore, test, and deploy sophisticated signals, models, and strategies across asset classes, in a robust, fully…",
+    "exp": "3+ yrs",
+    "extras": [
+      "Shell scripting",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506173160",
+    "location": "Kyiv, Ukraine",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "Networking",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer C++ - Trading Platform",
+    "url": "https://www.linkedin.com/jobs/view/4506173160"
+  },
+  "4506175094": {
+    "company": "Atto Trading",
+    "company_slug": "atto-trading",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506175094",
+    "location": "New York, NY",
+    "posted": "2026-12-24",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Low-Latency Developer",
+    "url": "https://www.linkedin.com/jobs/view/4506175094"
+  },
+  "4506190873": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506190873",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS",
+    "url": "https://www.linkedin.com/jobs/view/4506190873"
+  },
+  "4506304463": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506304463",
+    "location": "Bengaluru, Karnataka, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Software Dev Engineer II, Ads AI Core Infra",
+    "url": "https://www.linkedin.com/jobs/view/4506304463"
+  },
+  "4506316612": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nThere’s a universe of opportunity at Amazon.\nAt Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.\nYou’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?\nWith teams across the Amazon universe, you don’t…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506316612",
+    "location": "Arlington, VA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+    "url": "https://www.linkedin.com/jobs/view/4506316612"
+  },
+  "4506322513": {
+    "company": "Amazon Web Services (AWS)",
+    "company_slug": "amazon-web-services",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "cloud",
+    "excerpt": "Description\nAmazon Elastic Compute Cloud (EC2) is the centerpiece the Amazon Web Services (AWS) family of cloud computing services. Customers depend on EC2 to provide secure and reliable computing power for business, research, education, or anything else they need to accomplish their goals. Our team is building new and exciting services that help our customers reduce their costs and improve their overall experiences using EC2. We are looking for software engineers who care about the customer and are excited at the thought of providing simple and well-designed solutions to meet our customers’ needs.\nInclusive Team Culture\nHere at AWS, we embrace our differences. We are committed to furthering our culture of inclusion. We have ten employee-led affinity groups, reaching 40,000 employees in over 190 chapters globally. We have innovative benefit offerings, and host annual and ongoing…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506322513",
+    "location": "Seattle, WA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "skills": [
+      "C++"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks",
+    "url": "https://www.linkedin.com/jobs/view/4506322513"
+  },
+  "4506324462": {
+    "company": "Amazon Web Services (AWS)",
+    "company_slug": "amazon-web-services",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nAWS runs the world's largest fleet of AI/ML accelerator servers. When a model with billions of parameters trains across a large scale of GPUs, the software that provisions, monitors, and heals that fleet is what keeps training on track. We build the services, control planes, and data platforms that turn hundreds of thousands of servers into a reliable, self-managing system. If you want to build software at the intersection of large-scale distributed systems and the physical infrastructure powering frontier AI, this is the role.\nWe are seeking a Software Development Engineer to design and build the software that operates our accelerated compute fleet: fleet-management services, orchestration and remediation control planes, telemetry and analytics pipelines, and the APIs and tools that engineering, operations, and partner teams depend on. You will own software from design…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506324462",
+    "location": "Austin, TX",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Development Engineer III, AWS AI/ML Servers",
+    "url": "https://www.linkedin.com/jobs/view/4506324462"
+  },
+  "4506325391": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nThere’s a universe of opportunity at Amazon.\nAt Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.\nYou’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?\nWith teams across the Amazon universe, you don’t…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506325391",
+    "location": "Sunnyvale, CA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+    "url": "https://www.linkedin.com/jobs/view/4506325391"
+  },
+  "4506330071": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506330071",
+    "location": "Redmond, WA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Development Engineer, Software Defined Network Agent",
+    "url": "https://www.linkedin.com/jobs/view/4506330071"
+  },
+  "4506330076": {
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Description\nThere’s a universe of opportunity at Amazon.\nAt Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.\nYou’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?\nWith teams across the Amazon universe, you don’t…",
+    "exp": "",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-25T07:23:13.978238+05:30",
+    "id": "4506330076",
+    "location": "New York, United States",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+    "url": "https://www.linkedin.com/jobs/view/4506330076"
   },
   "amzn-10615126": {
     "company": "Amazon",

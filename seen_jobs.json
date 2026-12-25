@@ -1852,6 +1852,15 @@
     "source": "watched company",
     "title": "Embedded Linux Senior Software Engineer - Optimisation"
   },
+  "4487876041": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|embeddedlinuxseniorsoftwareengineeroptimisation|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Embedded Linux Senior Software Engineer - Optimisation"
+  },
   "4487953186": {
     "company": "Wolverine Trading",
     "first_seen": "2026-12-24",
@@ -1899,6 +1908,15 @@
     "skill_ratio": 0.14,
     "source": "skill search",
     "title": "Developer III - Software Engineering - C++"
+  },
+  "4488290241": {
+    "company": "Oracle",
+    "first_seen": "2026-12-25",
+    "key": "oracle|seniorapplicationsoftwareengineer|noida",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Application Software Engineer"
   },
   "4488408723": {
     "company": "MongoDB",
@@ -2020,6 +2038,24 @@
     "key": "aptiv|advancedsoftwareengineercsimulation|bengalurueast",
     "title": "Advanced Software Engineer- C++ Simulation"
   },
+  "4489627914": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|windhoek",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
+  "4489629879": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|copenhagen",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
   "4489629926": {
     "company": "Canonical",
     "first_seen": "2026-12-23",
@@ -2028,6 +2064,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Software Engineer - MAAS"
+  },
+  "4489632639": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|tallinn",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
   },
   "4489636533": {
     "company": "Canonical",
@@ -2047,10 +2092,28 @@
     "source": "watched company",
     "title": "Senior Software Engineer - Python/Golang - Kubernetes"
   },
+  "4489637351": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|lisbon",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
   "4489639315": {
     "company": "Canonical",
     "first_seen": "2026-12-24",
     "key": "canonical|seniorjujusoftwareengineergo|dubai",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
+  "4489640328": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|luxembourg",
     "score": 10,
     "skill_ratio": 0.36,
     "source": "watched company",
@@ -2100,6 +2163,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Senior Software Engineer - MAAS"
+  },
+  "4489982872": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-25",
+    "key": "snowflake|softwareengineerdatabasesearch|berlin",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer - Database Search"
   },
   "4490746107": {
     "company": "Microsoft",
@@ -2953,6 +3025,15 @@
     "company": "Google",
     "first_seen": "2026-12-25",
     "key": "google|seniorsoftwareengineerwindowssystemsgooglecloudm2vm|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Software Engineer, Windows Systems, Google Cloud M2VM"
+  },
+  "4496923917": {
+    "company": "Google",
+    "first_seen": "2026-12-25",
+    "key": "google|seniorsoftwareengineerwindowssystemsgooglecloudm2vm|pune",
     "score": 10,
     "skill_ratio": 0.36,
     "source": "watched company",
@@ -4512,6 +4593,15 @@
     "source": "watched company",
     "title": "Software Developer 3"
   },
+  "4503879627": {
+    "company": "IBM",
+    "first_seen": "2026-12-25",
+    "key": "ibm|softwaredeveloperconfluent|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Developer - Confluent"
+  },
   "4503909002": {
     "company": "Cisco",
     "first_seen": "2026-12-18",
@@ -5423,6 +5513,15 @@
     "source": "skill search",
     "title": "C++ Developer"
   },
+  "4506154975": {
+    "company": "Atto Trading",
+    "first_seen": "2026-12-25",
+    "key": "attotrading|softwareengineerctradingplatform|lisbon",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer C++ - Trading Platform"
+  },
   "4506156858": {
     "company": "SEIDOR",
     "first_seen": "2026-12-25",
@@ -5485,6 +5584,60 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Engineer (004)"
+  },
+  "4506173160": {
+    "company": "Atto Trading",
+    "first_seen": "2026-12-25",
+    "key": "attotrading|softwareengineerctradingplatform|kyiv",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Software Engineer C++ - Trading Platform"
+  },
+  "4506316612": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevelopmentengineermachinelearningautomatedreasoningearlycareer2027us|arlington",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)"
+  },
+  "4506322513": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-25",
+    "key": "amazonwebser|softwaredevelopmentengineeriiec2ec2capacityblocks|seattle",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks"
+  },
+  "4506324462": {
+    "company": "Amazon Web Services (AWS)",
+    "first_seen": "2026-12-25",
+    "key": "amazonwebser|softwaredevelopmentengineeriiiawsaimlservers|austin",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer III, AWS AI/ML Servers"
+  },
+  "4506325391": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevelopmentengineermachinelearningautomatedreasoningearlycareer2027us|sunnyvale",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)"
+  },
+  "4506330076": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevelopmentengineermachinelearningautomatedreasoningearlycareer2027us|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)"
   },
   "amzn-10593557": {
     "company": "Amazon",
