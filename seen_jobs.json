@@ -86,6 +86,13 @@
     "key": "nvidia|seniorsoftwareengineercudaumdgraphsandgpusharing|santaclara",
     "title": "Senior Software Engineer, CUDA UMD - Graphs and GPU Sharing"
   },
+  "4395472444": {
+    "company": "NVIDIA",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-25",
+    "key": "nvidia|seniorsoftwareengineernetworking|santaclara",
+    "title": "Senior Software Engineer, Networking"
+  },
   "4395482243": {
     "company": "NVIDIA",
     "dropped": "asks for 10+ yrs (I have ~6)",
@@ -108,6 +115,13 @@
     "first_seen": "2026-12-24",
     "key": "nvidia|seniorsystemsoftwareengineerdriveoslinuxandqnx|bengaluru",
     "title": "Senior System Software Engineer, DRIVE OS - Linux and QNX"
+  },
+  "4395491340": {
+    "company": "NVIDIA",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-25",
+    "key": "nvidia|seniorsoftwareengineercudaandunifiedmemory|santaclara",
+    "title": "Senior Software Engineer - CUDA and Unified Memory"
   },
   "4401140246": {
     "company": "NVIDIA",
@@ -1459,6 +1473,15 @@
     "key": "marvelltechn|networkplatformdevelopmentengineerphyswitchsainossdkl1l2developmentclinuxkernelmacsecserdes|bengaluru",
     "title": "Network Platform Development Engineer (PHY, Switch, SAI, NOS/SDK, L1/L2 Development, C, Linux Kernel, MACsec, SerDes)"
   },
+  "4483537781": {
+    "company": "Scalable Capital",
+    "first_seen": "2026-12-25",
+    "key": "scalablecapi|seniorkotlinjavasoftwareengineerbankingplatformmfx|munich",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "skill search",
+    "title": "(Senior) Kotlin / Java Software Engineer - Banking Platform (m/f/x)"
+  },
   "4483551360": {
     "company": "Scalable Capital",
     "first_seen": "2026-12-24",
@@ -1988,6 +2011,15 @@
     "source": "watched company",
     "title": "Member of Technical Staff, FA/FB"
   },
+  "4489092350": {
+    "company": "Nemetschek Group",
+    "first_seen": "2026-12-25",
+    "key": "nemetschekgr|seniorsoftwareengineer|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer"
+  },
   "4489414138": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-24",
@@ -2074,6 +2106,15 @@
     "source": "watched company",
     "title": "Senior Juju Software Engineer (Go)"
   },
+  "4489635456": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorsoftwareengineermaas|maputo",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - MAAS"
+  },
   "4489636533": {
     "company": "Canonical",
     "first_seen": "2026-12-23",
@@ -2096,6 +2137,15 @@
     "company": "Canonical",
     "first_seen": "2026-12-25",
     "key": "canonical|seniorjujusoftwareengineergo|lisbon",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
+  "4489639295": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|paris",
     "score": 10,
     "skill_ratio": 0.36,
     "source": "watched company",
@@ -2128,6 +2178,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - Python/MongoDB"
   },
+  "4489641300": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorjujusoftwareengineergo|vienna",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "source": "watched company",
+    "title": "Senior Juju Software Engineer (Go)"
+  },
   "4489642252": {
     "company": "Canonical",
     "first_seen": "2026-12-24",
@@ -2155,6 +2214,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer (Backend)"
   },
+  "4489646150": {
+    "company": "Canonical",
+    "first_seen": "2026-12-25",
+    "key": "canonical|seniorsoftwareengineermaas|abidjan",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer - MAAS"
+  },
   "4489651121": {
     "company": "Canonical",
     "first_seen": "2026-12-23",
@@ -2172,6 +2240,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer - Database Search"
+  },
+  "4490095149": {
+    "company": "Zscaler",
+    "first_seen": "2026-12-25",
+    "key": "zscaler|srsoftwaredevelopmentengineerbackenddevc|bengalurueast",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Sr. Software Development Engineer (Backend Dev - C)"
   },
   "4490746107": {
     "company": "Microsoft",
@@ -2960,6 +3037,15 @@
     "key": "nvidia|seniorsystemsoftwareengineervulkandriver|seattle",
     "title": "Senior System Software Engineer, Vulkan Driver"
   },
+  "4496697693": {
+    "company": "Qualys",
+    "first_seen": "2026-12-25",
+    "key": "qualys|seniorsoftwareengineer|pune",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Software Engineer"
+  },
   "4496707123": {
     "company": "SonicWall",
     "first_seen": "2026-12-23",
@@ -3108,6 +3194,15 @@
     "source": "watched company",
     "title": "Senior AI Platform Engineer"
   },
+  "4497608266": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-25",
+    "key": "snowflake|seniorsoftwareengineeropenflow|menlopark",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Senior Software Engineer- Openflow"
+  },
   "4497681179": {
     "company": "Microsoft",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -3158,6 +3253,13 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Medior Software Engineer on Hybrid Cloud DataStore"
+  },
+  "4498164981": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-25",
+    "key": "microsoft|seniorsoftwareengineer|vancouver",
+    "title": "Senior Software Engineer"
   },
   "4498315604": {
     "company": "Ivanti",
@@ -3605,6 +3707,15 @@
     "source": "watched company",
     "title": "Senior Systems Software Engineer, Accelerated Kubernetes Performance and Scale - DGX Cloud"
   },
+  "4500668213": {
+    "company": "Mirantis",
+    "first_seen": "2026-12-25",
+    "key": "mirantis|seniorsoftwareengineerstorageremoteintheus|unitedstates",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer (Storage) - remote in the US"
+  },
   "4500804275": {
     "company": "NatWest Group",
     "first_seen": "2026-12-19",
@@ -3613,6 +3724,15 @@
     "skill_ratio": 0.21,
     "source": "skill search",
     "title": "Infrastructure Engineer (Network Firewall Engineer)"
+  },
+  "4500862627": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-25",
+    "key": "jpmorganchas|softwareengineeriiifullstackaws|hyderabad",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer III - Fullstack, AWS"
   },
   "4500875103": {
     "company": "NetApp",
@@ -5342,6 +5462,13 @@
     "key": "bairesdev|softwareengineerkubernetescoreremoteworkref312854|greaterriodejaneiro",
     "title": "Software Engineer — Kubernetes Core - Remote Work | REF#312854"
   },
+  "4505488781": {
+    "company": "BairesDev",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-25",
+    "key": "bairesdev|softwareengineerkubernetescoreremoteworkref290348|latinamerica",
+    "title": "Software Engineer — Kubernetes Core - Remote Work | REF#290348"
+  },
   "4505606119": {
     "company": "Amazon",
     "first_seen": "2026-12-23",
@@ -5549,6 +5676,15 @@
     "source": "watched company",
     "title": "Software Engineer III - Java, AWS"
   },
+  "4506162816": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevelopmentengineeriifeaturedmerchantalgorithm|bengaluru",
+    "score": 3,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Development Engineer II, Featured Merchant Algorithm"
+  },
   "4506163720": {
     "company": "Amazon",
     "first_seen": "2026-12-24",
@@ -5594,6 +5730,33 @@
     "source": "watched company",
     "title": "Software Engineer C++ - Trading Platform"
   },
+  "4506175094": {
+    "company": "Atto Trading",
+    "first_seen": "2026-12-25",
+    "key": "attotrading|lowlatencydeveloper|newyork",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Low-Latency Developer"
+  },
+  "4506190873": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevelopmentengineer3psellertoolsandgenaisolutionsiss|hyderabad",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS"
+  },
+  "4506304463": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|softwaredevengineeriiadsaicoreinfra|bengaluru",
+    "score": 6,
+    "skill_ratio": 0.0,
+    "source": "watched company",
+    "title": "Software Dev Engineer II, Ads AI Core Infra"
+  },
   "4506316612": {
     "company": "Amazon",
     "first_seen": "2026-12-25",
@@ -5629,6 +5792,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)"
+  },
+  "4506330071": {
+    "company": "Amazon",
+    "first_seen": "2026-12-25",
+    "key": "amazon|seniorsoftwaredevelopmentengineersoftwaredefinednetworkagent|redmond",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Senior Software Development Engineer, Software Defined Network Agent"
   },
   "4506330076": {
     "company": "Amazon",

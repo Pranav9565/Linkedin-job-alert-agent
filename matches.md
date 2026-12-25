@@ -2,6 +2,77 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-25 11:21 IST — 9 new matches
+
+### New matches
+- **Senior Juju Software Engineer (Go)** — Canonical (Paris, Île-de-France, France) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489639295 · posted 10 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior Juju Software Engineer (Go)** — Canonical (Vienna, Vienna, Austria) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489641300 · posted 12 hours ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior Software Engineer - MAAS** — Canonical (Maputo, Cidade de Maputo, Mozambique) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489635456 · posted 11 hours ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Senior Software Engineer - MAAS** — Canonical (Abidjan, Côte d'Ivoire) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489646150 · posted 11 hours ago
+  Why it fits: Go, Python, Linux, Networking, domain: platform
+- **Senior Software Engineer- Openflow** — Snowflake (Menlo Park, CA) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4497608266 · posted 15 hours ago
+  Why it fits: C++, Go, Distributed systems, Networking, domain: distributed
+- **Low-Latency Developer** — Atto Trading (New York, NY) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4506175094 · posted 14 hours ago
+  Why it fits: C++, Linux, Networking, Generative AI, domain: platform
+- **Senior Software Engineer** — Nemetschek Group (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4489092350 · posted 6 minutes ago
+  Why it fits: Go, REST APIs, Distributed systems, High availability, domain: infrastructure
+- **Sr. Software Development Engineer (Backend Dev - C)** — Zscaler (Bengaluru East, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4490095149 · posted 15 hours ago
+  Why it fits: Linux, Networking, Network security, domain: platform
+- **Senior Software Engineer (Storage) - remote in the US** — Mirantis (United States) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4500668213
+  Why it fits: Go, Network security, Certificate management, domain: storage
+
+### Below threshold
+- Software Engineer III - Fullstack, AWS — JPMorganChase (Hyderabad, Telangana, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4500862627
+- Senior Software Development Engineer, Software Defined Network Agent — Amazon (Redmond, WA) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4506330071
+- Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS — Amazon (Hyderabad, Telangana, India) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4506190873
+- (Senior) Kotlin / Java Software Engineer - Banking Platform (m/f/x) — Scalable Capital (Munich, Bavaria, Germany) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4483537781
+- Senior Software Engineer — Qualys (Pune Division, Maharashtra, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4496697693
+- Software Dev Engineer II, Ads AI Core Infra — Amazon (Bengaluru, Karnataka, India) · score 6/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4506304463
+- Software Development Engineer II, Featured Merchant Algorithm — Amazon (Bengaluru, Karnataka, India) · score 3/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4506162816
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Salesforce careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Amazon careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Datadog careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cloudflare careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Atto Trading careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Sentry careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scality careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- SumUp careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Crusoe careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Lambda careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Kong careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Scaleway careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Cerebras careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- MongoDB careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Canonical careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Zscaler careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Snowflake careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Workato careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- Perplexity careers feed failed (careers-feed time budget used up); searched on LinkedIn instead.
+- 20 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 7 searches (skipped, retried first next run): Cisco (India), skill search 'C++ developer' (Remote), DDN (United States), skill search 'senior software engineer' (Remote), MongoDB (India), Zscaler (Remote), SumUp (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 861 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 17 of 174 slots (44 picked this run): Autodesk, Crusoe, Dell, Ericsson, Everpure, Fortinet, HuntingCube, Invision AI, Marvell, NVIDIA, NetApp, Salesforce, SonicWall, Workato · LinkedIn requests: 37 ok, 13 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-25 07:23 IST — 14 new matches
 
 ### New matches
