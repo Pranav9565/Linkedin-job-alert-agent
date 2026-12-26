@@ -2,6 +2,70 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-26 19:16 IST — 14 new matches
+
+### New matches
+- **Senior Storage Software Engineer, DGXC Data Services** — NVIDIA (Texas, United States) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4436256878 · posted 20 hours ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, domain: storage
+- **Senior/Staff Platform Engineer - Core Platform Engineering** — ICEYE (Berlin Metropolitan Area) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4473975282 · posted 1 day ago
+  Why it fits: Go, Python, Networking, domain: platform
+- **Software Developer** — Cisco (Ottawa, Ontario, Canada) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4482169743 · posted 15 hours ago
+  Why it fits: Go, Python, Linux, High availability, Networking, Certificate management, domain: platform
+- **Senior Software Engineer, Azure Content Understanding - CoreAI** — Microsoft (Redmond, WA) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4498182243 · posted 23 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, Generative AI, domain: platform
+- **Senior Juju Software Engineer (Go)** — Canonical (Doha, Qatar) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489638348 · posted 1 day ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+- **Senior Software Engineer (Backend)** — PUMA Group (Pune Division, Maharashtra, India) · score 10/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4490369035 · posted 57 minutes ago
+  Why it fits: REST APIs, Distributed systems, Generative AI, domain: platform
+- **Senior Backend Software Engineer - Loki | NASA | Remote** — Grafana Labs (Greater Toronto Area, Canada) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4482108656 · posted 16 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: cloud
+- **Software Engineer - App Development** — Cisco (Galway, County Galway, Ireland) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4498157024 · posted 1 day ago
+  Why it fits: Linux, REST APIs, Distributed systems, Generative AI, domain: distributed
+- **Software Engineer II** — Microsoft (Vancouver, British Columbia, Canada) · score 9/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4498174764 · posted 23 hours ago
+  Why it fits: C++, Python, Generative AI, domain: cloud
+- **Software Engineer - Application Development** — Cisco (Galway, County Galway, Ireland) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4481287024 · posted 1 day ago
+  Why it fits: C++, Python, Linux, REST APIs, Generative AI, domain: platform
+- **Senior Software Engineer, Infrastructure, AI and Infrastructure** — Google (Seattle, WA) · score 9/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4504974978 · posted 1 day ago
+  Why it fits: C++, Go, Python, Distributed systems, Networking, domain: infrastructure
+- **Senior Software Engineer - C++** — Cisco (London, England, United Kingdom) · score 8/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4498582024 · posted 11 hours ago
+  Why it fits: C++, Linux, Networking, domain: kubernetes
+- **Software Engineering Technical Leader** — Cisco (Bucharest, Bucharest, Romania) · score 8/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4489651762 · posted 1 day ago
+  Why it fits: Go, Linux, Distributed systems, Networking, domain: security
+- **Senior Golang Engineer** — JUXT (London Area, United Kingdom) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4504971960 · posted 1 day ago
+  Why it fits: Go, Distributed systems, Generative AI, domain: platform
+
+### Below threshold
+- Software Engineer, Storage - Distributed Caching — DoorDash (Seattle, WA) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4463914363
+- Senior Software Engineer, Flood Risk — ICEYE (Espoo, Uusimaa, Finland) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4489983422
+- Software Engineer — Microsoft (Hyderabad, Telangana, India) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4487294330
+- Quantitative Developer (C++) — Tower Research Capital (Hong Kong, Hong Kong SAR) · score 7/10 · skills 3/14 (21%) · https://www.linkedin.com/jobs/view/4387260742
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 7 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 6 searches (skipped, retried first next run): skill search 'C++ engineer' (Remote), Eurofins (India), Qualcomm (India), Adobe (India), ICE (India), skill search 'software engineer distributed systems' (India).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 802 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 20 of 131 slots (33 picked this run): Autodesk, Ciena, DDN, Google, Hunter Bond, HuntingCube, ICE, JPMorgan, Maersk, Microsoft, Motorola Solutions, NatWest Group, Nutanix, Oliver James, SentinelOne, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 0, Amazon 24, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 17, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-26 11:14 IST — 8 new matches
 
 ### New matches

@@ -542,23 +542,29 @@
   "4387260742": {
     "company": "Tower Research Capital",
     "company_slug": "tower-research-capital",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Financial Services",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities.\nTower is home to some of the world’s best systematic trading and engineering talent. We empower portfolio managers to build their teams and strategies independently while providing the economies of scale that come from a large, global organization.\nEngineers thrive at Tower while developing electronic trading infrastructure at a world class level. Our engineers solve challenging problems in the realms of low-latency programming, FPGA technology, hardware acceleration and machine learning. Our ongoing investment in top engineering talent and technology ensures our platform remains unmatched in terms of…",
+    "exp": "1–5 yrs",
     "extras": [],
     "found_at": "2026-12-26T07:18:30.613937+05:30",
     "id": "4387260742",
     "location": "Hong Kong, Hong Kong SAR",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 7,
+    "skill_ratio": 0.21,
     "skills": [
-      "C++"
+      "C++",
+      "Python",
+      "Linux"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "below",
     "title": "Quantitative Developer (C++)",
     "url": "https://www.linkedin.com/jobs/view/4387260742"
   },
@@ -2174,6 +2180,39 @@
     "status": "pending",
     "title": "Software Engineer - Qualcomm - Guyancourt, France",
     "url": "https://www.linkedin.com/jobs/view/4435452618"
+  },
+  "4436256878": {
+    "company": "NVIDIA",
+    "company_slug": "nvidia",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Computer Hardware Manufacturing",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "storage",
+    "excerpt": "The NVIDIA DGXC Data Services team builds cloud-native systems, frameworks, and services for managing data across hybrid and multi-cloud infrastructure. We are building the next-generation data and storage infrastructure to solve some of the hardest problems in AI: storage, access, ingestion, governance, observability, and data management for exabyte-scale, high-performance GPU-based training and inference jobs. Our work gives NVIDIA teams the foundational capabilities they need to build, train, deploy, and operate AI products at scale without reinventing critical data infrastructure for every workload.\nWhat You Will Be Doing\nBuild storage technologies, client libraries, and filesystem frameworks that help AI workloads access data across object stores, file systems, and hybrid cloud infrastructure.\nDevelop high-performance storage paths for training and inference workflows, including…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4436256878",
+    "location": "Texas, United States",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Linux",
+      "Distributed systems"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Storage Software Engineer, DGXC Data Services",
+    "url": "https://www.linkedin.com/jobs/view/4436256878"
   },
   "4436321594": {
     "company": "Inter",
@@ -4879,6 +4918,27 @@
     "title": "Senior Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4463349813"
   },
+  "4463497820": {
+    "company": "DoorDash",
+    "company_slug": "doordash",
+    "criteria": {},
+    "domain": "storage",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4463497820",
+    "location": "San Francisco, CA",
+    "posted": "2026-12-26",
+    "region": "Remote",
+    "score": 7,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Software Engineer, Storage - Distributed Caching",
+    "url": "https://www.linkedin.com/jobs/view/4463497820"
+  },
   "4463730727": {
     "company": "Microsoft",
     "company_slug": "microsoft",
@@ -4899,6 +4959,38 @@
     "status": "pending",
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4463730727"
+  },
+  "4463914363": {
+    "company": "DoorDash",
+    "company_slug": "doordash",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "storage",
+    "excerpt": "About The Team\nThe Storage organization builds and operates the online stateful systems and abstractions that DoorDash Engineering depends on: reliable, efficient, secure, and easy to use. Within Storage, the Distributed Caching team owns every caching offering at DoorDash end to end, including ElastiCache (Redis/Valkey), Boulder (our KVRocks-based key-value store for high-QPS feature serving), Entity Cache (read Bill Shen’s engineering blog post, “High-Performance Proxy Cache for DoorDash Services”), and the Distributed Lock Service, plus the smart clients (asgard-redis, valkey-go) that sit in front of them. These systems back critical product surfaces across DoorDash, Wolt, and Deliveroo: the team runs roughly 400 ElastiCache clusters serving hundreds of millions of GET requests per second in aggregate, and Boulder, our offline-to-online feature store, serves billions of feature…",
+    "exp": "6+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Backup & data protection",
+      "Appliances / systems programming"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4463914363",
+    "location": "Seattle, WA",
+    "posted": "2026-12-26",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Go",
+      "Distributed systems"
+    ],
+    "source": "skill search",
+    "status": "below",
+    "title": "Software Engineer, Storage - Distributed Caching",
+    "url": "https://www.linkedin.com/jobs/view/4463914363"
   },
   "4464357840": {
     "company": "Deloitte",
@@ -6618,6 +6710,39 @@
     "status": "match",
     "title": "Senior software Engineer(C, C++, Python, Node, C#, SIP/RTP/RTCP)",
     "url": "https://www.linkedin.com/jobs/view/4473261616"
+  },
+  "4473975282": {
+    "company": "ICEYE",
+    "company_slug": "iceye",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Defense and Space Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Title: Senior/Staff Platform Engineer\nDepartment: Platform & Release Engineering\nLocation: Espoo, Finland / Berlin, Germany\nReports to: Infrastructure Engineering Lead\nEmployment type: Permanent\nWorkplace model: Hybrid\nEmployment is subject to applicable security screening (incl. SUPO)\nWhy This Role Matters\nAs a Senior / Staff Platform Engineer, you’ll own and evolve the foundations that all services rely on, leading the design and operation of a secure, scalable Kubernetes platform across cloud and on-prem environments so product teams can ship faster with less friction and stronger reliability at scale.\nWho We Are\nICEYE delivers space-based intelligence, surveillance, and reconnaissance (ISR) capabilities to governments and allied nations. This includes sovereign and turnkey ISR missions leveraging ICEYE’s world-leading synthetic aperture radar (SAR) satellite technology, as well as…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Security hardening (STIG/FIPS)",
+      "Object storage / S3"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4473975282",
+    "location": "Berlin Metropolitan Area",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "skills": [
+      "Go",
+      "Python",
+      "Networking"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior/Staff Platform Engineer - Core Platform Engineering",
+    "url": "https://www.linkedin.com/jobs/view/4473975282"
   },
   "4474348134": {
     "company": "Cisco",
@@ -8417,21 +8542,31 @@
   "4481287024": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Meet the Team\nCisco's Webex Engineering Group is redefining the future of collaboration. We’re building a world where people connect effortlessly to enjoy modern, uncompromised collaboration across every room, desk, pocket, and application.\nOur technology powers industry-leading products like Webex Meetings, Webex Calling, and Webex Contact Center. As a member of our team, your work will ensure every user gets a truly immersive experience regardless of device or location, empowering the hybrid working patterns of the future.\nOur engineering teams know the right things to do and are empowered to do them. This is a friendly, energetic environment with a fast pace of delivery, working closely with co-located UX design and product management teams.\nYour Impact\nDesign, build, and lead end-user features used by millions of people worldwide.\nBreak down product requirements into clear technical…",
+    "exp": "2+ yrs",
     "extras": [],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4481287024",
     "location": "Galway, County Galway, Ireland",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 4,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Python",
+      "Linux",
+      "REST APIs",
+      "Generative AI"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer - Application Development",
     "url": "https://www.linkedin.com/jobs/view/4481287024"
   },
@@ -8657,42 +8792,69 @@
   "4482108656": {
     "company": "Grafana Labs",
     "company_slug": "grafana-labs",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3"
+    ],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4482108656",
     "location": "Greater Toronto Area, Canada",
     "posted": "2026-12-25",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems"
+    ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Backend Software Engineer - Loki | NASA | Remote",
     "url": "https://www.linkedin.com/jobs/view/4482108656"
   },
   "4482169743": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "The application window is expected to close on: 01/07/2027\nMeet the Team\nCisco Nexus Dashboard is the unified operations platform designed to simplify and accelerate data center management. Built on a robust, Kubernetes-based microservices architecture, it serves as a single pane of glass for the Cisco data center portfolio, including ACI and Nexus Dashboard Fabric Controller (NDFC). By integrating sophisticated telemetry, orchestration, and policy management services, the platform empowers organizations to streamline their operational workflows, enhance visibility, and ensure consistent configuration and security across diverse physical and virtual environments.\nThe Nexus Dashboard infrastructure team serves as the backbone of our platform, engineering the critical services that ensure stability, security, and seamless lifecycle management for our global data center customers. By…",
+    "exp": "7+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Backup & data protection",
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4482169743",
     "location": "Ottawa, Ontario, Canada",
     "posted": "2026-12-25",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.43,
+    "skills": [
+      "Go",
+      "Python",
+      "Linux",
+      "High availability",
+      "Networking",
+      "Certificate management"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Developer",
     "url": "https://www.linkedin.com/jobs/view/4482169743"
   },
@@ -10892,6 +11054,36 @@
     "title": "Software Engineer IV, Viper Engineering",
     "url": "https://www.linkedin.com/jobs/view/4487291744"
   },
+  "4487294330": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Overview\nThe Commerce Platform (CP) org enables one of Microsoft’s most business-critical needs, building the platform to enable commerce across Microsoft. Given Microsoft's global presence in over 240 markets, close to 150 million transactions a day, and billions of dollars in revenue, commerce platform needs to be true internet scale and have state of the art availability, reliability, performance, and extensibility.\nJoin the Commerce Platform (CP)) team – Enterprise Commerce (EC) Team, responsible for building Microsoft Commercial Commerce Engine, Licensing and Fulfilments platforms at planet scale for millions of customers, large enterprises, and Governments.\nYou have an opportunity to build and manage AI and Azure powered platforms that handle millions of transactions per day and processing of $100B+ of Microsoft Revenue.\nAs we embark on our next rung of growth, we have bold goals…",
+    "exp": "4+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4487294330",
+    "location": "Hyderabad, Telangana, India",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 8,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Python",
+      "REST APIs"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Software Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4487294330"
+  },
   "4487305051": {
     "company": "Circles",
     "company_slug": "circles1",
@@ -12916,23 +13108,34 @@
   "4489638348": {
     "company": "Canonical",
     "company_slug": "canonical",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Associate"
+    },
+    "domain": "platform",
+    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\nThe company is founder-led, profitable, and growing.\nWe are hiring a Senior Software Engineer to be an integral part of the team, driving process improvement, assisting the manager in running the team, coaching and developing colleagues with…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Appliances / systems programming"
+    ],
     "found_at": "2026-12-26T07:18:30.613937+05:30",
     "id": "4489638348",
     "location": "Doha, Qatar",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 10,
+    "skill_ratio": 0.36,
     "skills": [
-      "Go"
+      "C++",
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Juju Software Engineer (Go)",
     "url": "https://www.linkedin.com/jobs/view/4489638348"
   },
@@ -13330,21 +13533,30 @@
   "4489651762": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "Meet The Team\nIsovalent, now part of Cisco, is the company founded by the creators of Cilium and eBPF. Cisco Isovalent builds open-source software and enterprise solutions solving networking, security, and observability needs for modern cloud native infrastructure. The flagship technology, Cilium, is the choice of numerous, industry-leading, global organizations.\nWe believe in fostering an inclusive and diverse workplace where every team member feels valued, respected, and empowered. We believe that every employee contributes to our success, and we are committed to fostering an environment where everyone can thrive. We encourage candidates from all backgrounds to apply and join us in our mission to deliver exceptional products and services.\nYour Impact\nCisco Isovalent is seeking a skilled and experienced Software Engineer troubleshoot, mature and improve the reliability and scalability…",
+    "exp": "5+ yrs",
     "extras": [],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4489651762",
     "location": "Bucharest, Bucharest, Romania",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 4,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 8,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Go",
+      "Linux",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineering Technical Leader",
     "url": "https://www.linkedin.com/jobs/view/4489651762"
   },
@@ -13450,6 +13662,27 @@
     "title": "Software Engineer - Intersight Software and Product Security",
     "url": "https://www.linkedin.com/jobs/view/4489942242"
   },
+  "4489967414": {
+    "company": "PUMA Group",
+    "company_slug": "puma",
+    "criteria": {},
+    "domain": "",
+    "excerpt": "",
+    "exp": "",
+    "extras": [],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4489967414",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-24",
+    "region": "India",
+    "score": 4,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "skill search",
+    "status": "pending",
+    "title": "Senior Software Engineer (Full Stack)",
+    "url": "https://www.linkedin.com/jobs/view/4489967414"
+  },
   "4489982872": {
     "company": "Snowflake",
     "company_slug": "snowflake-computing",
@@ -13478,6 +13711,38 @@
     "status": "below",
     "title": "Software Engineer - Database Search",
     "url": "https://www.linkedin.com/jobs/view/4489982872"
+  },
+  "4489983422": {
+    "company": "ICEYE",
+    "company_slug": "iceye",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Defense and Space Manufacturing",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "security",
+    "excerpt": "Role highlights\nSenior Software Engineer, Flood Risk\nLocation: Espoo, Finland (relocation supported)\nTeam: Flood Risk, Flood Solutions\nReports to: Flood Risk Team Lead\nWorkplace model: Hybrid (minimum 3 days per week in the office)\nEmployment is subject to applicable security screening (incl. SUPO, where required)\nWhy this role matters\nWe are looking for a Senior Software Engineer to turn ICEYE's flood observation history into data products that help customers understand flood risk at their locations and areas of interest.\nICEYE has observed floods worldwide with its synthetic aperture radar (SAR) satellite constellation for years, so we know where water has gone, how deep it got, and how often it returns. We are turning our analysis catalog into predictive insights and building a product that gives customers near real-time understanding of flood risk for a location of interest.\nYou…",
+    "exp": "",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "Swagger / OpenAPI"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4489983422",
+    "location": "Espoo, Uusimaa, Finland",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "skills": [
+      "Go",
+      "Python"
+    ],
+    "source": "watched company",
+    "status": "below",
+    "title": "Senior Software Engineer, Flood Risk",
+    "url": "https://www.linkedin.com/jobs/view/4489983422"
   },
   "4490001209": {
     "company": "Alpaca",
@@ -13611,6 +13876,39 @@
     "status": "match",
     "title": "Senior Software Engineer - GitHub",
     "url": "https://www.linkedin.com/jobs/view/4490354716"
+  },
+  "4490369035": {
+    "company": "PUMA Group",
+    "company_slug": "puma",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Retail",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy and all genders are welcome. Simply click APPLY ONLINE and follow the steps to upload your application.\nYOUR MISSION:\nAt PUMA, technology plays a critical role in enabling exceptional consumer, digital, and business experiences across global markets. Our engineering teams build and operate the platforms, products, and services that power PUMA's digital ecosystem, supporting millions of consumers and internal users worldwide.\nAs part of the Engineering organization, you will contribute to the design, development, and evolution of scalable platforms and services that enable business capabilities…",
+    "exp": "7+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)",
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4490369035",
+    "location": "Pune Division, Maharashtra, India",
+    "posted": "2026-12-26",
+    "region": "India",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "skills": [
+      "REST APIs",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "skill search",
+    "status": "match",
+    "title": "Senior Software Engineer (Backend)",
+    "url": "https://www.linkedin.com/jobs/view/4490369035"
   },
   "4490585088": {
     "company": "Cisco",
@@ -19750,23 +20048,66 @@
   "4498157024": {
     "company": "Cisco",
     "company_slug": "cisco",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "distributed",
+    "excerpt": "Meet the Team\nCisco's Webex Engineering Group is redefining the future of collaboration. We’re building a world where people connect effortlessly to enjoy modern, uncompromised collaboration across every room, desk, pocket, and application.\nOur technology powers industry-leading products like Webex Meetings, Webex Calling, and Webex Contact Center. As a member of our team, your work will shape experiences used by millions of people globally, enabling seamless collaboration regardless of device or location and empowering the hybrid working patterns of the future.\nOur engineering teams are trusted to make the right decisions and are empowered to act on them. This is a friendly, energetic environment with a fast pace of delivery, working closely with co-located UX design and product management teams.\nYour Impact\nDesign, build, and lead the technical direction of end-user features used by…",
+    "exp": "2+ yrs",
+    "extras": [
+      "Object storage / S3",
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4498157024",
     "location": "Galway, County Galway, Ireland",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 4,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 10,
+    "skill_ratio": 0.29,
+    "skills": [
+      "Linux",
+      "REST APIs",
+      "Distributed systems",
+      "Generative AI"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Software Engineer - App Development",
     "url": "https://www.linkedin.com/jobs/view/4498157024"
+  },
+  "4498174764": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "cloud",
+    "excerpt": "Overview\nMicrosoft is a company where passionate innovators come to collaborate, envision what can be and take their careers further. This is a world of more possibilities, more innovation, more openness, and the sky is the limit thinking in a cloud-enabled world.\nMicrosoft's Azure Data engineering team is leading the transformation of analytics in the world of data with products like databases, data integration, big data analytics, messaging & real-time analytics, and business intelligence. The products in our portfolio include Microsoft Fabric, Azure SQL DB, Azure Cosmos DB, Azure PostgreSQL, Azure Data Factory, Azure Synapse Analytics, Azure Service Bus, Azure Event Grid, and Power BI. Our mission is to build the data platform for the age of AI, powering a new class of data-first applications and driving a data culture.\nWithin Microsoft Fabric, the Platform team builds and operates…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4498174764",
+    "location": "Vancouver, British Columbia, Canada",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "skills": [
+      "C++",
+      "Python",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Software Engineer II",
+    "url": "https://www.linkedin.com/jobs/view/4498174764"
   },
   "4498177673": {
     "company": "Microsoft",
@@ -19788,6 +20129,39 @@
     "status": "pending",
     "title": "Software Engineer",
     "url": "https://www.linkedin.com/jobs/view/4498177673"
+  },
+  "4498182243": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "platform",
+    "excerpt": "Overview\nAre you a software engineer who loves code, moves fast, and enjoys solving problems at scale? Are you excited about AI and want to build the platform that makes AI reliable, resilient, and effortless to operate at global scale?\nDo you want to work with cutting-edge open-source and cloud technologies and build systems that are fault-tolerant, self-managing, self-healing, and highly scalable across public and private datacenters around the world? Do AI, Big Data, cloud infrastructure, Docker, Kubernetes, and distributed systems excite you?\nIf yes, come build with us.\nJoin the Azure Content Understanding team within CoreAI and help shape the infrastructure behind the next generation of AI-powered cloud services.\nAzure AI Services enable customers to build intelligent applications with powerful capabilities to see, hear, speak, understand, and interpret using deep learning and…",
+    "exp": "4–5 yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4498182243",
+    "location": "Redmond, WA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 10,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems",
+      "Generative AI"
+    ],
+    "source": "watched company",
+    "status": "match",
+    "title": "Senior Software Engineer, Azure Content Understanding - CoreAI",
+    "url": "https://www.linkedin.com/jobs/view/4498182243"
   },
   "4498183147": {
     "company": "Microsoft",
@@ -20030,26 +20404,53 @@
     "title": "Software Engineer II",
     "url": "https://www.linkedin.com/jobs/view/4498551471"
   },
-  "4498582024": {
-    "company": "Cisco",
-    "company_slug": "cisco",
+  "4498559261": {
+    "company": "Microsoft",
+    "company_slug": "microsoft",
     "criteria": {},
     "domain": "",
     "excerpt": "",
     "exp": "",
+    "extras": [],
+    "found_at": "2026-12-26T19:16:06.268138+05:30",
+    "id": "4498559261",
+    "location": "Redmond, WA",
+    "posted": "2026-12-25",
+    "region": "Remote",
+    "score": 5,
+    "skill_ratio": 0.0,
+    "skills": [],
+    "source": "watched company",
+    "status": "pending",
+    "title": "Senior Software Engineer - CoreAI",
+    "url": "https://www.linkedin.com/jobs/view/4498559261"
+  },
+  "4498582024": {
+    "company": "Cisco",
+    "company_slug": "cisco",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Software Development",
+      "Seniority level": "Not Applicable"
+    },
+    "domain": "kubernetes",
+    "excerpt": "Senior Software Engineer\nWebex Real-time Media Engineering Group\nMeet the Team\nCisco's Webex Real-time Media Engineering Group is redefining the future of collaboration. We're building a world where people connect effortlessly to enjoy modern, uncompromised collaboration across every room, desk, pocket, and application.\nOur technology powers industry-leading products like Webex Meetings, Webex Calling, and Webex Contact Center. As a member of our team, your work will ensure every user gets a truly immersive experience regardless of device or location, empowering the hybrid working patterns of the future.\nOur team is based in one of our central London offices, near Moorgate station. We operate a hybrid working model, meeting to collaborate in the office three times a week.\nYour Impact\nFull Lifecycle Development: Work in an agile team to design, develop, test, and deliver new features and…",
+    "exp": "6+ yrs",
     "extras": [],
     "found_at": "2026-12-26T11:14:42.898453+05:30",
     "id": "4498582024",
     "location": "London, England, United Kingdom",
     "posted": "2026-12-25",
     "region": "Remote",
-    "score": 6,
-    "skill_ratio": 0.07,
+    "score": 8,
+    "skill_ratio": 0.21,
     "skills": [
-      "C++"
+      "C++",
+      "Linux",
+      "Networking"
     ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer - C++",
     "url": "https://www.linkedin.com/jobs/view/4498582024"
   },
@@ -34506,44 +34907,64 @@
   "4504971960": {
     "company": "JUXT",
     "company_slug": "juxt-juxt-pro-",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "IT Services and IT Consulting",
+      "Seniority level": "Mid-Senior level"
+    },
+    "domain": "platform",
+    "excerpt": "Join our JUXT Tier 1 Bank teams AI Product&Platform team, a high-growth engineering group operating with a start-up mentality inside one of the world’s largest financial institutions. Working within the Chief Technology Office, you’ll help build the next generation of AI-powered products and platforms that will shape how technology is delivered across the bank. This is an opportunity to work at the forefront of Generative AI, cloud-native engineering and distributed systems, building scalable solutions from the ground up while collaborating with some of the industry’s most talented engineers and AI specialists.\nKey Responsibilities\nDesign and build AI-powered products and platforms using Golang.\nDevelop high-performance backend services and APIs that operate at enterprise scale.\nBuild and enhance internal developer tools, frameworks and reusable components.\nPartner with product,…",
     "exp": "",
-    "extras": [],
+    "extras": [
+      "CI/CD (Jenkins)"
+    ],
     "found_at": "2026-12-26T03:08:17.381429+05:30",
     "id": "4504971960",
     "location": "London Area, United Kingdom",
     "posted": "2026-12-24",
     "region": "Remote",
-    "score": 5,
-    "skill_ratio": 0.07,
+    "score": 8,
+    "skill_ratio": 0.21,
     "skills": [
-      "Go"
+      "Go",
+      "Distributed systems",
+      "Generative AI"
     ],
     "source": "skill search",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4504971960"
   },
   "4504974978": {
     "company": "Google",
     "company_slug": "google",
-    "criteria": {},
+    "criteria": {
+      "Employment type": "Full-time",
+      "Industries": "Information Services and Technology, Information and Internet",
+      "Seniority level": "Mid-Senior level"
+    },
     "domain": "infrastructure",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
+    "excerpt": "In most instances, this position requires in-person interviews as part of the hiring process.\nIn accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:\nHealth, dental, vision, life, disability insurance\nRetirement Benefits: 401(k) with company match\nPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment\nSick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance\nMaternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks\nBaby Bonding Leave: 18 weeks\nHolidays: 13 paid days per year\nNote: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA;…",
+    "exp": "5+ yrs",
+    "extras": [
+      "Identity & access (RBAC/IAM/SSO)"
+    ],
     "found_at": "2026-12-26T03:08:17.381429+05:30",
     "id": "4504974978",
     "location": "Seattle, WA",
     "posted": "2026-12-24",
     "region": "United States",
-    "score": 5,
-    "skill_ratio": 0.0,
-    "skills": [],
+    "score": 9,
+    "skill_ratio": 0.36,
+    "skills": [
+      "C++",
+      "Go",
+      "Python",
+      "Distributed systems",
+      "Networking"
+    ],
     "source": "watched company",
-    "status": "pending",
+    "status": "match",
     "title": "Senior Software Engineer, Infrastructure, AI and Infrastructure",
     "url": "https://www.linkedin.com/jobs/view/4504974978"
   },
@@ -37125,27 +37546,6 @@
     "status": "pending",
     "title": "Senior Golang Engineer",
     "url": "https://www.linkedin.com/jobs/view/4506181722"
-  },
-  "4506186539": {
-    "company": "Microsoft",
-    "company_slug": "microsoft",
-    "criteria": {},
-    "domain": "",
-    "excerpt": "",
-    "exp": "",
-    "extras": [],
-    "found_at": "2026-12-26T11:14:42.898453+05:30",
-    "id": "4506186539",
-    "location": "Hyderabad, Telangana, India",
-    "posted": "2026-12-24",
-    "region": "India",
-    "score": 4,
-    "skill_ratio": 0.0,
-    "skills": [],
-    "source": "watched company",
-    "status": "pending",
-    "title": "Software Engineering IC4",
-    "url": "https://www.linkedin.com/jobs/view/4506186539"
   },
   "4506190873": {
     "company": "Amazon",
