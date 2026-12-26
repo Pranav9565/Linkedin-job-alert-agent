@@ -2,6 +2,44 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-26 07:18 IST — 2 new matches
+
+### New matches
+- **Python Developer** — Tech Prescient (Mumbai Metropolitan Region) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4504256937 · posted 11 hours ago
+  Why it fits: Python, REST APIs, Network security, Active Directory / LDAP, domain: cloud
+- **Senior Juju Software Engineer (Go)** — Canonical (Manama, Capital Governorate, Bahrain) · score 10/10 · skills 5/14 (36%) · via watched company
+  https://www.linkedin.com/jobs/view/4489629874 · posted 1 day ago
+  Why it fits: C++, Go, Linux, Distributed systems, Networking, domain: platform
+
+### Below threshold
+- Software Engineer III - Java, AI — JPMorganChase (Glasgow, Scotland, United Kingdom) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4482030495
+- Software Engineer III (Full Stack) — JPMorganChase (New York, NY) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4482077416
+- Java Developer – Identity & Access Management / Authentication — Morgan Stanley (Alpharetta, GA) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4497351665
+- Software Engineer III - Java Full Stack — JPMorganChase (Bengaluru, Karnataka, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4498293375
+- Senior Backend Engineer (Golang) - Business Account — SumUp (Vilnius, Vilniaus, Lithuania) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4462247294
+- Senior Software Engineer – Market Data & TradingView Integration — Alpha Exchange (South Mumbai, Maharashtra, India) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504245943
+- Senior Backend-Entwickler C/C++ Opus::L (m/w/d) — Dedalus (Essen, North Rhine-Westphalia, Germany) · score 8/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4487305894
+- Senior Software Developer C/C++ — Ericsson (Cracow, Małopolskie, Poland) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4497510832
+- Software Engineer III, Securities Services — JPMorganChase (Sydney, New South Wales, Australia) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4489933254
+- Software Engineer II - Java/Spring, React — JPMorganChase (Chicago, IL) · score 7/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4498137510
+- Senior Software Engineer -Fullstack — NielsenIQ (Pune/Pimpri-Chinchwad Area) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4325622293
+- Senior Product Software Engineer (Go) — Wolters Kluwer (Porto, Porto, Portugal) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4471396083
+- Application Developer-Microsoft .NET Stack — IBM (Bengaluru, Karnataka, India) · score 5/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4488238539
+- Application Developer-Java & Web Technologies — IBM (Bengaluru, Karnataka, India) · score 4/10 · skills 0/14 (0%) · https://www.linkedin.com/jobs/view/4487857208
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 7 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 6 searches (skipped, retried first next run): ICE (Remote), Oracle (Remote), skill search 'software engineer storage backup disaster recovery' (Remote), skill search 'C++ engineer' (Remote), skill search 'systems engineer network security' (India), Tardis Group (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 815 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 20 of 131 slots (33 picked this run): BAH Partners, DDN, Dell, EPAM Systems, Eurofins, FlexTrade, Google, Invision AI, JPMorgan, LSEG, NetApp, Runmap Infotech Private Ltd., Tardis Group, skill search · LinkedIn requests: 41 ok, 11 refused · Careers sites read (jobs in look-back): Rubrik 0, Pure Storage 0, Salesforce 2, Amazon 24, Datadog 0, Cloudflare 0, Atto Trading 0, Sentry 0, Scality 0, SumUp 0, Crusoe 0, Jobgether 39, Lambda 1, Kong 0, Scaleway 0, Cerebras 0, MongoDB 0, Canonical 0, Zscaler 0, Snowflake 0, Workato 0, Perplexity 0 · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-26 03:08 IST — 13 new matches
 
 ### New matches
