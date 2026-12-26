@@ -2,6 +2,59 @@
 
 Newest run first. Written by the scheduled agent.
 
+## 2026-12-26 11:14 IST — 8 new matches
+
+### New matches
+- **Senior Software Engineer, backend (Online Storage)** — Affirm (Edmonton, Alberta, Canada) · score 10/10 · skills 4/14 (29%) · via skill search
+  https://www.linkedin.com/jobs/view/4472378369 · posted 20 hours ago
+  Why it fits: Python, REST APIs, Networking, Network security, domain: storage
+- **Senior Software Engineer C++ (Application Development)** — Cisco (Galway, County Galway, Ireland) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4481785741 · posted 11 hours ago
+  Why it fits: C++, Python, Linux, REST APIs, Distributed systems, Generative AI, domain: platform
+- **Software Engineer II** — Microsoft (Hyderabad, Telangana, India) · score 10/10 · skills 3/14 (21%) · via watched company
+  https://www.linkedin.com/jobs/view/4498551471 · posted 12 hours ago
+  Why it fits: C++, Python, Generative AI, domain: security
+- **Senior Software Engineer - GitHub** — Microsoft (Hyderabad, Telangana, India) · score 10/10 · skills 7/14 (50%) · via watched company
+  https://www.linkedin.com/jobs/view/4490354716 · posted 12 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, High availability, Disaster recovery, Networking, domain: platform
+- **Member of Technical Staff, Flash Blade (File Protocols)** — Everpure (Bengaluru, Karnataka, India) · score 10/10 · skills 6/14 (43%) · via watched company
+  https://www.linkedin.com/jobs/view/4497514212 · posted 16 hours ago
+  Why it fits: C++, Go, Python, Linux, Distributed systems, High availability, domain: storage
+- **Software Engineer - Enterprise Apps** — Rubrik (Bengaluru, Karnataka, India) · score 10/10 · skills 4/14 (29%) · via watched company
+  https://www.linkedin.com/jobs/view/4498283922 · posted 16 hours ago
+  Why it fits: C++, Go, Python, Distributed systems, domain: cloud
+- **Senior Software Engineer, Fusion Adapters** — Fivetran (Bengaluru, Karnataka, India) · score 9/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4498142583 · posted 18 hours ago
+  Why it fits: C++, Go, REST APIs, domain: infrastructure
+- **Senior High Frequency C++ Engineer** — Millennium (New York, NY) · score 8/10 · skills 3/14 (21%) · via skill search
+  https://www.linkedin.com/jobs/view/4376760749 · posted 1 day ago
+  Why it fits: C++, Python, Networking, domain: platform
+
+### Below threshold
+- Software Developer 3 — Oracle (Nashville, TN) · score 9/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4504238181
+- Senior Software Engineer - Java & Distributed Cloud Services — Oracle (Czechia) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4488533960
+- Senior Software Engineer - Terraform Search HashiCorp — IBM (Austin, TX) · score 8/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4496105151
+- Application Developer-AWS Cloud FullStack — IBM (Quezon City, National Capital Region, Philippines) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4495182393
+- Software Engineer II - Python — JPMorganChase (Mumbai, Maharashtra, India) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4498148283
+- Software Engineer III - Python/AWS — JPMorganChase (Greater London, England, United Kingdom) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4481260753
+- Software Engineer - Java & Cloud Services — Oracle (Prague, Prague, Czechia) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504207440
+- Software Engineer - Java & Cloud Services — Oracle (Brno, South Moravia, Czechia) · score 7/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4504208398
+- Software Engineer — Cisco (Galway, County Galway, Ireland) · score 7/10 · skills 2/14 (14%) · https://www.linkedin.com/jobs/view/4474348134
+- Senior Quant Developer | C++ | Electronic Trading & Systematic Hedge Funds — J K Barnes (New York, United States) · score 6/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4505252532
+- C++/CPP Developer — SOGECLAIR (Pune Division, Maharashtra, India) · score 4/10 · skills 1/14 (7%) · https://www.linkedin.com/jobs/view/4498296779
+
+### Problems
+- NVIDIA careers feed failed (HTTP 429 from nvidia.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- Marvell careers feed failed (HTTP 429 from marvell.wd1.myworkdayjobs.com); searched on LinkedIn instead.
+- Adobe careers feed failed (HTTP 429 from adobe.wd5.myworkdayjobs.com); searched on LinkedIn instead.
+- 5 searches left for next run so half of LinkedIn's time goes to reading descriptions.
+- LinkedIn refused 5 searches (skipped, retried first next run): Hunter Bond (India), Nutanix (United States), skill search 'hiring senior software engineer' (India), Ciena (Remote), SentinelOne (Remote).
+- Stopped reading job descriptions: used this run's 7-minute search time.
+- 817 jobs still waiting for LinkedIn to send their description (shown on the website with an Estimated score; read best-first on later runs).
+
+<sub>Searched 23 of 131 slots (33 picked this run): AMD, BAH Partners, Cisco, Coforge, Dell, FlexTrade, Hitachi Vantara, IBM, Maersk, Marvell, Microsoft, Oracle, SentinelOne, SonicWall, Tardis Group, skill search · LinkedIn requests: 48 ok, 9 refused · no phone alert (NTFY_TOPIC not set)</sub>
+
+
 ## 2026-12-26 07:18 IST — 2 new matches
 
 ### New matches

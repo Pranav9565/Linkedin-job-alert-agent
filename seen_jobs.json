@@ -78,6 +78,15 @@
     "source": "watched company",
     "title": "Software Engineer, PhD, Early Career, Networking, 2026 Start"
   },
+  "4376760749": {
+    "company": "Millennium",
+    "first_seen": "2026-12-26",
+    "key": "millennium|seniorhighfrequencycengineer|newyork",
+    "score": 8,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior High Frequency C++ Engineer"
+  },
   "4387265439": {
     "company": "Tower Research Capital",
     "first_seen": "2026-12-24",
@@ -1148,6 +1157,13 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Google Cloud"
   },
+  "4470882934": {
+    "company": "CoreWeave",
+    "dropped": "asks for 8–10 yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "coreweave|seniorsoftwareengineerstorage|newyork",
+    "title": "Senior Software Engineer, Storage"
+  },
   "4470893610": {
     "company": "CoreWeave",
     "dropped": "asks for 8–10 yrs (I have ~6)",
@@ -1172,6 +1188,13 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Engineer III - Trading Platform Development"
+  },
+  "4471201041": {
+    "company": "CoreWeave",
+    "dropped": "asks for 8–10 yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "coreweave|seniorsoftwareengineerstorage|livingston",
+    "title": "Senior Software Engineer, Storage"
   },
   "4471396083": {
     "company": "Wolters Kluwer",
@@ -1233,6 +1256,15 @@
     "source": "watched company",
     "title": "Senior Software Engineer - Python/Java"
   },
+  "4472378369": {
+    "company": "Affirm",
+    "first_seen": "2026-12-26",
+    "key": "affirm|seniorsoftwareengineerbackendonlinestorage|edmonton",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "skill search",
+    "title": "Senior Software Engineer, backend (Online Storage)"
+  },
   "4473234674": {
     "company": "Amazon",
     "first_seen": "2026-12-10",
@@ -1258,6 +1290,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Senior Software Engineer - Cloud & Security"
+  },
+  "4474348134": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|softwareengineer|galway",
+    "score": 7,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Engineer"
   },
   "4474983492": {
     "company": "Ciena",
@@ -1596,6 +1637,15 @@
     "source": "skill search",
     "title": "Senior Software Engineer - Storefront Services Team"
   },
+  "4481260753": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-26",
+    "key": "jpmorganchas|softwareengineeriiipythonaws|greaterlondon",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer III - Python/AWS"
+  },
   "4481377718": {
     "company": "OpenAI",
     "first_seen": "2026-12-26",
@@ -1605,6 +1655,15 @@
     "source": "skill search",
     "title": "Software Engineer, Identity Infrastructure"
   },
+  "4481785741": {
+    "company": "Cisco",
+    "first_seen": "2026-12-26",
+    "key": "cisco|seniorsoftwareengineercapplicationdevelopment|galway",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Senior Software Engineer C++ (Application Development)"
+  },
   "4482030495": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-26",
@@ -1613,6 +1672,13 @@
     "skill_ratio": 0.14,
     "source": "watched company",
     "title": "Software Engineer III - Java, AI"
+  },
+  "4482051801": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "microsoft|seniorsoftwareengineerfullstack|hyderabad",
+    "title": "Senior Software Engineer - Full Stack"
   },
   "4482077416": {
     "company": "JPMorganChase",
@@ -1630,6 +1696,13 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer II"
+  },
+  "4482473717": {
+    "company": "Microsoft",
+    "dropped": "asks for 8+ yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "microsoft|seniorsoftwareengineeraimlinfrastructurecoreai|bengaluru",
+    "title": "Senior Software Engineer - AI/ML Infrastructure CoreAI"
   },
   "4482530581": {
     "company": "NetApp",
@@ -2230,6 +2303,15 @@
     "source": "watched company",
     "title": "Software Engineer – Java & Network Management or Networking from 4+ Years"
   },
+  "4488533960": {
+    "company": "Oracle",
+    "first_seen": "2026-12-26",
+    "key": "oracle|seniorsoftwareengineerjavadistributedcloudservices|czechia",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Java & Distributed Cloud Services"
+  },
   "4488549463": {
     "company": "Walmart Global Tech India",
     "first_seen": "2026-12-26",
@@ -2581,6 +2663,22 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Sr. Software Development Engineer (Backend Dev - C)"
+  },
+  "4490340075": {
+    "company": "DP World",
+    "dropped": "asks for 10+ yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "dpworld|groupseniorinfrastructureengineer|hyderabad",
+    "title": "Group Senior Infrastructure Engineer"
+  },
+  "4490354716": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-26",
+    "key": "microsoft|seniorsoftwareengineergithub|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.5,
+    "source": "watched company",
+    "title": "Senior Software Engineer - GitHub"
   },
   "4490585088": {
     "company": "Cisco",
@@ -3132,6 +3230,15 @@
     "source": "watched company",
     "title": "Software Engineer (IAM Platform)"
   },
+  "4495182393": {
+    "company": "IBM",
+    "first_seen": "2026-12-26",
+    "key": "ibm|applicationdeveloperawscloudfullstack|quezoncity",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
   "4495371066": {
     "company": "NVIDIA",
     "dropped": "asks for 8+ yrs (I have ~6)",
@@ -3350,6 +3457,15 @@
     "skill_ratio": 0.29,
     "source": "watched company",
     "title": "Software Engineer II"
+  },
+  "4496105151": {
+    "company": "IBM",
+    "first_seen": "2026-12-26",
+    "key": "ibm|seniorsoftwareengineerterraformsearchhashicorp|austin",
+    "score": 8,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Senior Software Engineer - Terraform Search HashiCorp"
   },
   "4496137188": {
     "company": "IBM",
@@ -3655,6 +3771,15 @@
     "source": "watched company",
     "title": "Senior Software Developer C/C++"
   },
+  "4497514212": {
+    "company": "Everpure",
+    "first_seen": "2026-12-26",
+    "key": "everpure|memberoftechnicalstaffflashbladefileprotocols|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.43,
+    "source": "watched company",
+    "title": "Member of Technical Staff, Flash Blade (File Protocols)"
+  },
   "4497517449": {
     "company": "Harmonic",
     "first_seen": "2026-12-25",
@@ -3751,6 +3876,15 @@
     "source": "watched company",
     "title": "Software Engineer II - Java/Spring, React"
   },
+  "4498142583": {
+    "company": "Fivetran",
+    "first_seen": "2026-12-26",
+    "key": "fivetran|seniorsoftwareengineerfusionadapters|bengaluru",
+    "score": 9,
+    "skill_ratio": 0.21,
+    "source": "skill search",
+    "title": "Senior Software Engineer, Fusion Adapters"
+  },
   "4498142888": {
     "company": "Nutanix",
     "first_seen": "2026-12-19",
@@ -3759,6 +3893,15 @@
     "skill_ratio": 0.43,
     "source": "watched company",
     "title": "Medior Software Engineer on Hybrid Cloud DataStore"
+  },
+  "4498148283": {
+    "company": "JPMorganChase",
+    "first_seen": "2026-12-26",
+    "key": "jpmorganchas|softwareengineeriipython|mumbai",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer II - Python"
   },
   "4498156056": {
     "company": "Cisco",
@@ -3776,6 +3919,15 @@
     "key": "microsoft|seniorsoftwareengineer|vancouver",
     "title": "Senior Software Engineer"
   },
+  "4498283922": {
+    "company": "Rubrik",
+    "first_seen": "2026-12-26",
+    "key": "rubrik|softwareengineerenterpriseapps|bengaluru",
+    "score": 10,
+    "skill_ratio": 0.29,
+    "source": "watched company",
+    "title": "Software Engineer - Enterprise Apps"
+  },
   "4498293375": {
     "company": "JPMorganChase",
     "first_seen": "2026-12-26",
@@ -3784,6 +3936,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III - Java Full Stack"
+  },
+  "4498296779": {
+    "company": "SOGECLAIR",
+    "first_seen": "2026-12-26",
+    "key": "sogeclair|ccppdeveloper|pune",
+    "score": 4,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "C++/CPP Developer"
   },
   "4498315604": {
     "company": "Ivanti",
@@ -3820,6 +3981,15 @@
     "skill_ratio": 0.07,
     "source": "watched company",
     "title": "Software Engineer III - Java, AWS, Kafka"
+  },
+  "4498551471": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-26",
+    "key": "microsoft|softwareengineerii|hyderabad",
+    "score": 10,
+    "skill_ratio": 0.21,
+    "source": "watched company",
+    "title": "Software Engineer II"
   },
   "4498704135": {
     "company": "Google",
@@ -5397,6 +5567,33 @@
     "source": "watched company",
     "title": "Senior Software Engineer, Core Infrastructure- OCI"
   },
+  "4504207440": {
+    "company": "Oracle",
+    "first_seen": "2026-12-26",
+    "key": "oracle|softwareengineerjavacloudservices|prague",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer - Java & Cloud Services"
+  },
+  "4504208398": {
+    "company": "Oracle",
+    "first_seen": "2026-12-26",
+    "key": "oracle|softwareengineerjavacloudservices|brno",
+    "score": 7,
+    "skill_ratio": 0.07,
+    "source": "watched company",
+    "title": "Software Engineer - Java & Cloud Services"
+  },
+  "4504238181": {
+    "company": "Oracle",
+    "first_seen": "2026-12-26",
+    "key": "oracle|softwaredeveloper3|nashville",
+    "score": 9,
+    "skill_ratio": 0.14,
+    "source": "watched company",
+    "title": "Software Developer 3"
+  },
   "4504245943": {
     "company": "Alpha Exchange",
     "first_seen": "2026-12-26",
@@ -5974,6 +6171,22 @@
     "skill_ratio": 0.21,
     "source": "watched company",
     "title": "Senior Full-Stack Software Engineer"
+  },
+  "4505246699": {
+    "company": "Persistent Systems",
+    "dropped": "asks for 8–10 yrs (I have ~6)",
+    "first_seen": "2026-12-26",
+    "key": "persistentsy|seniorjavadeveloper|pune",
+    "title": "Senior Java Developer"
+  },
+  "4505252532": {
+    "company": "J K Barnes",
+    "first_seen": "2026-12-26",
+    "key": "jkbarnes|seniorquantdevelopercelectronictradingsystematichedgefunds|newyork",
+    "score": 6,
+    "skill_ratio": 0.07,
+    "source": "skill search",
+    "title": "Senior Quant Developer | C++ | Electronic Trading & Systematic Hedge Funds"
   },
   "4505253141": {
     "company": "EPAM Systems",
